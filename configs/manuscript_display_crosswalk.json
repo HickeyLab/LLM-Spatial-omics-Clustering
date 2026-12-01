@@ -1,10 +1,10 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
-  "source_date": "2026-11-19",
-  "caption_source_docx_sha256": "d660af323c87a7ff4ed383abe24e8598e6b85c9b6bf6d688eb5839647f37a07f",
+  "source_date": "2026-12-01",
+  "caption_source_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
-  "policy": "Figure IDs, panel IDs and captions follow the saved manuscript. Native figure IDs identify stable replay sources. Figure S14 is available as approved raster artwork.",
+  "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
   "figures": {
     "1": {
       "source_figure_id": "1",
@@ -19,10 +19,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_1.png",
-          "sha256": "2c80f63e966b22a6b1de145f38b772c19146aa44682d3971d5193a223d78b2e6"
+          "sha256": "ddc7f2b9efa4fe823e173f36f979c9c11d42d11449f0bc259f7000d1fef17a3f",
+          "part": null
         }
       ],
-      "caption": "Figure 1. Spillover compensation has variable effects on clustering and cell-type annotation. (A) Original schematic of the REinforcement Dynamic Spillover EliminAtion (REDSEA) workflow for six segmentation methods. Paired uncompensated and compensated data were clustered with Leiden at resolution 1.5. (B,C) Silhouette-score and cell-type F1 changes. Points represent regions (B) or cell types (C), and diamonds show regional means (B). Boxes span interquartile ranges, center lines mark medians, and whiskers reach the most extreme observations within 1.5 times the interquartile range. (D–F) Cell-type F1 changes for Mesmer, CellposeSAM, and CellposeCyto3, respectively. Hollow circles show paired regional changes, horizontal lines show the observed regional ranges, and diamonds show regional means. Teal, rust, and gray diamonds indicate increases, decreases, and no change, respectively. Changes are after minus before compensation, in F1 units for C and percentage points for D–F. Panels D–F use the same scales and cell-type order and report the number of regional pairs. Pair inclusion follows Section 2.2. Positive changes indicate higher silhouette scores or greater reference agreement. Regions are subsamples of donor B004. CellposeCyto3 refers to processed cellpose_cyto3 outputs, formerly labeled Cellpose Cyto3 or CellposeV3. The original checkpoint could not be verified. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials). F1 is the harmonic mean of precision and recall. Arrows indicate workflow progression. Δ means after minus before compensation. In (D)–(F), n is the number of included regional pairs for each cell type. TIF stands for Tagged Image File Format, and H5AD is the AnnData file format. Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells.",
+      "caption": "Figure 1. Spillover compensation has variable effects on clustering and cell-type annotation. (A) Schematic of the REinforcement Dynamic Spillover EliminAtion (REDSEA) workflow for six segmentation methods. Paired uncompensated and compensated data were clustered with Leiden at resolution 1.5. (B,C) Silhouette-score and cell-type F1 changes. Points represent regions (B) or cell types (C), and diamonds show regional means (B). Boxes span interquartile ranges, center lines mark medians, and whiskers reach the most extreme observations within 1.5 times the interquartile range. (D–F) Cell-type F1 changes for Mesmer, CellposeSAM, and CellposeCyto3, respectively. Hollow circles show paired regional changes, horizontal lines show the observed regional ranges, and diamonds show regional means. Teal, rust, and gray diamonds indicate increases, decreases, and no change, respectively. Changes are after minus before compensation, in F1 units for C–F. Panels D–F use the same scales and cell-type order and report the number of regional pairs. Panel C pools shared-23 eligible objects matched to a reference within 15 source-coordinate units. Panels D–F use a 10-unit limit and pair the eligible before and after regional class scores (Section 2.2). Each compensation condition uses its own accepted reference matches and cluster-majority labels. Positive changes indicate higher silhouette scores or higher cell-type F1. Regions are subsamples of donor B004. CellposeCyto3 refers to processed cellpose_cyto3 outputs, formerly labeled Cellpose Cyto3 or CellposeV3. The exact checkpoint could not be verified. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials). F1 is the harmonic mean of precision and recall. Arrows indicate workflow progression. Δ means after minus before compensation. In (D)–(F), n is the number of included regional pairs for each cell type. TIF stands for Tagged Image File Format, and H5AD is the AnnData file format. Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells.",
       "native_notebook": "notebooks/final_figures/figure_01_spillover_compensation.ipynb"
     },
     "2": {
@@ -40,10 +41,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_2.png",
-          "sha256": "742734d5b8025987b7965206427030246df3e0c760369d0c5a0a3b5637088d06"
+          "sha256": "478ee91fd9c39df3d627019ffd50af33606959efc959778c68d7e4f99c900e22",
+          "part": null
         }
       ],
-      "caption": "Figure 2. Clustering performance varies across methods and reference cell types. (A) Original workflow schematic from co-detection by indexing (CODEX) images and cell features to clustering and reference-majority labeling. Created with BioRender.com. (B,C) Reference cell counts and a representative cell-type map. Cell-type colors in C and D match those in B. (D) Uniform manifold approximation and projection (UMAP) embeddings colored by reference or cluster-assigned labels, with enlargements of the boxed regions above [36]. (E,G) Regional cell-count-weighted F1 and cluster purity after majority labeling within each region. Points represent regions. Boxes show medians and interquartile ranges, with 1.5-interquartile-range whiskers. (F,H) Cell-type F1 (0–1) and recall (0–100%) after global majority labeling, with reference-cell counts at right. Panels E–H use 220,082 cells and the original 28-label vocabulary, including Noise, with alphabetical tie-breaking. The eight regions are within-donor observations (Table S7). Leiden, FlowSOM, and SpatialSort used 47 markers, with 299 and 229 nonempty clusters in the primary FlowSOM and SpatialSort partitions, respectively. Sections 2.3 and 2.7 describe the methods and limitations. CD8+ T marker-expression profiles are shown separately (Figure S11). Source data: Duke Research Data Repository record 505 (Availability of Data and Materials). F1 is the harmonic mean of precision and recall. Arrows indicate workflow progression. Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells.",
+      "caption": "Figure 2. Benchmarking unsupervised clustering against reference labels. (A) Workflow from CODEX images and cell features to clustering and reference-majority labeling, created with BioRender.com. (B,C) Shared-23 reference counts and the corresponding mid-jejunum spatial view. (D) The original UMAP embedding colored by reference or global cluster-majority label, with the original inset window. (E,G) Cell-count-weighted F1 and cluster purity using reference-majority labels assigned separately within each region. Points identify regions. Boxes show medians and interquartile ranges, with 1.5-interquartile-range whiskers. (F,H) Cell-type F1 and recall using one global reference-majority label per cluster, with reference-cell counts at right. Panels B–H represent the 203,220 eligible B004 cells and 23 shared labels. Majority-label ties are resolved alphabetically. The eight regions are within-donor observations. The original 28-label conditional comparisons are reported in Table S7.",
       "native_notebook": "notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb"
     },
     "3": {
@@ -58,34 +60,16 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "08da9a712ff97f850e46a659fe9f4565c4de931451e6c531b5e986f404f49468"
+          "sha256": "1d8b18a592bb0be73d1c93a6f9873e7717fda2d08992c4c2a1f97331494299cf",
+          "part": null
         }
       ],
-      "caption": "Figure 3. Large language model reference agreement varies across models and clustering methods. (A) Original workflow schematic from cell features through clustering, marker summaries, and annotation to reference-label evaluation. The selected-marker route is a schematic example. The primary results shown in panels B–E use all-marker means plus fractions for all 47 markers, and the executed selected-marker controls follow the rank-based rule in Section 2.4. (B,C) Reference agreement and macro-F1 calculated using the original 28-label vocabulary and averaged equally across the two test regions. The vocabulary includes Noise, and absent-class F1 is zero. (D) Label-specific recall for Leiden predictions in pooled test cells. Labels are ordered by decreasing mean recall across the four models. (E) Cell-type maps showing reference labels and each model's Leiden predictions in the mid-jejunum region shown in Figure 2C. The shared four-column color key identifies labels, including Noise, across the maps, using the Figure 2C colors. Each model contributes one accepted prediction per cluster and input condition. No repeated-annotation error bars are shown. All regions are from donor B004. F1 is the harmonic mean of precision and recall. Macro-F1 is the unweighted mean of the class-specific F1 scores. CODEX stands for co-detection by indexing. Arrows indicate workflow progression. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek). Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells.",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb"
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. Marker selection in the workflow is schematic. The benchmark uses means and positive fractions for all 47 markers. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. The frozen model predictions were mapped to the shared label set before evaluation. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) The shared-23 reference and the same four archived models' Leiden assignments in the fixed mid-jejunum field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
+      "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
+      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
     "4": {
-      "source_figure_id": "4",
-      "panels": [
-        "A",
-        "B",
-        "C",
-        "D",
-        "E"
-      ],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "078aff5be1c6ad1c511ab8a72afed32aa8421b7099cd8302fa86ef3222432bac"
-        }
-      ],
-      "caption": "Figure 4. Cell-type performance and agreement limits of the selected Leiden–Astra pipeline. (A) Original workflow schematic from co-detection by indexing (CODEX) cell features through Leiden clustering, GPT-6 Astra annotation, and cell-type maps. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. Annotation uses all-marker means plus fractions. (B) Row-normalized confusion matrix for pooled test cells. (C) Dark diamonds show pooled-test F1. Blue circles and orange squares show F1 for the transverse colon and mid-jejunum, respectively. Thin lines connect the two regional scores for each label. Both matrix axes and the aligned rows in C follow decreasing pooled-test F1. Scoring uses the original 28-label vocabulary, including Noise. (D) Reference-agreement decomposition for the three largest Leiden clusters, selected by total cell count, with ties resolved by cluster ID, before examining annotation outcomes. (E) The same decomposition across all 220,082 B004 cells. Components in D and E are agreement, the gap to the cluster-majority upper bound, and the within-cluster minority-reference-label fraction. They are arithmetic components of reference disagreement and do not identify independent biological error classes. The pipeline was selected from the B004 benchmark results. The example used the cluster-size selection rule and mid-jejunum region described in Methods. F1 is the harmonic mean of precision and recall. Arrows indicate workflow progression. The Cells column in (D) and (E) gives the cell count for each row. Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells.",
-      "scored_inputs": "data/frozen/annotation47_results_20261110/manifest.json",
-      "native_notebook": "notebooks/final_figures/figure_04_leiden_gpt_end_to_end.ipynb"
-    },
-    "5": {
-      "source_figure_id": "5",
+      "source_figure_id": null,
       "panels": [
         "A",
         "B",
@@ -94,13 +78,17 @@
       ],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_5.png",
-          "sha256": "c2b7fcb9a231e038d3bd025c2631da5e647951a74e36184181cc240c205dbe3e"
+          "path": "figures/current_manuscript/PNG/Figure_4.png",
+          "sha256": "a60b787583cfc349907347a1561d8b473a5680af204ea8aabbc5eea2d3edb154",
+          "part": "A–C"
+        },
+        {
+          "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
+          "sha256": "24dc1cbeb22c51db51b2a79563877433f5f0c8d8875d13b509f9798c66eca499",
+          "part": "D"
         }
       ],
-      "caption": "Figure 5. Cross-donor reference agreement using all-marker means plus fractions for all 47 markers. (A,B) Reference agreement using the original 28-label vocabulary in B005 and B006, respectively, including Noise as a valid label. Each donor's value averages its eight tissue regions equally. (C,D) Agreement and macro-F1 calculated using the original 28-label vocabulary and averaged with equal weight across the two donor means. Results are shown for four large language models and conventional classifiers trained on B004 data. Classifiers are grouped separately because they used training reference labels and were not retrained on the evaluation donors. Donor-specific LLM results are reported separately (Tables S13a–S13b). Each cluster had one planned annotation per condition. The evaluation used at most one accepted annotation per cluster and condition. F1 is the harmonic mean of precision and recall. Macro-F1 is the unweighted mean of the class-specific F1 scores. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek).",
-      "scored_inputs": "data/frozen/donor47_deepseek_completion_20261116/manifest.json",
-      "renderer": "scripts/render_donor47_figures.py"
+      "caption": "Figure 4. Leiden–GPT-6 Sol reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives each eligible field equal weight within a donor and each donor equal weight in the mean. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. Filled circles show observed reference agreement and open squares show the cluster-majority upper bound. Their connecting segment shows the gap. (C) Reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). The four added cohorts met a 70% Leiden–GPT reference agreement cutoff. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Tables S16 and S19 give details for the original cohorts. Figure 4 (continued). (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels."
     },
     "S1": {
       "source_figure_id": "S6",
@@ -111,12 +99,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "866b3adbaeb74139fa22762434eda317fa469a925b7bae995513f6f952d1dbc9"
+          "sha256": "26c962bd4d9647c8e56f5d0e252dd7917f80aa6648aa65cf4e1c2dc846c40fff",
+          "part": null
         }
       ],
-      "caption": "Figure S1. Supplementary Leiden–Opus 5.5 annotation diagnostics using all-marker means plus fractions. (A) Confusion matrices for pooled test cells, expressed as cell counts and row fractions under the original 28-label vocabulary, including Noise. Rows without reference cells have zero row fractions. (B) Reference-agreement decomposition for all 300 Leiden clusters across all 220,082 B004 cells. Clusters are ordered by decreasing cluster-majority reference fraction, with cluster-ID tie-breaking, in four consecutive blocks of 75. Selected cluster IDs label each block. Green indicates agreement, orange the gap to the cluster-majority upper bound, and gray the within-cluster minority-reference-label fraction. Opus 5.5 is Claude Opus 5.5. Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells.",
-      "scored_inputs": "data/frozen/annotation47_results_20261110/manifest.json",
-      "native_notebook": "notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb"
+      "caption": "Figure S1. Supplementary Leiden–Opus 5.5 annotation results using marker means and positive fractions. (A) Shared-23 confusion counts and row fractions shown as percentages for archived Leiden–Opus 5.5 assignments on 62,369 pooled eligible B004 test cells. The final column contains assignments outside the shared vocabulary. (B) Reference agreement, gap to the cluster-majority ceiling, and minority-reference fraction for all 300 clusters and 203,220 eligible B004 cells. Clusters are ordered by decreasing eligible cluster-majority fraction, with cluster ID breaking ties.",
+      "native_notebook": "notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb",
+      "scored_inputs": "data/frozen/annotation47_results_20261110/manifest.json"
     },
     "S2": {
       "source_figure_id": "S9",
@@ -129,14 +118,15 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S2.png",
-          "sha256": "cd6afb5e7364b7d41ca28da0f678b026b35047d2f1a1bdcac8d29ef369c399b1"
+          "sha256": "6d65478ed4172ba5d69656b6836e35b354c5a87d81e6211c69576343842850f2",
+          "part": null
         }
       ],
-      "caption": "Figure S2. Matched prompt controls and exploratory cross-model support calibration. All analyses use B004. (A) Agreement when clustering-method names were omitted or provided correctly, for Opus 5.5 across four methods, followed by Leiden–Astra. The Opus 5.5 rows follow the Figure 3C method order. (B) Leiden–Opus 5.5 and Leiden–Astra agreement with all-marker means plus fractions alone or the same input plus measured expression from the 15 nearest other cells within each region. Panels A and B reuse identical baselines containing all-marker means plus fractions and weight the two test regions equally. (C) Brier scores for raw cross-model support, logistic recalibration, and a development-set constant. Lines and dots represent the 16 method–model conditions. Diamonds show their equal-weighted means after equal regional weighting. Lower scores indicate better performance. (D) Selective reference-disagreement risk against retained-cell coverage for the already-selected Leiden–Astra pipeline, separately for each test region. Solid curves use raw cross-model support, and dashed curves use recalibration. Tied scores are retained together. Risk at zero retention is undefined and omitted. Calibration development and evaluation use nonoverlapping cluster IDs and regions, so evaluation cells differ from the full primary test population. These single-repetition, within-donor analyses do not estimate repeatability, an individual model’s confidence, or biological certainty. Numerical results are available for the prompt controls and calibration scores (Tables S9 and S12a–S12d). The Astra controls used native OpenAI Batch and reused the OpenRouter Batch baseline, so their contrasts also differ in execution route. Opus 5.5 is Claude Opus 5.5, and Astra is GPT-6 Astra.",
-      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json",
-      "replay": "scripts/replay_completed_reviewer47.py",
+      "caption": "Figure S2. Matched prompt controls and exploratory analysis of reference-agreement estimates. (A) Agreement with and without correct clustering-method names. (B) Agreement with and without measured expression from the 15 nearest other cells within each field for Leiden–Opus 5.5 and Leiden–Astra. Panels A and B use the same 62,369 shared-23 eligible B004 test cells as Figure 3 and average the two test fields equally. (C) Brier scores for raw shared-label vote agreement, logistic recalibration, and a development-set constant. Projected matching votes use all four archived model outputs as the denominator. (D) Selective reference-label error versus coverage for archived Astra–Leiden in each test field. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
       "native_notebook": "notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb",
-      "renderer": "scripts/render_reviewer47_figures.py"
+      "renderer": "scripts/render_reviewer47_figures.py",
+      "replay": "scripts/replay_completed_reviewer47.py",
+      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
     },
     "S3": {
       "source_figure_id": "S1",
@@ -148,10 +138,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S3.png",
-          "sha256": "a0c364d2e337763c7eabef418b21117d2a42d9b94642cdbf617fc30707d10b41"
+          "sha256": "0761ac362c490a05285ac473083c4dbb7ef9f087eb0f42665ad5abf475c3191f",
+          "part": null
         }
       ],
-      "caption": "Figure S3. Cluster-quality metrics before and after spillover compensation. (A–C) Silhouette scores, Davies–Bouldin indices, and Calinski–Harabasz indices, respectively, calculated in principal component analysis (PCA) space for Mesmer, CellposeCyto3, CellposeSAM, CellSAM, InstanSeg, and MicroSAM segmentations. Gray and blue diamonds show the regional means before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation. Points represent imaged tissue regions (n = 8), with lines connecting measurements from the same region. Higher silhouette and Calinski–Harabasz values indicate better cluster separation, whereas lower Davies–Bouldin values indicate better separation. Metrics were calculated from the stored PCA representations and are descriptive. We evaluated compensation effects among shared segmentation objects separately and compared cell-matching rules and clustering workflows (Figure S5). Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
+      "caption": "Figure S3. Cluster-quality metrics before and after spillover compensation. (A–C) Silhouette scores, Davies–Bouldin indices, and Calinski–Harabasz indices, respectively, calculated in principal component analysis (PCA) space for CellSAM, Mesmer, InstanSeg, CellposeCyto3, CellposeSAM, and MicroSAM segmentations. Gray and blue diamonds show the regional means before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation. Points represent imaged tissue regions (n = 8), with lines connecting measurements from the same region. Higher silhouette and Calinski–Harabasz values indicate better cluster separation, whereas lower Davies–Bouldin values indicate better separation. Metrics were calculated from the stored PCA representations and are descriptive. We evaluated compensation effects among segmented objects matched before and after compensation separately and compared cell-matching rules and clustering workflows (Figure S5). Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
       "native_notebook": "notebooks/final_figures/figure_s01_clustering_metrics.ipynb"
     },
     "S4": {
@@ -163,10 +154,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "1cd5cbb377e7ec5028d02d9366ce25fd38c1935fc57bad13f7c2c998b80be8cf"
+          "sha256": "1411ea3755d904417c83213939c35cd3bdb4a97b47b57fb2b12988a9d72f3096",
+          "part": null
         }
       ],
-      "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the specified cell type, and light gray marks all other cells. The maps are representative examples. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
+      "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented cells use cluster-majority labels calculated separately for each condition from its shared-23 eligible directed 15-unit matches. Light gray shows the other cells, including unmatched and ineligible segmented objects. The maps are representative examples. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
       "native_notebook": "notebooks/final_figures/figure_s02_spatial_celltypes.ipynb"
     },
     "S5": {
@@ -179,18 +171,21 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_A.png",
-          "sha256": "b1e47ff059c298d0b994fdfbc5b84d9876f3deecdaf905fcf318dcfd6a2d2bb4"
+          "sha256": "a55b639ff048ee388f321ed777ac8af1fa985d5f1ca7e2f644adf83d38299193",
+          "part": "A"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_B.png",
-          "sha256": "87e32657bcb5e927ebba73154eded40a219ed5e38f0500d985d0ed545a442303"
+          "sha256": "81002502e72c1e781d06201ea60e42b53c6933f08e1355ebba9e27bf7f8f36b1",
+          "part": "B"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_C.png",
-          "sha256": "34a44ce9c8cc61ca25f80c94bdda82d1b896b9faf6e29e241a4801ffa3953311"
+          "sha256": "d55c6e677dd703f723d46808dd9357b39cb0bf9e56985a17892067a0942b19df",
+          "part": "C"
         }
       ],
-      "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among shared segmentation objects. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Regional mean cell-type F1 changes for processed Leiden and FlowSOM workflows under directed matching at 10 units. Points represent regions, diamonds show regional means, and bars show descriptive 95% regional bootstrap intervals. (C) Mean regional cell-type F1 changes for objects with the same regional CellID, identical coordinates, and accepted reference matches (Section 2.2 and Table S1). The FlowSOM configuration was the same across segmentation methods. Changes are after minus before compensation, in percentage points. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
+      "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for processed Leiden and FlowSOM. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Both panels use shared-23 eligible objects with the same regional CellID, coordinates, and archived reference ID and label, matched within 10 source-coordinate units in both conditions (Section 2.2 and Table S1). Cluster-majority labels were assigned separately for each condition using the pooled eligible matched objects. The FlowSOM configuration was the same across segmentation methods. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
       "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb"
     },
     "S6": {
@@ -204,24 +199,24 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "e13527f523c60d35a1b0a29a0c4918ec0de1aaf53dbd8513601fc4ac12857d54"
+          "sha256": "7f0edc33794afafabef81213c512fd6f7f589a8beef1a0375394afe6dffb4138",
+          "part": null
         }
       ],
-      "caption": "Figure S6. Reference cell types and clustering performance. (A) Stored means and positive fractions for 27 original cell types excluding Noise (209,587 cells), using all 47 protein markers from 45 H5AD X channels plus CD123/CDX2 observation columns without further transformation. Dot size shows positive fractions, not validated marker positivity. Color shows per-marker min–max-scaled means (0–1). (B) Reference cell-type maps across eight regions. (C) Reference-label composition of the 50 largest clusters per method (60 for FlowSOM), ordered by decreasing cell count. (D) Regional adjusted Rand index (ARI) and adjusted mutual information (AMI) (black dots, n = 8), cluster Shannon diversity/purity, and cell-type F1 and recall after majority labeling, using 27 original labels excluding Noise versus Figure 2’s original 28-label vocabulary. Lower diversity indicates more homogeneous clusters. Colored points identify cluster-majority reference labels for diversity/purity and reference cell types for F1 and recall. Boxes span interquartile ranges, center lines mark medians, and whiskers reach the most extreme observations within 1.5 times the interquartile range. F1 is the harmonic mean of precision and recall. H5AD is the AnnData file format, and X is its stored expression matrix. Cell-label abbreviations: CD, cluster of differentiation. DC, dendritic cells. ICC, interstitial cells of Cajal. ITLN, intelectin. NK, natural killer cells. PDPN, podoplanin. TA, transit-amplifying cells. Marker symbols refer to measured protein channels, rather than gene-expression measurements.",
+      "caption": "Figure S6. Reference cell types and clustering performance. (A) Mean stored protein expression and above-zero fractions for all 47 channels across 23 shared reference types and 203,220 eligible B004 cells. Color scales are normalized per marker for display. (B) Shared-23 reference maps of the eight original B004 fields. (C) Shared-label cell counts for the original largest cluster sets in their archived order. (D) Regional adjusted Rand and adjusted mutual information scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster.",
       "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
     },
     "S7": {
       "source_figure_id": "S5",
-      "panels": [
-        "A"
-      ],
+      "panels": [],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "0435cda294a8eb3b340d560144136818f84c24d7434cc28ccd85ccfd3d01ae55"
+          "sha256": "a613e171dcfcb3970d1f3d517b7e6507914092304b68ef89a43935e6d355558b",
+          "part": null
         }
       ],
-      "caption": "Figure S7. Reference-agreement upper bounds for the primary clustering partitions. (A) Cluster-majority upper bounds under the original 28-label vocabulary, including Noise. Diamonds show upper bounds with labels assigned across pooled regions. Open circles show upper bounds with labels assigned separately in each of the eight regions. Values are percentages. All 220,082 B004 cells are retained, including eight cells without measurable marker signal in a separate PIXIE group. All regions are from donor B004.",
+      "caption": "Figure S7. One-label-per-cluster reference-agreement ceilings for the frozen B004 cluster assignments across 203,220 shared-23 eligible cells. Bars use pooled cells. Points use one cluster-majority label computed within each of the eight regions.",
       "native_notebook": "notebooks/final_figures/figure_s05_reference_bounds.ipynb"
     },
     "S8": {
@@ -230,12 +225,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S8.png",
-          "sha256": "c990d642bb43e69cbe54506474c574a77ec929af543933f65c65c22ff75fe5e6"
+          "sha256": "471a082d8d334c7f14dda659f1670858904ab09e18d802affb43589bad53ee65",
+          "part": null
         }
       ],
-      "caption": "Figure S8. Reference-agreement decomposition across clustering methods and models. Results cover the 16 method–model combinations using all-marker means plus fractions. Within each test region, agreement, the gap to the cluster-majority upper bound, and the within-cluster minority-reference-label fraction sum to one. The two regions receive equal weight. Scoring retains the original 28-label vocabulary, including Noise, and numbers within bars are percentages. These arithmetic components do not identify independent biological error mechanisms. Each condition contributes one accepted annotation per cluster. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek).",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "native_notebook": "notebooks/final_figures/figure_s07_agreement_decomposition.ipynb"
+      "caption": "Figure S8. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Within each original B004 test field, the components are shared-23 reference agreement, the gap to the cluster-majority ceiling, and the within-cluster minority-reference fraction. Values average the two test fields equally. Scores use the same 62,369 eligible cells and frozen model assignments as Figure 3.",
+      "native_notebook": "notebooks/final_figures/figure_s07_agreement_decomposition.ipynb",
+      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
     "S9": {
       "source_figure_id": "S10",
@@ -248,12 +244,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S9.png",
-          "sha256": "49498dbbd839564af8fc85d1b6a2004e59bd7b30b233f8fefdc9f538e53875e9"
+          "sha256": "72af00180fc095edf6cb5ba712980aa501a43ffb5180b142d1d099c533590dfe",
+          "part": null
         }
       ],
-      "caption": "Figure S9. Paired effects of adding positive fractions to all-marker means. (A–D) Results for Claude Opus 5.5, GPT-6 Astra, Gemini 4 Argon, and DeepSeek V4.1 Flash 1017, respectively. Points show agreement averaged equally across the two test regions under the original 28-label vocabulary, including Noise. Lines connect the two representations evaluated using the same clustering results. The right-hand column gives the change after adding positive fractions, in percentage points. Each arm contributes one accepted annotation per cluster, with no across-repetition standard deviation or repeatability estimate. Marker means, marker order, anonymous query IDs, label vocabulary, and request batch boundaries are identical within each pair. Only the positive-fraction matrix is added.",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "native_notebook": "notebooks/final_figures/figure_s10_paired_representations.ipynb"
+      "caption": "Figure S9. Paired effects of adding positive fractions to marker means. Results are shown for (A) Gemini 4 Argon, (B) Claude Opus 5.5, (C) GPT-6 Astra, and (D) DeepSeek V4.1 Flash 1017. Points show shared-23 agreement averaged equally across the two original B004 test fields. Paired points use the same eligible cells, fixed clustering method, and original annotation inputs.",
+      "native_notebook": "notebooks/final_figures/figure_s10_paired_representations.ipynb",
+      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
     "S10": {
       "source_figure_id": "S8",
@@ -266,29 +263,29 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "24508db967370b59233411de01f23ab10307de6cc72025672cebb3f45ec94655"
+          "sha256": "1428a2d42a7837196ac4ff4c99cc28482576be139c64e8dff1f0e0b82804ac01",
+          "part": null
         }
       ],
-      "caption": "Figure S10. LLM input-representation controls using B004 clustering results. (A–D) Reference agreement for GPT-6 Astra, Claude Opus 5.5, Gemini 4 Argon, and DeepSeek V4.1 Flash 1017, respectively, averaged equally across the two test regions. Rows identify clustering methods in the Figure 3C order. Columns compare selected marker names, selected marker means, all-marker means, and all-marker means plus fractions. Up to six markers per cluster were selected without cell- or cluster-specific reference assignments, while the full representations retain all 47 markers. Each condition contributes one accepted annotation per cluster under the original 28-label vocabulary, including Noise. All 64 representation conditions delivered every planned prediction (Tables S8a–S8d). F1 is the harmonic mean of precision and recall. Macro-F1 is the unweighted mean of the class-specific F1 scores.",
-      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json",
-      "replay": "scripts/replay_completed_reviewer47.py",
+      "caption": "Figure S10. LLM input-representation controls using B004 clustering results. Panels show (A) Gemini 4 Argon, (B) Claude Opus 5.5, (C) GPT-6 Astra, and (D) DeepSeek V4.1 Flash 1017. The 64 complete annotation conditions compare selected marker names, selected marker means, means for all 47 markers, and all-marker means with positive fractions. The two original B004 test fields contribute equally. We mapped the archived outputs to the shared-23 vocabulary and scored all conditions on the same 62,369 eligible cells. Assignments outside the shared vocabulary counted as disagreements.",
       "native_notebook": "notebooks/final_figures/figure_s08_marker_representation_controls.ipynb",
-      "renderer": "scripts/render_reviewer47_figures.py"
+      "renderer": "scripts/render_reviewer47_figures.py",
+      "replay": "scripts/replay_completed_reviewer47.py",
+      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
     },
     "S11": {
       "source_figure_id": "S11",
-      "panels": [
-        "A"
-      ],
+      "panels": [],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "82afe9e5936087e3fb001e779eb000f094b6bd6bfef8017d4c5a927f9f2c0147"
+          "sha256": "8e110e9c1115b245a33ed6e301fd0b64fe808a6b42a8db488ea0d97bdc78c3b3",
+          "part": null
         }
       ],
-      "caption": "Figure S11. Marker-expression profiles of model-annotated CD8+ T groups. (A) Profiles of cells in clusters assigned CD8+ T by a cross-model summary. Each cluster receives its most frequent label across Astra, Opus 5.5, Argon, and DeepSeek, with ties resolved in that order without reference assignments. Each model contributes one accepted prediction per cluster. All 47 stored marker channels are shown, including CD123 and CDX2. Dot color represents mean stored processed expression, min–max scaled independently by marker across the four method groups, without further transformation. Dot size represents the fraction of strictly positive processed values. These fractions are not validated measures of biological marker positivity. Profiles reflect combined clustering and annotation assignments and neither independently validate labels nor measure repeated-call consistency. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek). n is the number of cells in each displayed method group. Marker symbols refer to measured protein channels, rather than gene-expression measurements.",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "native_notebook": "notebooks/final_figures/figure_s11_cd8_profiles.ipynb"
+      "caption": "Figure S11. Marker-expression profiles of model-annotated CD8+ T groups. Profiles of cells in clusters assigned CD8+ T by a cross-model summary. Each cluster receives its most frequent label across Astra, Opus 5.5, Argon, and DeepSeek, with ties resolved in that order without reference assignments. Each model contributes one accepted prediction per cluster. All 47 stored marker channels are shown, including CD123 and CDX2. Dot color represents mean stored processed expression, min–max scaled independently by marker across the four method groups, without further transformation. Dot size represents the positive fraction for each marker in the group. These fractions are not validated as indicators of whether cells express the marker. Profiles reflect combined clustering and annotation assignments and neither independently validate labels nor measure repeated-call consistency. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek). n is the number of cells in each method group. Marker symbols refer to measured protein channels, rather than gene-expression measurements.",
+      "native_notebook": "notebooks/final_figures/figure_s11_cd8_profiles.ipynb",
+      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
     "S12": {
       "source_figure_id": "S12",
@@ -300,30 +297,25 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "2eab60e846d1d233e31555da4bd989c19f31418bbc1a3ae0d05da7cc74c4cd07"
+          "sha256": "db7c1b87c9aba13b169092261aa5befc25da5fb330c986ed76a6bae9d1cb8369",
+          "part": null
         }
       ],
-      "caption": "Figure S12. Cross-donor clustering results and SpatialSort comparisons across random seeds. (A,B) Purity and adjusted Rand index (ARI), respectively, against the original 28-label vocabulary, including Noise. Each donor's eight regions receive equal weight (Table S14a). (C) Global common-cell partition ARI between SpatialSort seeds 42 and 43 within each donor. SpatialSort ran for 50 sweeps with five double Metropolis–Hastings (DMH) iterations per sweep. Seed 42 supplies the primary partition. Seed 43 is used only to compare clustering results across random seeds, without separate annotation calls. This comparison does not establish convergence.",
-      "scored_inputs": "data/frozen/donor47_deepseek_completion_20261116/manifest.json",
-      "renderer": "scripts/render_donor47_figures.py"
+      "caption": "Figure S12. Cross-donor clustering results and SpatialSort comparisons across random seeds. (A,B) Clustering purity and adjusted Rand index (ARI), respectively, against shared-23 reference labels in B005 and B006. The eight fields contribute equally within each donor. B005 has 270,216 eligible cells and B006 has 285,973. (C) Global common-cell partition ARI compares SpatialSort seeds 42 and 43 on the original full cell population and uses partition memberships only. Seed 42 supplies the primary partition.",
+      "renderer": "scripts/render_donor47_figures.py",
+      "scored_inputs": "data/frozen/donor47_deepseek_completion_20261116/manifest.json"
     },
     "S13": {
-      "source_figure_id": "S13",
-      "panels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "source_figure_id": null,
+      "panels": [],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S13.png",
-          "sha256": "1da2457630c0b40503df394b475d23ee9fc3feefc29e0b807016d30dd36e7520"
+          "sha256": "6278936313e60dfbb65f9a2a8ada8b3220c382985e03608f71345168c027f9e2",
+          "part": null
         }
       ],
-      "caption": "Figure S13. Evaluation using the original 28-label and projected 23-label vocabularies. (A,B) Agreement using the original 28-label vocabulary and the projected 23-label vocabulary in B005. (C,D) The corresponding comparison in B006. Each panel averages eight regions equally. Both vocabularies are evaluated on the same reference-eligible cells. The reference-only mask excludes ITLN+ Epithelial, Noise, and PDPN+ Stromal cells, retaining 270,216 cells in B005 and 285,973 in B006 (Tables S15a–S15b). Predictions outside the projected vocabulary remain errors. The comparison reuses the same accepted predictions generated under the original 28-label vocabulary, without additional annotation calls or prediction-dependent exclusions. ITLN stands for intelectin, and PDPN stands for podoplanin. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek).",
-      "scored_inputs": "data/frozen/donor47_deepseek_completion_20261116/manifest.json",
-      "renderer": "scripts/render_donor47_figures.py"
+      "caption": "Figure S13. Reference agreement under the original 28-label vocabulary and harmonized 23-label vocabulary. All three estimates use the same 2,046,305 eligible Yang cells, frozen K=300 Leiden partitions, and scoring weights across eight HuBMAP donors. The first estimate scores predictions from the 28-label prompt using the original vocabulary. The second maps those same predictions and reference labels to the shared 23-label vocabulary. The third uses predictions from an annotation set prompted with the shared 23-label vocabulary. Reference agreement is averaged equally across fields within each donor and equally across donors."
     },
     "S14": {
       "source_figure_id": null,
@@ -331,27 +323,67 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S14.png",
-          "sha256": "e18d954d8f1630ff20b316ba52cf2044a7158b98a54b943d2f337c732143057d"
+          "sha256": "5e4183b4b923c9e12ea04806138a713a4621f47f9b48cde1ee355bcc36666f28",
+          "part": null
         }
       ],
-      "caption": "Figure S14. Spatial distribution of reference-labeled cells across the 24 study regions. Columns show B004, B005, and B006, and rows align the eight anatomical sites. Each dot represents one benchmark cell at its tissue coordinates. Colors show the dataset reference cell-type annotations, including Noise. All panels use the same spatial scale. The scale bar represents 2,000 pixels in the source images."
+      "caption": "Figure S14. Spatial distribution of reference-labeled cells across the 24 study regions. Columns show B004, B005, and B006, and rows align the eight anatomical sites. Each dot represents one benchmark cell at its tissue coordinates. Colors show the shared reference labels of the 759,409 eligible cells. The other 50,141 cells remain visible in faint gray for spatial context. All panels use the same spatial scale. The scale bar represents 2,000 pixels in the source images."
     },
     "S15": {
       "source_figure_id": "S15",
+      "panels": [],
+      "images": [
+        {
+          "path": "figures/current_manuscript/PNG/Figure_S15.png",
+          "sha256": "92fbbcb782b14cd236dfd1ab012ce00814b172c43f250a2d7645ecb070ce07cb",
+          "part": null
+        }
+      ],
+      "caption": "Figure S15. Sensitivity to making Noise a permissible model-assigned label in B004. Two saved annotation pairs used the frozen K=300 Leiden partition and GPT-6.2 Astra at maximum reasoning effort. Each pair contains one accepted annotation set with Noise available and one with Noise unavailable. All four sets were mapped to the shared 23-label vocabulary and scored on the same 62,369 reference-eligible cells, with equal weight for transverse colon and mid-jejunum. Assignments outside the shared vocabulary count as errors. Left, cell-level reference agreement. Right, fixed-23-label macro-F1 on a 0–1 scale. Availability of Noise changed reference agreement by −1.30 percentage points in the first pair and +1.60 points in the second pair.",
+      "renderer": "scripts/render_figure_s15.py",
+      "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json"
+    },
+    "S16": {
+      "source_figure_id": null,
       "panels": [
         "A",
         "B"
       ],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S15.png",
-          "sha256": "e2dee07453be5fb82ecf130a90c6df8c2d83da5f25a7d3d1abea1751785c71e8"
+          "path": "figures/current_manuscript/PNG/Figure_S16.png",
+          "sha256": "975b9fe238049677f2e7a67b3988abb9da1fec3095f3e61b8631295291c91fc9",
+          "part": null
         }
       ],
-      "caption": "Figure S15. Noise sensitivity of B004 Leiden annotation. (A) Reference agreement and macro-F1 from four OpenAI Batch calls using GPT-6.2 Astra at maximum reasoning, one per condition. (B) Change in agreement when Noise was an eligible prediction. Pairs 1 and 2 use the calls from the counted and excluded columns of A, respectively. Both pairs were scored under both reference policies. Scores equally weight transverse colon and mid-jejunum. Counting reference Noise retains 69,576 cells and uses 28 labels for macro-F1. Excluding it retains 63,862 cells and uses 27 labels.",
-      "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json",
-      "renderer": "scripts/render_figure_s15.py"
+      "caption": "Figure S16. Reference agreement with and without gray-dot maps for HuBMAP intestinal clusters at K=200. GPT-6 Sol used maximum reasoning to annotate 384 selected cluster slices from 64 fields across eight donors. Each of two passes compared cluster-level summaries for 47 protein markers with the same summaries plus one two-panel gray-dot map per target, yielding 1,536 saved annotations. Both arms were projected to shared-23 and evaluated on the same reference-eligible cells. Scores weight cells equally within a field and weight donors, regions, and passes equally. (A) Reference agreement and paired change for rank bands 1–6 (672,057 eligible cells), 1–2 (355,271), and 3–6 (316,786). At ranks 1–6, agreement increased from 42.99% to 48.44%. The gains were 3.88 and 7.03 percentage points in the two passes. Weighting eligible cells equally across fields gave 37.04% and 43.63%, a 6.59-point increase. (B) Regional change for ranks 1–2. Symbols show each pass and their mean. Horizontal segments show the range of means obtained by omitting one donor at a time. Ileum and mid-jejunum each exceeded 10 points in both passes. The ileum mean was 55.20 points in two previously examined fields and 6.77 points in the other six. The mid-jejunum mean was 14.47 points across all donors and 6.04 points after omitting B012. The paired estimates describe the selected clusters in this eight-donor dataset."
+    },
+    "S17": {
+      "source_figure_id": null,
+      "panels": [
+        "A",
+        "B"
+      ],
+      "images": [
+        {
+          "path": "figures/current_manuscript/PNG/Figure_S17.png",
+          "sha256": "d71a173b2aadb6243c744d43287d61a2107d7ef44dfd1a2d36fa1984275bacf3",
+          "part": null
+        }
+      ],
+      "caption": "Figure S17. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible Yang cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. The two K=100 runs used the same partitions, marker profiles, instructions, and cluster grouping. K values are evenly spaced for display and the two observations at K=100 are offset. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. Across the displayed runs, the highest equal-donor reference agreement (61.41%) and field-averaged macro-F1 (0.4558) occurred at K=100. Rare-label recall peaked at K=50 (62.06%). The two K=100 runs differed by 1.45 percentage points and agreed on 740 of 800 cluster labels. The sweep is exploratory."
+    },
+    "S18": {
+      "source_figure_id": null,
+      "panels": [],
+      "images": [
+        {
+          "path": "figures/current_manuscript/PNG/Figure_S18.png",
+          "sha256": "a92c5bce94036d224cb90f1c13e34b8d15605c7ae5553720642430b510efa791",
+          "part": null
+        }
+      ],
+      "caption": "Figure S18. Repeatability of shared-23 annotation at K=300. Three annotation sets used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible Yang cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%)."
     }
-  },
-  "caption_scoring_update_docx_sha256": "ba3453ce646c4322c70af4c93a401efc5e28b64454b6d84e08ce44f4d4cf78bd"
+  }
 }

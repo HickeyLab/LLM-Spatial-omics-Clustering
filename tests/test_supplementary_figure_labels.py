@@ -41,30 +41,46 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
             self.assertIn(f'Supplementary Figure S4{panel}', source)
         self.assertNotIn('/Users/', source)
 
-    def test_navigation_lists_every_current_supplement(self):
+    def test_navigation_uses_the_current_figure_map(self):
         index = json.loads((ROOT / 'configs/manuscript_display_crosswalk.json').read_text())
         records = index['figures']
-        expected_ids = {str(i) for i in range(1, 6)} | {f'S{i}' for i in range(1, 16)}
+        expected_ids = {str(i) for i in range(1, 5)} | {f'S{i}' for i in range(1, 19)}
         self.assertEqual(set(records), expected_ids)
+        manifest_path = ROOT / index['current_artwork_manifest']
+        artwork_manifest = json.loads(manifest_path.read_text())
+        self.assertEqual(artwork_manifest['figure_count'], len(expected_ids))
+        self.assertEqual(artwork_manifest['png_count'], 25)
         caption_path = ROOT / 'figures/current_manuscript/Figure_captions.txt'
-        artwork_manifest = json.loads((ROOT / index['current_artwork_manifest']).read_text())
         self.assertEqual(hashlib.sha256(caption_path.read_bytes()).hexdigest(),
                          artwork_manifest['captions_sha256'])
         self.assertEqual(caption_path.read_text().strip().split('\n\n'),
                          [record['caption'] for record in records.values()])
-        for name in ['docs/figure_map.md', 'notebooks/final_figures/README.md']:
-            text = (ROOT / name).read_text()
-            for figure_id, record in records.items():
-                self.assertIn(f'| {figure_id}. ', text)
-                self.assertTrue(record['caption'].startswith(f'Figure {figure_id}. '))
-                if 'native_notebook' in record:
-                    self.assertIn(Path(record['native_notebook']).name, text)
-                for entry in record['images']:
-                    image = ROOT / entry['path']
-                    self.assertIn(image.name, text)
-                    self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), entry['sha256'])
-        self.assertEqual(sum(len(r['images']) for r in records.values()), 22)
-        self.assertEqual(len(records['S5']['images']), 3)
+
+        figure_map = (ROOT / 'docs/figure_map.md').read_text()
+        notebook_index = (ROOT / 'notebooks/final_figures/README.md').read_text()
+        self.assertIn('../../docs/figure_map.md', notebook_index)
+        self.assertNotIn('figures/current_manuscript/PNG/', notebook_index)
+        images = {}
+        for figure_id, record in records.items():
+            self.assertIn(f'| {figure_id}. ', figure_map)
+            self.assertTrue(record['caption'].startswith(f'Figure {figure_id}. '))
+            if 'native_notebook' in record:
+                self.assertIn(Path(record['native_notebook']).name, figure_map)
+            for entry in record['images']:
+                image = ROOT / entry['path']
+                self.assertIn(image.name, figure_map)
+                self.assertNotIn(image, images)
+                self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), entry['sha256'])
+                images[image] = entry['sha256']
+
+        self.assertEqual(len(images), 25)
+        self.assertEqual(images, {manifest_path.parent / entry['filename']: entry['sha256']
+                                  for entry in artwork_manifest['files']})
+        self.assertEqual(set(images), set((manifest_path.parent / 'PNG').glob('*.png')))
+        self.assertEqual([Path(entry['path']).name for entry in records['4']['images']],
+                         ['Figure_4.png', 'Figure_4_Continuation.png'])
+        self.assertEqual([Path(entry['path']).name for entry in records['S5']['images']],
+                         [f'Figure_S5_part_{part}.png' for part in 'ABC'])
 
 
 if __name__ == '__main__':

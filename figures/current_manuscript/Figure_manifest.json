@@ -1,30 +1,25 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-11-19T22:18:16.295150+00:00",
-  "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised",
-  "source_manuscript_docx_sha256": "ba3453ce646c4322c70af4c93a401efc5e28b64454b6d84e08ce44f4d4cf78bd",
+  "created_utc": "2026-12-01T19:22:03.943639+00:00",
+  "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
+  "source_manuscript_version": "Working revised manuscript",
+  "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-11-19T17:16:09.316451-05:00 America/New_York",
-  "figure_count": 20,
-  "png_count": 22,
-  "numbering": "Current manuscript labels. Figure S5 is supplied in three parts A, B and C.",
+  "source_saved_export_time_local": "2026-12-01T14:16:27.947063-05:00 America/New_York",
+  "figure_count": 22,
+  "png_count": 25,
+  "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a D continuation. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
   "strict_all_elements_600dpi_certification": false,
   "known_source_limits": [
     {
-      "figure": "1",
-      "panel": "A",
-      "item": "Original raster workflow illustrations",
-      "strict_diagram_600dpi_met": false,
-      "required_user_input": "Use an editable original, vector export or genuine higher-resolution source to certify the workflow at final placement.",
-      "status": "The restored original workflow includes raster artwork. Native diagram resolution was not certified."
+      "item": "Retained schematic artwork and image thumbnails",
+      "status": "Embedded illustration and thumbnail resolution has not been independently certified."
     },
     {
-      "figure": "1, 2, 3 and 4",
-      "item": "Microscopy-like thumbnails and CODEX image stacks retained in workflow artwork",
-      "status": "Original photographic versus schematic provenance and calibration metadata were not verified. No scale bar, stain, objective or magnification metadata was invented.",
-      "required_user_input": "Confirm which retained image thumbnails are actual micrographs and supply original calibrated images plus scale, staining and magnification metadata where applicable, or confirm that the thumbnails are schematic."
+      "item": "Available manuscript artwork resolution",
+      "status": "The package uses verified higher-resolution placement artwork when available and the exact saved attachment for other placements. The effective raster resolution at the manuscript display width is recorded per file."
     }
   ],
   "files": [
@@ -32,39 +27,45 @@
       "current_figure": "1",
       "part": null,
       "filename": "PNG/Figure_1.png",
-      "sha256": "2c80f63e966b22a6b1de145f38b772c19146aa44682d3971d5193a223d78b2e6",
-      "bytes": 492372,
+      "sha256": "ddc7f2b9efa4fe823e173f36f979c9c11d42d11449f0bc259f7000d1fef17a3f",
+      "bytes": 1206081,
       "dimensions_px": [
-        1586,
-        1648
+        3839,
+        3989
       ],
       "mode": "RGB",
       "dpi_metadata": [
-        247.8532,
-        247.8532
+        599.9988,
+        599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
-        1586,
-        1648
+        1971,
+        2048
       ],
+      "live_docx_image_sha256": "28370b53121742531525f92bd29c5631c3221cb3203ac79d0e7ad55d9a36f80b",
       "live_display_width_inches": 6.4,
-      "native_export_pixels_per_display_inch": 247.8125,
+      "live_display_height_inches": 6.6500656167979,
+      "native_export_pixels_per_display_inch": 599.84375,
       "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.0
+        "filter": "BICUBIC",
+        "mae_0_255": 0.51953
       },
-      "live_docx_image_sha256": "2c80f63e966b22a6b1de145f38b772c19146aa44682d3971d5193a223d78b2e6",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 6.646153762029746
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "2",
       "part": null,
       "filename": "PNG/Figure_2.png",
-      "sha256": "742734d5b8025987b7965206427030246df3e0c760369d0c5a0a3b5637088d06",
-      "bytes": 651609,
+      "sha256": "478ee91fd9c39df3d627019ffd50af33606959efc959778c68d7e4f99c900e22",
+      "bytes": 591697,
       "dimensions_px": [
         1455,
         1800
@@ -75,27 +76,33 @@
         244.1448
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "saved_manuscript_attachment",
       "live_docx_image_dimensions_px": [
         1455,
         1800
       ],
+      "live_docx_image_sha256": "478ee91fd9c39df3d627019ffd50af33606959efc959778c68d7e4f99c900e22",
       "live_display_width_inches": 5.96,
+      "live_display_height_inches": 7.373195538057743,
       "native_export_pixels_per_display_inch": 244.1275167785235,
       "live_content_match": {
-        "filter": "BOX",
+        "filter": "exact bytes",
         "mae_0_255": 0.0
       },
-      "live_docx_image_sha256": "742734d5b8025987b7965206427030246df3e0c760369d0c5a0a3b5637088d06",
-      "source": "verified_native28_rescore_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ba3453ce646c4322c70af4c93a401efc5e28b64454b6d84e08ce44f4d4cf78bd",
-      "live_display_height_inches": 7.372061461067367
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "08da9a712ff97f850e46a659fe9f4565c4de931451e6c531b5e986f404f49468",
-      "bytes": 745862,
+      "sha256": "1d8b18a592bb0be73d1c93a6f9873e7717fda2d08992c4c2a1f97331494299cf",
+      "bytes": 620835,
       "dimensions_px": [
         1598,
         1487
@@ -106,123 +113,73 @@
         260.2992
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "saved_manuscript_attachment",
       "live_docx_image_dimensions_px": [
         1598,
         1487
       ],
+      "live_docx_image_sha256": "1d8b18a592bb0be73d1c93a6f9873e7717fda2d08992c4c2a1f97331494299cf",
       "live_display_width_inches": 6.14,
+      "live_display_height_inches": 5.713503937007874,
       "native_export_pixels_per_display_inch": 260.26058631921825,
       "live_content_match": {
-        "filter": "BOX",
+        "filter": "exact bytes",
         "mae_0_255": 0.0
       },
-      "live_docx_image_sha256": "08da9a712ff97f850e46a659fe9f4565c4de931451e6c531b5e986f404f49468",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 5.714923447069117
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "4",
-      "part": null,
+      "part": "A–C",
       "filename": "PNG/Figure_4.png",
-      "sha256": "078aff5be1c6ad1c511ab8a72afed32aa8421b7099cd8302fa86ef3222432bac",
-      "bytes": 1313009,
+      "sha256": "a60b787583cfc349907347a1561d8b473a5680af204ea8aabbc5eea2d3edb154",
+      "bytes": 1621276,
       "dimensions_px": [
-        3949,
-        3458
+        3810,
+        3666
       ],
-      "mode": "RGBA",
+      "mode": "RGB",
       "dpi_metadata": [
-        621.8428,
-        621.8428
+        599.9988,
+        599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        1793
+        1971
       ],
+      "live_docx_image_sha256": "12a1c1b841636c8f56ed7f928aa0bdbd26674062c8deb3f6d0d7bd965226b6ab",
       "live_display_width_inches": 6.35,
-      "native_export_pixels_per_display_inch": 621.8897637795276,
-      "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 1.339795
-      },
-      "live_docx_image_sha256": "3d18ebe40dac60d277205acea414fbd2672cf9d891633118d6e4fbee2259edba",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 5.558692038495188
-    },
-    {
-      "current_figure": "5",
-      "part": null,
-      "filename": "PNG/Figure_5.png",
-      "sha256": "c2b7fcb9a231e038d3bd025c2631da5e647951a74e36184181cc240c205dbe3e",
-      "bytes": 195555,
-      "dimensions_px": [
-        1909,
-        795
-      ],
-      "mode": "RGBA",
-      "dpi_metadata": [
-        315.087,
-        315.087
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        1909,
-        795
-      ],
-      "live_display_width_inches": 6.06,
-      "native_export_pixels_per_display_inch": 315.016501650165,
+      "live_display_height_inches": 6.1057688101487315,
+      "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 0.0
+        "mae_0_255": 1.752059
       },
-      "live_docx_image_sha256": "c2b7fcb9a231e038d3bd025c2631da5e647951a74e36184181cc240c205dbe3e",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 2.52
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 45,
+        "r": 0,
+        "b": 45
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
-      "current_figure": "S1",
-      "part": null,
-      "filename": "PNG/Figure_S1.png",
-      "sha256": "866b3adbaeb74139fa22762434eda317fa469a925b7bae995513f6f952d1dbc9",
-      "bytes": 207096,
+      "current_figure": "4",
+      "part": "D",
+      "filename": "PNG/Figure_4_Continuation.png",
+      "sha256": "24dc1cbeb22c51db51b2a79563877433f5f0c8d8875d13b509f9798c66eca499",
+      "bytes": 2266148,
       "dimensions_px": [
-        1313,
-        1843
-      ],
-      "mode": "RGBA",
-      "dpi_metadata": [
-        258.36879999999996,
-        258.36879999999996
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        1313,
-        1843
-      ],
-      "live_display_width_inches": 5.08,
-      "native_export_pixels_per_display_inch": 258.46456692913387,
-      "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.0
-      },
-      "live_docx_image_sha256": "866b3adbaeb74139fa22762434eda317fa469a925b7bae995513f6f952d1dbc9",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 7.134348206474191
-    },
-    {
-      "current_figure": "S2",
-      "part": null,
-      "filename": "PNG/Figure_S2.png",
-      "sha256": "cd6afb5e7364b7d41ca28da0f678b026b35047d2f1a1bdcac8d29ef369c399b1",
-      "bytes": 506988,
-      "dimensions_px": [
-        3414,
-        2563
+        3810,
+        1794
       ],
       "mode": "RGBA",
       "dpi_metadata": [
@@ -230,27 +187,107 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        1537
+        964
       ],
-      "live_display_width_inches": 5.69,
+      "live_docx_image_sha256": "e00372aab32cb295168517712b6fba99859b9efc07efd08bb9de5a0528e05163",
+      "live_display_width_inches": 6.35,
+      "live_display_height_inches": 2.9893842957130357,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BICUBIC",
-        "mae_0_255": 0.873035
+        "mae_0_255": 1.595904
       },
-      "live_docx_image_sha256": "48c488318f9f06021cd69cc6aa33509644fe921d9d68cefd67c7d8645d8c6965",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 4.271876640419947
+      "live_docx_crop_1_over_100000": {
+        "l": 7,
+        "t": 0,
+        "r": 7,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S1",
+      "part": null,
+      "filename": "PNG/Figure_S1.png",
+      "sha256": "26c962bd4d9647c8e56f5d0e252dd7917f80aa6648aa65cf4e1c2dc846c40fff",
+      "bytes": 551238,
+      "dimensions_px": [
+        3900,
+        5125
+      ],
+      "mode": "RGB",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        1558,
+        2048
+      ],
+      "live_docx_image_sha256": "286bff437e6c1e7297edd48fc0ea8e02cc283228bbb2d5ea5b0e2c136191f7e6",
+      "live_display_width_inches": 5.08,
+      "live_display_height_inches": 6.675640857392826,
+      "native_export_pixels_per_display_inch": 767.7165354330708,
+      "live_content_match": {
+        "filter": "BOX",
+        "mae_0_255": 1.890741
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 15,
+        "r": 0,
+        "b": 15
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S2",
+      "part": null,
+      "filename": "PNG/Figure_S2.png",
+      "sha256": "6d65478ed4172ba5d69656b6836e35b354c5a87d81e6211c69576343842850f2",
+      "bytes": 421726,
+      "dimensions_px": [
+        3900,
+        3146
+      ],
+      "mode": "RGB",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        1652
+      ],
+      "live_docx_image_sha256": "0acf8d1eec4e8f906f9e4348cedb978f0ad22240e52fa92a9f62cab552b504d1",
+      "live_display_width_inches": 5.69,
+      "live_display_height_inches": 4.589933289588801,
+      "native_export_pixels_per_display_inch": 685.4130052724076,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.328943
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 2,
+        "t": 0,
+        "r": 2,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S3",
       "part": null,
       "filename": "PNG/Figure_S3.png",
-      "sha256": "a0c364d2e337763c7eabef418b21117d2a42d9b94642cdbf617fc30707d10b41",
-      "bytes": 654031,
+      "sha256": "0761ac362c490a05285ac473083c4dbb7ef9f087eb0f42665ad5abf475c3191f",
+      "bytes": 522620,
       "dimensions_px": [
         3432,
         2312
@@ -261,433 +298,221 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
         1380
       ],
+      "live_docx_image_sha256": "54eb68d27745145000ce1bfee28691e301caf49ce60e921af0150fd64aae6f91",
       "live_display_width_inches": 5.72,
+      "live_display_height_inches": 3.851466535433071,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.898796
+        "filter": "BOX",
+        "mae_0_255": 0.709597
       },
-      "live_docx_image_sha256": "e191eb5e17b5760a1d28df9eb65b6a3c57984b4b9e1d514abd670249c82eac3f",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 3.851466535433071
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 37,
+        "r": 0,
+        "b": 37
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S4",
       "part": null,
       "filename": "PNG/Figure_S4.png",
-      "sha256": "1cd5cbb377e7ec5028d02d9366ce25fd38c1935fc57bad13f7c2c998b80be8cf",
-      "bytes": 2591231,
+      "sha256": "1411ea3755d904417c83213939c35cd3bdb4a97b47b57fb2b12988a9d72f3096",
+      "bytes": 1528649,
       "dimensions_px": [
         3114,
-        3045
+        3047
       ],
-      "mode": "RGBA",
+      "mode": "RGB",
       "dpi_metadata": [
         599.9988,
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
-        2048,
-        2003
+        2046,
+        2002
       ],
+      "live_docx_image_sha256": "2ee05acab7a770e3fb1a337f49c2119fc0998e0fd8f7ed94ce97daaa595d74d0",
       "live_display_width_inches": 5.19,
+      "live_display_height_inches": 5.078333333333333,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.511264
+        "filter": "BOX",
+        "mae_0_255": 1.118936
       },
-      "live_docx_image_sha256": "2854238d494e72926ecd232db4896adc31fdbd356f29cdec137ac2caa33fba51",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 5.0782152230971125
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S5",
       "part": "A",
       "filename": "PNG/Figure_S5_part_A.png",
-      "sha256": "b1e47ff059c298d0b994fdfbc5b84d9876f3deecdaf905fcf318dcfd6a2d2bb4",
-      "bytes": 234508,
+      "sha256": "a55b639ff048ee388f321ed777ac8af1fa985d5f1ca7e2f644adf83d38299193",
+      "bytes": 78064,
       "dimensions_px": [
-        3702,
-        1294
+        2048,
+        716
       ],
       "mode": "RGB",
       "dpi_metadata": [
-        659.8919999999999,
-        659.8919999999999
+        359.9942,
+        359.9942
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "saved_manuscript_attachment",
       "live_docx_image_dimensions_px": [
         2048,
         716
       ],
+      "live_docx_image_sha256": "a55b639ff048ee388f321ed777ac8af1fa985d5f1ca7e2f644adf83d38299193",
       "live_display_width_inches": 5.61,
-      "native_export_pixels_per_display_inch": 659.8930481283422,
+      "live_display_height_inches": 1.9649234470691164,
+      "native_export_pixels_per_display_inch": 365.06238859180036,
       "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.333199
+        "filter": "exact bytes",
+        "mae_0_255": 0.0
       },
-      "live_docx_image_sha256": "1a95bfeb429d3b7e8bf3c2df6386f7f650306b57aeae30f2a5a31e335727cd36",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 1.9649234470691164
+      "live_docx_crop_1_over_100000": {
+        "l": 92,
+        "t": 0,
+        "r": 92,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S5",
       "part": "B",
       "filename": "PNG/Figure_S5_part_B.png",
-      "sha256": "87e32657bcb5e927ebba73154eded40a219ed5e38f0500d985d0ed545a442303",
-      "bytes": 290035,
+      "sha256": "81002502e72c1e781d06201ea60e42b53c6933f08e1355ebba9e27bf7f8f36b1",
+      "bytes": 172022,
       "dimensions_px": [
-        3425,
-        1280
+        3114,
+        1164
       ],
-      "mode": "RGBA",
+      "mode": "RGB",
       "dpi_metadata": [
-        659.8919999999999,
-        659.8919999999999
+        599.9988,
+        599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        765
+        766
       ],
+      "live_docx_image_sha256": "a195330380bcf37734488cb62954bb330457cc3e94a73a217f650e8fa88b27c5",
       "live_display_width_inches": 5.19,
-      "native_export_pixels_per_display_inch": 659.9229287090558,
+      "live_display_height_inches": 1.94,
+      "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.799869
+        "filter": "BOX",
+        "mae_0_255": 0.947082
       },
-      "live_docx_image_sha256": "a9381e3d902daea8819e5c725f984f6af54aaaff8dd0e2ac92d437c4d78140a7",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 1.940761154855643
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 30,
+        "r": 0,
+        "b": 30
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S5",
       "part": "C",
       "filename": "PNG/Figure_S5_part_C.png",
-      "sha256": "34a44ce9c8cc61ca25f80c94bdda82d1b896b9faf6e29e241a4801ffa3953311",
-      "bytes": 615866,
+      "sha256": "d55c6e677dd703f723d46808dd9357b39cb0bf9e56985a17892067a0942b19df",
+      "bytes": 614628,
       "dimensions_px": [
-        3154,
-        2636
+        2868,
+        2394
       ],
       "mode": "RGB",
       "dpi_metadata": [
-        659.8919999999999,
-        659.8919999999999
+        599.9988,
+        599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        1712
+        1710
       ],
+      "live_docx_image_sha256": "1ac58d7cd508f3aae6ba67b9fb5d0e141a05660c45867fed354a799a25301cc2",
       "live_display_width_inches": 4.78,
-      "native_export_pixels_per_display_inch": 659.8326359832636,
+      "live_display_height_inches": 3.99,
+      "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.978634
+        "filter": "BICUBIC",
+        "mae_0_255": 1.322394
       },
-      "live_docx_image_sha256": "1c9fc7349965907d24f8a10bc7fbc8e61f33528572b13602efbf938f88c3ca68",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 3.99
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 14,
+        "r": 0,
+        "b": 14
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S6",
       "part": null,
       "filename": "PNG/Figure_S6.png",
-      "sha256": "e13527f523c60d35a1b0a29a0c4918ec0de1aaf53dbd8513601fc4ac12857d54",
-      "bytes": 3313773,
+      "sha256": "7f0edc33794afafabef81213c512fd6f7f589a8beef1a0375394afe6dffb4138",
+      "bytes": 3020984,
       "dimensions_px": [
-        3794,
-        4302
+        3900,
+        4955
       ],
       "mode": "RGB",
       "dpi_metadata": [
-        659.8919999999999,
-        659.8919999999999
+        599.9988,
+        599.9988
       ],
       "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
-        1806,
+        1612,
         2048
       ],
+      "live_docx_image_sha256": "be9c6ef94db60e31a3612988b8da382c91ecc16f9036e35372a1f7a3672bee00",
       "live_display_width_inches": 5.75,
-      "native_export_pixels_per_display_inch": 659.8260869565217,
+      "live_display_height_inches": 7.305448381452319,
+      "native_export_pixels_per_display_inch": 678.2608695652174,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 1.427436
+        "filter": "BOX",
+        "mae_0_255": 1.212438
       },
-      "live_docx_image_sha256": "41dc98851b71809dc7f13189993a431b49a6525f19c6c0a7bbe2806b57f3f1b9",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 6.518612204724409
+      "live_docx_crop_1_over_100000": {
+        "l": 2,
+        "t": 0,
+        "r": 2,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
       "current_figure": "S7",
       "part": null,
       "filename": "PNG/Figure_S7.png",
-      "sha256": "0435cda294a8eb3b340d560144136818f84c24d7434cc28ccd85ccfd3d01ae55",
-      "bytes": 121312,
-      "dimensions_px": [
-        3180,
-        1104
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        711
-      ],
-      "live_display_width_inches": 5.3,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.193025
-      },
-      "live_docx_image_sha256": "c28b93048a859bc068363a9d7dedb1397355238d605a1892a92dd3b590965d64",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 1.8427690288713912
-    },
-    {
-      "current_figure": "S8",
-      "part": null,
-      "filename": "PNG/Figure_S8.png",
-      "sha256": "c990d642bb43e69cbe54506474c574a77ec929af543933f65c65c22ff75fe5e6",
-      "bytes": 321560,
-      "dimensions_px": [
-        3558,
-        1486
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        855
-      ],
-      "live_display_width_inches": 5.93,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 1.497866
-      },
-      "live_docx_image_sha256": "b5b8f0047932e54685c309c909336e333683741763ce77db74540aea037835b3",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 2.48
-    },
-    {
-      "current_figure": "S9",
-      "part": null,
-      "filename": "PNG/Figure_S9.png",
-      "sha256": "49498dbbd839564af8fc85d1b6a2004e59bd7b30b233f8fefdc9f538e53875e9",
-      "bytes": 209405,
-      "dimensions_px": [
-        3192,
-        1645
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        1055
-      ],
-      "live_display_width_inches": 5.32,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.553911
-      },
-      "live_docx_image_sha256": "76be9820468f2e23a48f19b15739730fe9e5c4d37ee82f3f9c4d034353909d91",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 2.741846019247594
-    },
-    {
-      "current_figure": "S10",
-      "part": null,
-      "filename": "PNG/Figure_S10.png",
-      "sha256": "24508db967370b59233411de01f23ab10307de6cc72025672cebb3f45ec94655",
-      "bytes": 271051,
-      "dimensions_px": [
-        2224,
-        2180
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        630.1486,
-        630.1486
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        2007
-      ],
-      "live_display_width_inches": 3.53,
-      "native_export_pixels_per_display_inch": 630.028328611898,
-      "live_content_match": {
-        "filter": "BILINEAR",
-        "mae_0_255": 0.69229
-      },
-      "live_docx_image_sha256": "11bf9ce8281440270834477693ba0e1fd06408d83d2eef24437c78723f9ffb38",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 3.4593996062992125
-    },
-    {
-      "current_figure": "S11",
-      "part": null,
-      "filename": "PNG/Figure_S11.png",
-      "sha256": "82afe9e5936087e3fb001e779eb000f094b6bd6bfef8017d4c5a927f9f2c0147",
-      "bytes": 310387,
-      "dimensions_px": [
-        3582,
-        734
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        420
-      ],
-      "live_display_width_inches": 5.97,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 1.724355
-      },
-      "live_docx_image_sha256": "d05cd454b09590195b8b8867c8f85c96c1d30311b12744ee550e84cbb4f9cb22",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 1.2215540244969378
-    },
-    {
-      "current_figure": "S12",
-      "part": null,
-      "filename": "PNG/Figure_S12.png",
-      "sha256": "2eab60e846d1d233e31555da4bd989c19f31418bbc1a3ae0d05da7cc74c4cd07",
-      "bytes": 148603,
-      "dimensions_px": [
-        3198,
-        1326
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        849
-      ],
-      "live_display_width_inches": 5.33,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.3926
-      },
-      "live_docx_image_sha256": "fa6f923814a630afa29c220ec1a99a418dbfad0a4e556b13cace05605db64cbe",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 2.21
-    },
-    {
-      "current_figure": "S13",
-      "part": null,
-      "filename": "PNG/Figure_S13.png",
-      "sha256": "1da2457630c0b40503df394b475d23ee9fc3feefc29e0b807016d30dd36e7520",
-      "bytes": 300380,
-      "dimensions_px": [
-        3030,
-        1945
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        2048,
-        1315
-      ],
-      "live_display_width_inches": 5.05,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.5841
-      },
-      "live_docx_image_sha256": "932f4098333ea59dec4d660e4aa7d23332b77fd8764c9d328c127321fec2b546",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 3.239769247594051
-    },
-    {
-      "current_figure": "S14",
-      "part": null,
-      "filename": "PNG/Figure_S14.png",
-      "sha256": "e18d954d8f1630ff20b316ba52cf2044a7158b98a54b943d2f337c732143057d",
-      "bytes": 6701114,
-      "dimensions_px": [
-        1884,
-        4309
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "live_docx_image_dimensions_px": [
-        895,
-        2048
-      ],
-      "live_display_width_inches": 3.14,
-      "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 4.648834
-      },
-      "live_docx_image_sha256": "24d0b1f04b04b51c8915532d5066ccfb50df5232c60e3fe6507c1cdccf981028",
-      "source": "verified_figure_artwork_at_manuscript_display_width",
-      "source_manuscript_docx_sha256": "ec4939e75c85ee3895c9e2a7eb85a98cf9f1ad5cd45b66a9462f7efa315c6a40",
-      "live_display_height_inches": 7.18
-    },
-    {
-      "current_figure": "S15",
-      "part": null,
-      "filename": "PNG/Figure_S15.png",
-      "sha256": "e2dee07453be5fb82ecf130a90c6df8c2d83da5f25a7d3d1abea1751785c71e8",
-      "bytes": 149544,
+      "sha256": "a613e171dcfcb3970d1f3d517b7e6507914092304b68ef89a43935e6d355558b",
+      "bytes": 138002,
       "dimensions_px": [
         3900,
-        1140
+        1324
       ],
       "mode": "RGBA",
       "dpi_metadata": [
@@ -695,55 +520,431 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "display_width_inches": 6.5,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        695
+      ],
+      "live_docx_image_sha256": "1202edf478ca69e7cb814003b37896fe0c4e85d5bb4c34284407271a97bd3a78",
+      "live_display_width_inches": 5.300001093613298,
+      "live_display_height_inches": 1.7992825896762905,
+      "native_export_pixels_per_display_inch": 735.8489047671419,
+      "live_content_match": {
+        "filter": "BOX",
+        "mae_0_255": 0.453805
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 19,
+        "t": 0,
+        "r": 19,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S8",
+      "part": null,
+      "filename": "PNG/Figure_S8.png",
+      "sha256": "471a082d8d334c7f14dda659f1670858904ab09e18d802affb43589bad53ee65",
+      "bytes": 450404,
+      "dimensions_px": [
+        3900,
+        2837
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2047,
+        1489
+      ],
+      "live_docx_image_sha256": "d239760c688954d0e89162847dd2081c87ca0ce68b905bd41d08db26cc7ca5b9",
+      "live_display_width_inches": 5.930001093613298,
+      "live_display_height_inches": 4.313695319335083,
+      "native_export_pixels_per_display_inch": 657.6727286273791,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 1.280125
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S9",
+      "part": null,
+      "filename": "PNG/Figure_S9.png",
+      "sha256": "72af00180fc095edf6cb5ba712980aa501a43ffb5180b142d1d099c533590dfe",
+      "bytes": 211484,
+      "dimensions_px": [
+        3900,
+        2214
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        1163
+      ],
+      "live_docx_image_sha256": "9e48054dbb3602ce7dd5c8deebc10a663ec4fad5da0df3b2c3ac0b00c32d2492",
+      "live_display_width_inches": 5.320001093613298,
+      "live_display_height_inches": 3.0201235783027123,
+      "native_export_pixels_per_display_inch": 733.0825560697684,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.708742
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 16,
+        "r": 0,
+        "b": 16
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S10",
+      "part": null,
+      "filename": "PNG/Figure_S10.png",
+      "sha256": "1428a2d42a7837196ac4ff4c99cc28482576be139c64e8dff1f0e0b82804ac01",
+      "bytes": 338390,
+      "dimensions_px": [
+        3900,
+        2352
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        1235
+      ],
+      "live_docx_image_sha256": "abde98d43d59e70767d9a4ea5fdcdec940325bf30bc09e2ec3f6ed7494721af4",
+      "live_display_width_inches": 6.288275371828521,
+      "live_display_height_inches": 3.7923140857392825,
+      "native_export_pixels_per_display_inch": 620.2018469916255,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.609809
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 4,
+        "t": 0,
+        "r": 4,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S11",
+      "part": null,
+      "filename": "PNG/Figure_S11.png",
+      "sha256": "8e110e9c1115b245a33ed6e301fd0b64fe808a6b42a8db488ea0d97bdc78c3b3",
+      "bytes": 131097,
+      "dimensions_px": [
+        2048,
+        420
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": null,
+      "native_file_copied_byte_exactly": true,
+      "source": "saved_manuscript_attachment",
+      "live_docx_image_dimensions_px": [
+        2048,
+        420
+      ],
+      "live_docx_image_sha256": "8e110e9c1115b245a33ed6e301fd0b64fe808a6b42a8db488ea0d97bdc78c3b3",
+      "live_display_width_inches": 5.97,
+      "live_display_height_inches": 1.2215540244969378,
+      "native_export_pixels_per_display_inch": 343.0485762144054,
+      "live_content_match": {
+        "filter": "exact bytes",
+        "mae_0_255": 0.0
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 113,
+        "r": 0,
+        "b": 113
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S12",
+      "part": null,
+      "filename": "PNG/Figure_S12.png",
+      "sha256": "db7c1b87c9aba13b169092261aa5befc25da5fb330c986ed76a6bae9d1cb8369",
+      "bytes": 170041,
+      "dimensions_px": [
+        3900,
+        1603
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        842
+      ],
+      "live_docx_image_sha256": "d6fc6917d0d60538d76f8f13323ec78de32f8077b5047032a3a3597afbd521a5",
+      "live_display_width_inches": 6.288275371828521,
+      "live_display_height_inches": 2.5846423884514436,
+      "native_export_pixels_per_display_inch": 620.2018469916255,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.450344
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 13,
+        "r": 0,
+        "b": 13
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S13",
+      "part": null,
+      "filename": "PNG/Figure_S13.png",
+      "sha256": "6278936313e60dfbb65f9a2a8ada8b3220c382985e03608f71345168c027f9e2",
+      "bytes": 134085,
+      "dimensions_px": [
+        3900,
+        1350
+      ],
+      "mode": "RGB",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        709
+      ],
+      "live_docx_image_sha256": "8e7a62534aaafecfce55cce669d3ea9fc2d45851220938716ee38a595f513283",
+      "live_display_width_inches": 5.05,
+      "live_display_height_inches": 1.7482666229221346,
+      "native_export_pixels_per_display_inch": 772.2772277227723,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.29018
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S14",
+      "part": null,
+      "filename": "PNG/Figure_S14.png",
+      "sha256": "5e4183b4b923c9e12ea04806138a713a4621f47f9b48cde1ee355bcc36666f28",
+      "bytes": 7252772,
+      "dimensions_px": [
+        2550,
+        4692
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        1112,
+        2046
+      ],
+      "live_docx_image_sha256": "3134d27f3c72b3367fe29b9c7009a884543007cccba2e1ea7d37322f0dcd4e26",
+      "live_display_width_inches": 4.2499956255468065,
+      "live_display_height_inches": 7.819991251093613,
+      "native_export_pixels_per_display_inch": 600.0006175704982,
+      "live_content_match": {
+        "filter": "LANCZOS",
+        "mae_0_255": 4.182841
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S15",
+      "part": null,
+      "filename": "PNG/Figure_S15.png",
+      "sha256": "92fbbcb782b14cd236dfd1ab012ce00814b172c43f250a2d7645ecb070ce07cb",
+      "bytes": 103810,
+      "dimensions_px": [
+        3900,
+        1320
+      ],
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        693
+      ],
+      "live_docx_image_sha256": "0482bbcfa3230d1a042d2c065e04ca804333b1bb3317b64ac325f88227f36e4f",
+      "live_display_width_inches": 6.5,
+      "live_display_height_inches": 2.2,
       "native_export_pixels_per_display_inch": 600.0,
-      "source": "Created from the frozen B004 Noise sensitivity scores and verified in the accepted manuscript.",
-      "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json",
-      "renderer": "scripts/render_figure_s15.py"
-    }
-  ],
-  "prior_public_figure_snapshot": "1b73a57e0b659f7d3233290f082fa4c93f19a23a",
-  "caption_source_snapshots": [
-    {
-      "figures": [
-        "1",
-        "2",
-        "3",
-        "4",
-        "5",
-        "S1",
-        "S2",
-        "S3",
-        "S4",
-        "S5",
-        "S6",
-        "S7",
-        "S8",
-        "S9",
-        "S10",
-        "S11",
-        "S12",
-        "S13",
-        "S14"
-      ],
-      "source_manuscript_docx_sha256": "f05a2b5b7f4313f90f02c78e3dd7618293ed15eb0d0c7ed953e8ea1eddb6b04c"
+      "live_content_match": {
+        "filter": "LANCZOS",
+        "mae_0_255": 0.202069
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 12,
+        "t": 0,
+        "r": 12,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
-      "figures": [
-        "2",
-        "S6"
+      "current_figure": "S16",
+      "part": null,
+      "filename": "PNG/Figure_S16.png",
+      "sha256": "975b9fe238049677f2e7a67b3988abb9da1fec3095f3e61b8631295291c91fc9",
+      "bytes": 268229,
+      "dimensions_px": [
+        3900,
+        1440
       ],
-      "source_manuscript_docx_sha256": "ba3453ce646c4322c70af4c93a401efc5e28b64454b6d84e08ce44f4d4cf78bd",
-      "scope": "Verified scoring vocabulary updates within the prior caption snapshot."
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        756
+      ],
+      "live_docx_image_sha256": "ac0562d5b150ca46b69da5a5ae8c46c0b21fdcab1fafb6934cef59a4b6a6c7c6",
+      "live_display_width_inches": 6.5,
+      "live_display_height_inches": 2.4027777777777777,
+      "native_export_pixels_per_display_inch": 600.0,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.542085
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 70,
+        "t": 0,
+        "r": 70,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     },
     {
-      "figures": [
-        "S15"
+      "current_figure": "S17",
+      "part": null,
+      "filename": "PNG/Figure_S17.png",
+      "sha256": "d71a173b2aadb6243c744d43287d61a2107d7ef44dfd1a2d36fa1984275bacf3",
+      "bytes": 503994,
+      "dimensions_px": [
+        4296,
+        4410
       ],
-      "verified_date": "2026-11-20",
-      "caption_sha256": "2eeb3f67a239ccc33b1753f002f81e6b77cc69b783ccd9e5e59c9f6f05f4b8e5",
-      "scope": "Caption read back from the accepted B004 Noise sensitivity update in the live manuscript."
+      "mode": "RGBA",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        1995,
+        2048
+      ],
+      "live_docx_image_sha256": "0772ffd54fe00365b5bdcf36a58eb89449041933bb63d511282cc853600f1798",
+      "live_display_width_inches": 6.5,
+      "live_display_height_inches": 6.666666666666667,
+      "native_export_pixels_per_display_inch": 660.9230769230769,
+      "live_content_match": {
+        "filter": "BOX",
+        "mae_0_255": 0.282654
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 45,
+        "r": 0,
+        "b": 45
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+    },
+    {
+      "current_figure": "S18",
+      "part": null,
+      "filename": "PNG/Figure_S18.png",
+      "sha256": "a92c5bce94036d224cb90f1c13e34b8d15605c7ae5553720642430b510efa791",
+      "bytes": 194628,
+      "dimensions_px": [
+        3900,
+        2130
+      ],
+      "mode": "RGB",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_higher_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        1119
+      ],
+      "live_docx_image_sha256": "79c5e90428db35eea504ece82f395fd38151186b787ebff44664f6ad56dc0814",
+      "live_display_width_inches": 6.5,
+      "live_display_height_inches": 3.5555555555555554,
+      "native_export_pixels_per_display_inch": 600.0,
+      "live_content_match": {
+        "filter": "BICUBIC",
+        "mae_0_255": 0.461123
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 57,
+        "t": 0,
+        "r": 57,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     }
   ],
-  "captions_sha256": "66562818497d6a31506c24f5b2ff7c6fe35e1aceaea844303c4734e228299d55"
+  "captions_sha256": "46f8477bc6320dc8f2242e9ee8ded7b269e7d012a6eccb3dc7a2b776131aedd0"
 }

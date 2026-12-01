@@ -2,7 +2,11 @@
 
 ## Current manuscript figures
 
-Read the [manuscript](docs/manuscript_primary47.md) or browse [Figures 1–5 and S1–S15](figures/current_manuscript/PNG) and their [captions](figures/current_manuscript/Figure_captions.txt).
+Browse [Figures 1–4 and S1–S18](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) pins 25 PNG files. Figure 4 includes a continuation, and Figure S5 is supplied in parts A, B, and C.
+
+## Archived replay snapshot
+
+The [November 2026 manuscript snapshot](docs/manuscript_primary47.md) and the sections below describe the frozen B004–B006 study and its replay files.
 
 The study comprises **809,550 cells across 24 tissue regions from three donors**. B004 supplies within-donor benchmarking and classifier development. B005/B006 supply cross-donor evaluation. The primary annotation comparison uses 47 protein markers and the native 28-label vocabulary including Noise.
 
@@ -10,11 +14,11 @@ The B004 primary campaign comprises **220,082 cells, four clustering methods, fo
 
 In B004, Leiden, FlowSOM, SpatialSort and PIXIE have 300, 299, 229 and 300 occupied clusters. FlowSOM used three complete shuffled passes, and the primary SpatialSort partition is seed 42 at sweep 100 with `dmh_iter=5`. Seed 43 remains a clustering sensitivity result. The annotation models are GPT-6 Astra, Claude Opus 5.5, Gemini 4 Argon and DeepSeek V4.1 Flash 1017.
 
-## Figure reproduction
+### Figure reproduction
 
-The [manuscript figure map](docs/figure_map.md) and [notebook index](notebooks/final_figures/README.md) map all 20 figures to their sources. The saved manuscript artwork contains 22 PNGs because Figure S5 has three parts. The [display crosswalk](configs/manuscript_display_crosswalk.json) binds the current figure numbers and artwork hashes to the stable identifiers used in [native figure exports](figures/publication). Figure S14 is available as saved manuscript artwork. Figure S15 uses the [frozen B004 Leiden Noise sensitivity results](data/frozen/b004_astra_noise_20261120/manifest.json).
+The [notebook index](notebooks/final_figures/README.md) describes frozen replay sources. The [display crosswalk](configs/manuscript_display_crosswalk.json) records current artwork hashes and links to related [native figure exports](figures/publication). The [frozen B004 Leiden Noise sensitivity results](data/frozen/b004_astra_noise_20261120/manifest.json) support Figure S15.
 
-## Annotation results and scoring
+### Annotation results and scoring
 
 The means-plus-fractions arm supplies the benchmark. Reference agreement is calculated separately in the two fixed test regions and averaged equally; fixed-vocabulary macro-F1 averages all 28 label-specific F1 scores, assigning zero to absent classes, within each region before equal region weighting. Noise remains a valid label. The paired study subtracts means-only outcomes from means-plus-fractions outcomes. All final B004 primary annotation sets have complete cluster and cell delivery.
 
@@ -24,13 +28,13 @@ Figure 4 uses the Leiden–Astra pipeline selected for detailed presentation fro
 
 The [B004 presentation amendment](docs/revision/b004_astra_presentation_amendment_20261111.md) records this selection.
 
-## Cross-donor evaluation
+### Cross-donor evaluation
 
 B005 and B006 contain **288,188 and 301,280 cells**, respectively, with eight regions each. Frozen Leiden, FlowSOM, SpatialSort and PIXIE partitions retain every donor cell. FlowSOM used three all-cell passes; primary SpatialSort used seed 42 at 50 actual sweeps with `dmh_iter=5`. Native Leiden-parent and PIXIE image inputs retain Hoechst1 as well as 47 proteins; all annotation profiles use 47 proteins only. The [donor score bank](data/frozen/donor47_deepseek_completion_20261116/manifest.json) provides the terminal response bank and offline results. Figure S12 and Tables S14a/b use equal-region clustering metrics and global common-cell seed ARI as specified.
 
 The all-marker means plus fractions arm contains **32 donor–method–model sets, 128 accepted logical items and 9,468 of 9,468 delivered cluster predictions**. Five DeepSeek recoveries supplied the 375 labels absent from the November 14 bank. All 123 previously accepted responses, frozen assignments and B004 classifier baselines were preserved. Equal-donor agreement ranges from **21.14% to 38.57%** across the 16 LLM–method combinations. The B004-selected Leiden–Astra pipeline reaches **35.87%**. The 23-label sensitivity uses the same reference-eligible cells for both vocabularies. [Offline scoring replay](docs/manuscript_reproduction.md#completed-cross-donor-scoring) and [six donor tables](docs/tables/ieee_donor47_20261116/manifest.json) are available.
 
-## Reviewer experiments
+### Reviewer experiments
 
 The [completed B004 reviewer package](configs/reviewer47_completed_publication_20261115.json) contains **71 completed sets, 284 accepted items and 20,076 cluster predictions**, including the primary benchmark. The completion adds a recovered 75-cluster DeepSeek–Leiden selected-means item and eight Astra control requests to the [November 11 snapshot](data/frozen/reviewer47_results_20261111/manifest.json).
 
@@ -40,7 +44,7 @@ The [completed execution record](docs/revision/reviewer47_completed_publication_
 
 The [offline B004 replay](docs/manuscript_reproduction.md#reviewer-controls-and-recalibration-replay) validates the pinned requests and saved visible responses and recomputes the scores without credentials or an H5AD file.
 
-## Tables and offline reproduction
+### Tables and offline reproduction
 
 The [table index](docs/supplementary_table_numbering.md) links the 21 displayed supplementary tables and their source files. Table S7 is supplied as files containing the 12 clustering comparisons and 96 paired regional observations.
 
