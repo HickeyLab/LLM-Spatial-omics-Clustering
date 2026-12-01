@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-01T19:22:03.943639+00:00",
+  "created_utc": "2026-12-01T19:29:56.549332+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341",
+  "source_manuscript_docx_sha256": "4405c59d26ef7d95f1c8b5c4dd483155b595547c4061a57aec78313d504e6bea",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-01T14:16:27.947063-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-01T14:28:38.436844-05:00 America/New_York",
   "figure_count": 22,
   "png_count": 25,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a D continuation. Figure S5 uses separate A, B and C images.",
@@ -619,16 +619,16 @@
       "current_figure": "S10",
       "part": null,
       "filename": "PNG/Figure_S10.png",
-      "sha256": "1428a2d42a7837196ac4ff4c99cc28482576be139c64e8dff1f0e0b82804ac01",
-      "bytes": 338390,
+      "sha256": "1a5d07e2657b3a9a6798748375ff63f2014abc8784b9a1083bb21eec950ae857",
+      "bytes": 273826,
       "dimensions_px": [
         3900,
         2352
       ],
-      "mode": "RGBA",
+      "mode": "RGB",
       "dpi_metadata": [
-        599.9988,
-        599.9988
+        620.2171999999999,
+        620.2171999999999
       ],
       "native_file_copied_byte_exactly": true,
       "source": "verified_higher_resolution_placement_artwork",
@@ -636,13 +636,13 @@
         2048,
         1235
       ],
-      "live_docx_image_sha256": "abde98d43d59e70767d9a4ea5fdcdec940325bf30bc09e2ec3f6ed7494721af4",
+      "live_docx_image_sha256": "d5697ab5807b429d54bb14c37441dc5c646177cdd276247975453e4e15be7ebc",
       "live_display_width_inches": 6.288275371828521,
       "live_display_height_inches": 3.7923140857392825,
       "native_export_pixels_per_display_inch": 620.2018469916255,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.609809
+        "filter": "LANCZOS",
+        "mae_0_255": 0.43589
       },
       "live_docx_crop_1_over_100000": {
         "l": 4,
@@ -650,7 +650,7 @@
         "r": 4,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+      "source_manuscript_docx_sha256": "4405c59d26ef7d95f1c8b5c4dd483155b595547c4061a57aec78313d504e6bea"
     },
     {
       "current_figure": "S11",
@@ -690,16 +690,16 @@
       "current_figure": "S12",
       "part": null,
       "filename": "PNG/Figure_S12.png",
-      "sha256": "db7c1b87c9aba13b169092261aa5befc25da5fb330c986ed76a6bae9d1cb8369",
-      "bytes": 170041,
+      "sha256": "a51c673ea04ac4de469d35cece0200c4a37c982c93c79f2947b3c23e1941d13c",
+      "bytes": 126109,
       "dimensions_px": [
         3900,
         1603
       ],
-      "mode": "RGBA",
+      "mode": "RGB",
       "dpi_metadata": [
-        599.9988,
-        599.9988
+        619.8616,
+        619.8616
       ],
       "native_file_copied_byte_exactly": true,
       "source": "verified_higher_resolution_placement_artwork",
@@ -707,13 +707,13 @@
         2048,
         842
       ],
-      "live_docx_image_sha256": "d6fc6917d0d60538d76f8f13323ec78de32f8077b5047032a3a3597afbd521a5",
+      "live_docx_image_sha256": "162fd842e7bac359350391f1bf034cf537f8144405bfd498721c3476bb059fc6",
       "live_display_width_inches": 6.288275371828521,
       "live_display_height_inches": 2.5846423884514436,
       "native_export_pixels_per_display_inch": 620.2018469916255,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.450344
+        "filter": "LANCZOS",
+        "mae_0_255": 0.357083
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -721,7 +721,7 @@
         "r": 0,
         "b": 13
       },
-      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+      "source_manuscript_docx_sha256": "4405c59d26ef7d95f1c8b5c4dd483155b595547c4061a57aec78313d504e6bea"
     },
     {
       "current_figure": "S13",
