@@ -2,7 +2,7 @@
 
 ## Current manuscript figures
 
-Browse [Figures 1–4 and S1–S18](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) pins 25 PNG files. Figure 4 includes a continuation, and Figure S5 is supplied in parts A, B, and C.
+Browse [Figures 1–4 and S1–S18](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 25 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
 
 ## Archived replay snapshot
 
