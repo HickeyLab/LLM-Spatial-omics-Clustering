@@ -1,14 +1,14 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-01T22:26:22.067817+00:00",
+  "created_utc": "2026-12-01T22:43:21.474302+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "a70a49c2a18c02678351284022830776a6797e33b49ac2378fe3e6b16546af21",
+  "source_manuscript_docx_sha256": "7732357793f3fc03f5f8282ce72fbdfeebeec9602719375e46fca32ed020ad2d",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-01T17:26:00.437904-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-01T17:41:56.982699-05:00 America/New_York",
   "figure_count": 22,
   "png_count": 25,
-  "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a D continuation. Figure S5 uses separate A, B and C images.",
+  "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
   "strict_all_elements_600dpi_certification": false,
@@ -946,5 +946,23 @@
       "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     }
   ],
-  "captions_sha256": "37c952460642fe0c984da00548de6c307dd4cbc132c3ce6fedf18613b398001c"
+  "captions_sha256": "37c952460642fe0c984da00548de6c307dd4cbc132c3ce6fedf18613b398001c",
+  "assembled_figures": {
+    "4": {
+      "filename": "Figure_4_Complete.png",
+      "sha256": "388f4cba38fb6de197eb1542ea9e0f7a714d0bf87ac4b57370fbba9a39bbc00f",
+      "dimensions_px": [
+        3810,
+        5294
+      ],
+      "source_images": [
+        "PNG/Figure_4.png",
+        "PNG/Figure_4_Continuation.png"
+      ],
+      "gap_between_panels_px": 118,
+      "saved_manuscript_figure_page": 19,
+      "saved_manuscript_caption_page": 20,
+      "saved_manuscript_c_to_d_gap_pt": 14.90094
+    }
+  }
 }

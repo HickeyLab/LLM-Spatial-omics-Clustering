@@ -1,15 +1,15 @@
 # Working revised manuscript figure map
 
-The saved working revision contains 22 figures in 25 PNG files. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The [captions](../figures/current_manuscript/Figure_captions.txt) follow the same saved export.
+The saved working revision contains 22 figures in 25 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The [captions](../figures/current_manuscript/Figure_captions.txt) follow the same saved export.
 
-Figure 4 is supplied as panels A–C and a panel D continuation. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
+Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
 
 | Manuscript figure | Panels | Current artwork | Earlier replay |
 | --- | --- | --- | --- |
 | 1. Spillover compensation | A–F | [PNG](../figures/current_manuscript/PNG/Figure_1.png) | [figure_01_spillover_compensation.ipynb](../notebooks/final_figures/figure_01_spillover_compensation.ipynb) |
 | 2. Unsupervised clustering benchmark | A–H | [PNG](../figures/current_manuscript/PNG/Figure_2.png) | [figure_02_clustering_method_benchmark.ipynb](../notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb) |
 | 3. Historical annotation benchmark | A–E | [PNG](../figures/current_manuscript/PNG/Figure_3.png) | [figure_03_llm_annotation_benchmark.ipynb](../notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb) |
-| 4. HuBMAP and external cohort benchmark | A–D | [A–C](../figures/current_manuscript/PNG/Figure_4.png) · [D](../figures/current_manuscript/PNG/Figure_4_Continuation.png) | — |
+| 4. HuBMAP and external cohort benchmark | A–D | [Complete Figure 4](../figures/current_manuscript/Figure_4_Complete.png) · [A–C](../figures/current_manuscript/PNG/Figure_4.png) · [D](../figures/current_manuscript/PNG/Figure_4_Continuation.png) | — |
 | S1. Leiden–Opus 5.5 confusion and agreement components | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S1.png) | [figure_s06_annotation_diagnostics.ipynb](../notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb) |
 | S2. Prompt controls and reference-agreement estimates | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S2.png) | [figure_s09_prompt_controls_and_calibration.ipynb](../notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb) |
 | S3. Cluster quality before and after compensation | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S3.png) | [figure_s01_clustering_metrics.ipynb](../notebooks/final_figures/figure_s01_clustering_metrics.ipynb) |
