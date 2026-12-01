@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-01T19:29:56.549332+00:00",
+  "created_utc": "2026-12-01T19:38:56.014901+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "4405c59d26ef7d95f1c8b5c4dd483155b595547c4061a57aec78313d504e6bea",
+  "source_manuscript_docx_sha256": "55b34386e15fe4c59e2b693663a3aa57c6f2a73b34c9b08b23b536d86dd71342",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-01T14:28:38.436844-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-01T14:38:20.593549-05:00 America/New_York",
   "figure_count": 22,
   "png_count": 25,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a D continuation. Figure S5 uses separate A, B and C images.",
@@ -101,8 +101,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "1d8b18a592bb0be73d1c93a6f9873e7717fda2d08992c4c2a1f97331494299cf",
-      "bytes": 620835,
+      "sha256": "13acb830ce37e36849b6551f71a12a0d8ef0bb9c5f3e961f335f029804a4f498",
+      "bytes": 615666,
       "dimensions_px": [
         1598,
         1487
@@ -118,7 +118,7 @@
         1598,
         1487
       ],
-      "live_docx_image_sha256": "1d8b18a592bb0be73d1c93a6f9873e7717fda2d08992c4c2a1f97331494299cf",
+      "live_docx_image_sha256": "13acb830ce37e36849b6551f71a12a0d8ef0bb9c5f3e961f335f029804a4f498",
       "live_display_width_inches": 6.14,
       "live_display_height_inches": 5.713503937007874,
       "native_export_pixels_per_display_inch": 260.26058631921825,
@@ -132,7 +132,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+      "source_manuscript_docx_sha256": "55b34386e15fe4c59e2b693663a3aa57c6f2a73b34c9b08b23b536d86dd71342"
     },
     {
       "current_figure": "4",
