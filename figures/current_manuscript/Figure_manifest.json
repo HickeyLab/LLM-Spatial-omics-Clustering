@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-01T19:45:15.565459+00:00",
+  "created_utc": "2026-12-01T20:01:58.441703+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "7cceaaa9d538cf884ada02bf64d579c67667004af0887b02c906c40f7bc24437",
+  "source_manuscript_docx_sha256": "8854e7d47aae5a789e31b2653485c1fd95a541d31ec66867ec3513828ec4fb1d",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-01T14:44:36.950378-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-01T15:01:08.689282-05:00 America/New_York",
   "figure_count": 22,
   "png_count": 25,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a D continuation. Figure S5 uses separate A, B and C images.",
@@ -138,8 +138,8 @@
       "current_figure": "4",
       "part": "A–C",
       "filename": "PNG/Figure_4.png",
-      "sha256": "a60b787583cfc349907347a1561d8b473a5680af204ea8aabbc5eea2d3edb154",
-      "bytes": 1621276,
+      "sha256": "223305be77f2c29d3cf0194a36f8917941ae86224d44ad4422bd5b3cb237f8c3",
+      "bytes": 1437857,
       "dimensions_px": [
         3810,
         3666
@@ -150,18 +150,18 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_higher_resolution_placement_artwork",
+      "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
         1971
       ],
-      "live_docx_image_sha256": "12a1c1b841636c8f56ed7f928aa0bdbd26674062c8deb3f6d0d7bd965226b6ab",
+      "live_docx_image_sha256": "d6ef4d29b94d358128c5e66313f83682ea206d4c9e9b82daee411718292f07e1",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 6.1057688101487315,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 1.752059
+        "filter": "LANCZOS",
+        "mae_0_255": 1.822893
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -169,7 +169,7 @@
         "r": 0,
         "b": 45
       },
-      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+      "source_manuscript_docx_sha256": "8854e7d47aae5a789e31b2653485c1fd95a541d31ec66867ec3513828ec4fb1d"
     },
     {
       "current_figure": "4",
@@ -946,5 +946,5 @@
       "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
     }
   ],
-  "captions_sha256": "46f8477bc6320dc8f2242e9ee8ded7b269e7d012a6eccb3dc7a2b776131aedd0"
+  "captions_sha256": "84976982b2b47c6bd7605660ed9048f776e421110135f00bdf8a2ea7d9d5f1c7"
 }
