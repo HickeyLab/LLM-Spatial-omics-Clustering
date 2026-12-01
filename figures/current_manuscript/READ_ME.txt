@@ -1,9 +1,7 @@
-Current manuscript figures
+Working revised manuscript figures
 
-Figures 1–5 and S1–S15 are available as 22 PNG files. Figure S5 is supplied in parts A, B and C. The manifest records the caption and artwork source snapshots. The PNGs use the verified figure artwork at the highest approved resolution available.
+Figures 1–4 and S1–S18 are available as 25 PNG files. Figure 4 is supplied as panels A–C and a panel D continuation. Figure S5 is supplied in parts A, B and C.
 
-Figure_manifest.json records the caption-file checksum, each image's dimensions and checksum, and the comparison with the corresponding image embedded in the saved manuscript. The current display numbers and native replay entry points are listed in ../../docs/figure_map.md.
+Figure_manifest.json records the caption-file checksum, each PNG checksum, and the match to its placement in the saved manuscript. When verified higher-resolution artwork is available, the package retains those original file bytes. Four placements use the exact embedded PNG. Figure_inventory.csv lists the files and dimensions.
 
-Figure S2 includes the completed Astra–Leiden prompt controls. Figure S10 includes all 64 completed marker-representation conditions. The B004 offline replay is documented in ../../docs/revision/reviewer47_completed_publication_20261115.md. Figures 5 and S13 use the completed donor results. The donor offline replay is documented in ../../docs/manuscript_reproduction.md.
-
-The package does not certify 600 dpi for every element. Figure 1A includes restored original raster artwork. The source resolution and provenance of retained workflow illustrations and thumbnails require verification for journal submission.
+The display index and figure map are at ../../configs/manuscript_display_crosswalk.json and ../../docs/figure_map.md. Earlier native exports and replay instructions describe previous snapshots.
