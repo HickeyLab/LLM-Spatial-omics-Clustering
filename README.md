@@ -4,9 +4,11 @@
 
 Browse [Figures 1–4 and S1–S15](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 22 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
 
+The [supplementary table index](docs/supplementary_table_numbering.md) links to the table sources. The [Figure 4C benchmark record](figures/current_manuscript/external_benchmark/README.md) includes Table S16, which documents the protocols for the 23 displayed external cohorts.
+
 ## Archived replay snapshot
 
-The [November 2026 manuscript snapshot](docs/manuscript_primary47.md) and the sections below describe the frozen B004–B006 study and its replay files.
+The [November 2026 manuscript snapshot](docs/manuscript_primary47.md) and the sections below describe the frozen B004–B006 study and its replay files. Figure and table references in this section follow that snapshot.
 
 The study comprises **809,550 cells across 24 tissue regions from three donors**. B004 supplies within-donor benchmarking and classifier development. B005/B006 supply cross-donor evaluation. The primary annotation comparison uses 47 protein markers and the native 28-label vocabulary including Noise.
 
@@ -46,7 +48,7 @@ The [offline B004 replay](docs/manuscript_reproduction.md#reviewer-controls-and-
 
 ### Tables and offline reproduction
 
-The [table index](docs/supplementary_table_numbering.md) links the 21 displayed supplementary tables and their source files. Table S7 is supplied as files containing the 12 clustering comparisons and 96 paired regional observations.
+Table S7 is supplied as files containing the 12 clustering comparisons and 96 paired regional observations.
 
 ```bash
 python3.12 -m pip install -r requirements-reviewer47.txt
