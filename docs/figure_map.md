@@ -21,7 +21,7 @@ The [external benchmark record](../figures/current_manuscript/external_benchmark
 | S7. Reference-agreement decomposition | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S7.png) | [figure_s07_agreement_decomposition.ipynb](../notebooks/final_figures/figure_s07_agreement_decomposition.ipynb) |
 | S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [figure_s08_marker_representation_controls.ipynb](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb) |
 | S9. CD8+ T marker-expression profiles | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | [figure_s11_cd8_profiles.ipynb](../notebooks/final_figures/figure_s11_cd8_profiles.ipynb) |
-| S10. Original and harmonized vocabularies | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
+| S10. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
 | S11. Reference maps across 24 fields | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
 | S12. B004 Noise-label sensitivity | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [render_figure_s15.py](../scripts/render_figure_s15.py) |
 | S13. Gray-dot map ablation | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | — |
