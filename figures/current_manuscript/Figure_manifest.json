@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-02T18:07:41.759102+00:00",
+  "created_utc": "2026-12-02T18:28:45.557944+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "1f41dd59c9658d574b785535b84c840c299b9edf0263907ce2c0d97e5f32baf4",
+  "source_manuscript_docx_sha256": "b53fc458ef3c5b0655052dd5f8fc17b2dd94669940a6ed4ef2f681abc174632d",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-02T13:06:37.832494-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-02T13:28:04.565849-05:00 America/New_York",
   "figure_count": 19,
   "png_count": 22,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
@@ -539,8 +539,8 @@
       "current_figure": "S8",
       "part": null,
       "filename": "PNG/Figure_S8.png",
-      "sha256": "47d40879e581c240db8aeb1467961ee23788ce7b528f32d731045ad18a08f71b",
-      "bytes": 257713,
+      "sha256": "5e4272632e489a925cda99b281ba500a78e43db0a68c2a2393bd15885d4834c9",
+      "bytes": 254654,
       "dimensions_px": [
         3900,
         2352
@@ -556,13 +556,13 @@
         2048,
         1235
       ],
-      "live_docx_image_sha256": "45d29b871544898a4810e804d732e0c1e50f073e8ac0d930f435ba011441be50",
+      "live_docx_image_sha256": "3fff8eaaaa03ce06d416609e09973493ed859fba43148ea0e79d7903bc9b9222",
       "live_display_width_inches": 6.288275371828521,
       "live_display_height_inches": 3.7923140857392825,
       "native_export_pixels_per_display_inch": 620.2018469916255,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.407598
+        "filter": "LANCZOS",
+        "mae_0_255": 0.397027
       },
       "live_docx_crop_1_over_100000": {
         "l": 4,
@@ -570,7 +570,7 @@
         "r": 4,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "b2163750f6ce6208952fe7cfe74991a427961308a0248001d4bbd331f59e85f2"
+      "source_manuscript_docx_sha256": "b53fc458ef3c5b0655052dd5f8fc17b2dd94669940a6ed4ef2f681abc174632d"
     },
     {
       "current_figure": "S9",
