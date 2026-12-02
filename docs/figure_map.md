@@ -24,7 +24,7 @@ The [external benchmark record](../figures/current_manuscript/external_benchmark
 | S10. Original and harmonized vocabularies | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
 | S11. Reference maps across 24 fields | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
 | S12. B004 Noise-label sensitivity | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [render_figure_s15.py](../scripts/render_figure_s15.py) |
-| S13. Gray-dot map ablation | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | — |
+| S13. Gray-dot map ablation | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | — |
 | S14. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S14.png) | — |
 | S15. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S15.png) | — |
 
