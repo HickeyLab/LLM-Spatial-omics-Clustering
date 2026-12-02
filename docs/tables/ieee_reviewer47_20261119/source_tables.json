@@ -147,7 +147,7 @@
           "Model",
           "All-marker means (%)",
           "All-marker means plus fractions (%)",
-          "Paired change (pp)"
+          "Paired change (percentage points)"
         ],
         [
           "Leiden",
@@ -263,8 +263,8 @@
         ]
       ],
       "caption": "Table S6a. Paired reference agreement.",
-      "note": "Means are the transformed and standardized cluster-level marker-expression means defined in Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed expression. Values are single-run outcomes averaged equally across the two B004 test regions. Paired changes subtract agreement using all-marker means from agreement using all-marker means plus fractions, in percentage points (pp). Missing or invalid predictions remain errors in the full planned denominator. All planned predictions were delivered; paired changes therefore reflect changes between valid labels.",
-      "cell_order_sha256": "1d4d464fdb465ea37ee247859d968ced573b60e99c2a7a8c0c90f4b977bd93b7",
+      "note": "Means are the transformed and standardized cluster-level marker-expression means defined in Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed expression. Values are single-run outcomes averaged equally across the two B004 test regions. Paired changes subtract agreement using all-marker means from agreement using all-marker means plus fractions, in percentage points. Missing or invalid predictions remain errors in the full planned denominator. All planned predictions were delivered; paired changes therefore reflect changes between valid labels.",
+      "cell_order_sha256": "a1cd2ab210d7fffc95e1fb007a23d0ceff26cf6c89dc2381b5669828a65d0141",
       "sources": {
         "data/frozen/annotation47_results_20261111/metrics.csv": "baa86e8504be9c0f863c3bda340276f05cec44e4375d5973dc23ae8efbf4efff",
         "data/frozen/annotation47_results_20261111/paired_contrasts.csv": "4e0552ed36bac30e51d452f9bf91d35071fc872ca8970220f871192cb7d7e9bf"
@@ -771,7 +771,7 @@
           "Control",
           "Blinded (%)",
           "Control (%)",
-          "Change (pp)",
+          "Change (percentage points)",
           "Changed clusters"
         ],
         [
@@ -833,7 +833,7 @@
       ],
       "caption": "Table S9. LLM matched-evidence prompt controls.",
       "note": "Each comparison reuses its blinded baseline containing all-marker means plus fractions. Reference agreement averages the two B004 test regions equally. Changed-cluster counts use all planned clusters. Astra macro-F1 calculated using the original 28-label vocabulary was 0.4490 for the baseline, 0.4458 with the method name and 0.4531 with neighborhood-expression summaries. Astra controls used native OpenAI Batch and reused the OpenRouter Batch baseline. These single-generation comparisons do not establish repeatability or a general prompt effect. Opus 5.5 is Claude Opus 5.5, and Astra is GPT-6 Astra.",
-      "cell_order_sha256": "ccfa72cd1937cd298f33d92ce4166fd63ed0ef9602034ae885fc4b802ab2bd0a",
+      "cell_order_sha256": "400f2d89f63edc849e6ee6f30c4568b896a654460a4ed2602342f14ca2402acf",
       "sources": {
         "data/frozen/astra_prompt_controls_results_20261115/control_contrasts.csv": "ea4a32683fb61dbc5fc6f77413f289a18c9a1c480f1dde834be2a3563f3185cd"
       }

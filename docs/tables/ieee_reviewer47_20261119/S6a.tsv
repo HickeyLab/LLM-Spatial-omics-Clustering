@@ -1,4 +1,4 @@
-Clustering method	Model	All-marker means (%)	All-marker means plus fractions (%)	Paired change (pp)
+Clustering method	Model	All-marker means (%)	All-marker means plus fractions (%)	Paired change (percentage points)
 Leiden	GPT-6 Astra	52.86	58.12	+5.26
 FlowSOM	GPT-6 Astra	36.66	36.05	-0.61
 SpatialSort	GPT-6 Astra	36.13	32.38	-3.75

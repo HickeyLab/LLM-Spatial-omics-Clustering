@@ -117,10 +117,10 @@
       "caption_label": "TABLE S6a",
       "caption_title": "PAIRED REFERENCE AGREEMENT",
       "caption": "Table S6a. Paired reference agreement.",
-      "note": "Means are the transformed and standardized cluster-level marker-expression means defined in Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed expression. Values are single-run outcomes averaged equally across the two B004 test regions. Paired changes subtract agreement using all-marker means from agreement using all-marker means plus fractions, in percentage points (pp). Missing or invalid predictions remain errors in the full planned denominator. All planned predictions were delivered; paired changes therefore reflect changes between valid labels.",
+      "note": "Means are the transformed and standardized cluster-level marker-expression means defined in Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed expression. Values are single-run outcomes averaged equally across the two B004 test regions. Paired changes subtract agreement using all-marker means from agreement using all-marker means plus fractions, in percentage points. Missing or invalid predictions remain errors in the full planned denominator. All planned predictions were delivered; paired changes therefore reflect changes between valid labels.",
       "rows_including_header": 17,
       "columns": 5,
-      "cell_order_sha256": "1d4d464fdb465ea37ee247859d968ced573b60e99c2a7a8c0c90f4b977bd93b7",
+      "cell_order_sha256": "a1cd2ab210d7fffc95e1fb007a23d0ceff26cf6c89dc2381b5669828a65d0141",
       "numeric_columns_zero_based": [
         2,
         3,
@@ -141,33 +141,33 @@
       },
       "files": {
         ".html": {
-          "sha256": "d36090499ca2bb562adc4d50dc07fe37734ac9dd28c06b7c6682bf6888b73d52",
-          "bytes": 31275
+          "sha256": "cb5188012806a7e7246240c38c1b558ea3692c3c4d1e4b37d6f7c503f47a64ef",
+          "bytes": 31285
         },
         ".standalone.html": {
-          "sha256": "07a99972288cb6435e7272ff605e456a1b6f141cf586936abe5b1bd6448b6f19",
-          "bytes": 31337
+          "sha256": "407073b0ad24ad1440b3149a571e539f730bce3bd653e8e8bc797010371c1e44",
+          "bytes": 31347
         },
         ".tsv": {
-          "sha256": "342e08eba241de67b26f2b90284104630bf4b79f4bcdc870d45d4229a3e4e6ea",
-          "bytes": 793
+          "sha256": "2c513bd35ef05381f6c295f031b7bc91fb1f9bcc00bb8fb526a98c53e967144e",
+          "bytes": 808
         },
         ".tex": {
-          "sha256": "955fc3a027e4f139912045023064a108fa7059a8233425dc90dbcda937bc674e",
-          "bytes": 1674
+          "sha256": "c0341ea4dbe5fd185812f020c792bb18c43bcd70fece16536e1a8140ce59b753",
+          "bytes": 1689
         },
         ".pdf": {
-          "sha256": "0e80d6b40ad6e2920ac52e12b109726e752a1178d85d5ce6de84cec22db06bdf",
-          "bytes": 57633
+          "sha256": "e72a4a024df29026b49333027a6e198aa26b1d075d25561c7c754418f9832028",
+          "bytes": 57349
         },
         ".png": {
-          "sha256": "fc9f7be69cd413a26e56df32be5103f315fac0050217ac993589f341bf50fa5e",
-          "bytes": 1093334
+          "sha256": "cb13400047b8931585971df450866492db146b298f648cb3b55c57b74b4fc247",
+          "bytes": 1098714
         }
       },
       "csv_companion": {
         "path": "Table_S6a.csv",
-        "sha256": "cc7453d696c9ccc54ac6329e0058e857d60074d90af0386d544c039f3058a236"
+        "sha256": "44cf674df502a2dcd9d46ee2b912890b544a9a749a2380c414c7793a7cd54394"
       }
     },
     "S6d": {
@@ -450,7 +450,7 @@
       "note": "Each comparison reuses its blinded baseline containing all-marker means plus fractions. Reference agreement averages the two B004 test regions equally. Changed-cluster counts use all planned clusters. Astra macro-F1 calculated using the original 28-label vocabulary was 0.4490 for the baseline, 0.4458 with the method name and 0.4531 with neighborhood-expression summaries. Astra controls used native OpenAI Batch and reused the OpenRouter Batch baseline. These single-generation comparisons do not establish repeatability or a general prompt effect. Opus 5.5 is Claude Opus 5.5, and Astra is GPT-6 Astra.",
       "rows_including_header": 8,
       "columns": 6,
-      "cell_order_sha256": "ccfa72cd1937cd298f33d92ce4166fd63ed0ef9602034ae885fc4b802ab2bd0a",
+      "cell_order_sha256": "400f2d89f63edc849e6ee6f30c4568b896a654460a4ed2602342f14ca2402acf",
       "numeric_columns_zero_based": [
         2,
         3,
@@ -459,7 +459,7 @@
       ],
       "render": {
         "width_inches": 6.5,
-        "height_inches": 4.194444444444445,
+        "height_inches": 4.361111111111111,
         "font_points": 10,
         "font_file_basename": "Times New Roman.ttf",
         "horizontal_rules": 3,
@@ -471,33 +471,33 @@
       },
       "files": {
         ".html": {
-          "sha256": "12e7a1570424291556e824ece72a14fa0a73c2d145b3b7d986341b388627625b",
-          "bytes": 18498
+          "sha256": "38627806c63185738da7cece65da156c0b87f4606e28537f9349581b8c0922fb",
+          "bytes": 18513
         },
         ".standalone.html": {
-          "sha256": "cbb3cb10481c31a9e68befb782d3cd77c8f5008fcc36c39f8fc012635f6d8498",
-          "bytes": 18560
+          "sha256": "49a616426c11d4f37d471e33ab2f4d05bcd977a1d24d622c5a195368e93ec7dc",
+          "bytes": 18575
         },
         ".tsv": {
-          "sha256": "f3744e0e18aa4e286fe89304416e148ff58546def34b1da28a0d405716f0010a",
-          "bytes": 443
+          "sha256": "25c33653a9d328ca4df5191b41e334890d12db98129e22c8f228400dc7be6817",
+          "bytes": 458
         },
         ".tex": {
-          "sha256": "a41ea03d9f7922e1a8ad652211566dc2bcbcd233fcee6f975a93b247484cd891",
-          "bytes": 1314
+          "sha256": "438eaacaee03cc04ac3c1b07ca501d5609a57982328ba2df9887cc0501e072ba",
+          "bytes": 1329
         },
         ".pdf": {
-          "sha256": "30fce8346c79b254efdee93f94237e190e33ca19776bfc72a9b7946df3a3377d",
-          "bytes": 55885
+          "sha256": "0527a18720fb4a53f02a8849d514529b99ad8fc515772c5cd7164c723643f127",
+          "bytes": 55927
         },
         ".png": {
-          "sha256": "9ea1813a866d057bdb0fea337c0fd2ba6a49a80098e4673106c39131d0ba4653",
-          "bytes": 765269
+          "sha256": "42498d75ca93a90cd0189373d0b8bb4f103d6cac5d3428af4a975f583cf7b210",
+          "bytes": 781100
         }
       },
       "csv_companion": {
         "path": "Table_S9.csv",
-        "sha256": "7bd5eaaff5198ea81edc5e89567928be068a5e3d1aea1e449c1d02556512dcc5"
+        "sha256": "7bb297eef68aba6e7db29355710b9d584c2dbfff4bec56af597cf7838848b422"
       }
     },
     "S10": {
@@ -839,12 +839,12 @@
   },
   "combined_files": {
     "all_tables.html": {
-      "sha256": "b182ba228ec3be87be1e6439939d361386d05aaa77061a2db0fca1f638185552",
-      "bytes": 348345
+      "sha256": "6c22bdb80fca6853074fc351448fb9051c54b50132d9115e7970bdeeb50e9206",
+      "bytes": 348370
     },
     "source_tables.json": {
-      "sha256": "0d043bcba137ab42f9223f68721bc73f5625d609b654fcc6e883d70b83af27c1",
-      "bytes": 40696
+      "sha256": "b45b28b9bfe017d8915222792a0971b278a03a0d25a2bf1a159565ec4759e610",
+      "bytes": 40721
     }
   }
 }
