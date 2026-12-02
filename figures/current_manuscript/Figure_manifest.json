@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-02T18:48:53.825278+00:00",
+  "created_utc": "2026-12-02T21:34:58.423870+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "15172c1d576c05e140053b4720b04ad45c70cbef0193e6d3ef83c73dae6d18f8",
+  "source_manuscript_docx_sha256": "62826acefb0d3349f0c43b83726a9d121d22d38fe3c618a5a4c7954332e76403",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-02T13:47:55.854465-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-02T16:34:17.990247-05:00 America/New_York",
   "figure_count": 19,
   "png_count": 22,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
@@ -98,8 +98,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "01814f9b5f5873c34be9a60f673d0310a3fb493ce80b5b3ad140ae5c6f922a6e",
-      "bytes": 630333,
+      "sha256": "6b1042a85ed3455c46028c54adb52bd76691ddd64a1da265e3967d6e407429db",
+      "bytes": 629283,
       "dimensions_px": [
         1598,
         1487
@@ -112,7 +112,7 @@
         1598,
         1487
       ],
-      "live_docx_image_sha256": "01814f9b5f5873c34be9a60f673d0310a3fb493ce80b5b3ad140ae5c6f922a6e",
+      "live_docx_image_sha256": "6b1042a85ed3455c46028c54adb52bd76691ddd64a1da265e3967d6e407429db",
       "live_display_width_inches": 6.14,
       "live_display_height_inches": 5.713503937007874,
       "native_export_pixels_per_display_inch": 260.26058631921825,
@@ -126,7 +126,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "b2163750f6ce6208952fe7cfe74991a427961308a0248001d4bbd331f59e85f2"
+      "source_manuscript_docx_sha256": "62826acefb0d3349f0c43b83726a9d121d22d38fe3c618a5a4c7954332e76403"
     },
     {
       "current_figure": "4",
