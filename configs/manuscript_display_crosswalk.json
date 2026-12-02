@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "62826acefb0d3349f0c43b83726a9d121d22d38fe3c618a5a4c7954332e76403",
+  "caption_source_docx_sha256": "984660fe1eb77396a8ffc1c74cb393f590da7a35bd820b3cbfb5424838297219",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -60,13 +60,14 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "6b1042a85ed3455c46028c54adb52bd76691ddd64a1da265e3967d6e407429db",
+          "sha256": "cde55b9dfa5484bc49213470ec1ab16fd392b8cc008ae41caeec29ffa5892a78",
           "part": null
         }
       ],
-      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. The frozen model predictions were mapped to the shared label set before evaluation. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. Model predictions were mapped to the shared label set before evaluation. DeepSeek scores in panels B and C come from the rerun. Panels D and E use the original predictions. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
       "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
+      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
+      "deepseek_repeat_scores": "figures/current_manuscript/figure_3bc_deepseek_scores.csv"
     },
     "4": {
       "source_figure_id": null,
@@ -219,7 +220,7 @@
           "part": null
         }
       ],
-      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Green shows shared-23 reference agreement and peach shows the gap to the cluster-majority upper bound. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. Components are computed within each original B004 test field and averaged equally across the two fields. Scores use the same 62,369 eligible cells and frozen model assignments as Figure 3.",
+      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Green shows shared-23 reference agreement and peach shows the gap to the cluster-majority upper bound. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. Components are computed within each original B004 test field and averaged equally across the two fields. Scores use the same 62,369 eligible cells as Figure 3 and the original model assignments.",
       "native_notebook": "notebooks/final_figures/figure_s07_agreement_decomposition.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
