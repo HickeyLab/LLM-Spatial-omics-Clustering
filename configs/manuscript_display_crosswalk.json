@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "43a9087a478817f82b1b3609404463f765e77fa9dda3e22f1ae1084a1546c6b6",
+  "caption_source_docx_sha256": "1f41dd59c9658d574b785535b84c840c299b9edf0263907ce2c0d97e5f32baf4",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -158,11 +158,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "a4170e91dd9cf2419e053744d2ac6f62eb1d821608a802d52a93b7264db48be2",
+          "sha256": "e0e55fa1bbd4a3f4ae41d939a657a741d58f841f6cad49bad2513d7959c51b1a",
           "part": null
         }
       ],
-      "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented cells use cluster-majority labels calculated separately for each condition from its shared-23 eligible directed 15-unit matches. Light gray shows the other cells, including unmatched and ineligible segmented objects. The maps are representative examples shown at a common scale. Bars represent 2,000 source-coordinate units. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
+      "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented cells use cluster-majority labels calculated separately for each condition from its shared-23 eligible directed 15-unit matches. Light gray shows the other cells, including unmatched and ineligible segmented objects. The large maps show the same crop at a common scale. Boxes on the full-field HuBMAP reference maps indicate the cropped area. The scale bar represents 2,000 source-coordinate units. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
       "native_notebook": "notebooks/final_figures/figure_s02_spatial_celltypes.ipynb"
     },
     "S5": {
