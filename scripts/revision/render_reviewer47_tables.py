@@ -64,7 +64,7 @@ TABLE_NOTES = {
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Values are single-run outcomes averaged equally across the two B004 test regions. "
         "Paired changes subtract agreement using all-marker means from agreement using all-marker means "
-        "plus fractions, in percentage points (pp). Missing or invalid predictions remain errors in the "
+        "plus fractions, in percentage points. Missing or invalid predictions remain errors in the "
         "full planned denominator. All planned predictions were delivered; paired changes therefore "
         "reflect changes between valid labels."
     ),
@@ -184,7 +184,7 @@ def table_specs():
     if len(metrics) != 32 or len(pairs) != 16 or not metrics.cell_delivery_coverage.eq(1).all():
         raise ValueError("Full-arm table denominator or delivery differs")
     rows = [["Clustering method", "Model", "All-marker means (%)",
-             "All-marker means plus fractions (%)", "Paired change (pp)"]]
+             "All-marker means plus fractions (%)", "Paired change (percentage points)"]]
     for family, model in MODEL_LABELS.items():
         for method in METHODS:
             pair = pairs[pairs.method.eq(method) & pairs.model_family.eq(family)].iloc[0]
@@ -249,7 +249,7 @@ def table_specs():
     if len(contrasts) != 7 or not contrasts.status.eq("complete").all():
         raise ValueError("Incomplete prompt-control contrasts")
     rows = [["Clustering method–LLM", "Control", "Blinded (%)", "Control (%)",
-             "Change (pp)", "Changed clusters"]]
+             "Change (percentage points)", "Changed clusters"]]
     comparisons = [("anthropic", method, "method_named") for method in METHODS]
     comparisons.extend([("anthropic", "leiden", "neighborhood"),
                         ("openai", "leiden", "method_named"),
