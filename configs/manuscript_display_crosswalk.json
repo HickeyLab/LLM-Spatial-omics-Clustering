@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-01",
-  "caption_source_docx_sha256": "0698bb3bd4dd9ed74e1f4817dd17b0ff3003f92faee40362a0995b34f7b45eb1",
+  "caption_source_docx_sha256": "27c61792f738166462695faf97b5a26710676a423cf33f34c959d9fc712ae834",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -41,7 +41,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_2.png",
-          "sha256": "a936916ae2e4dc457afba781183d05b649980a518e6bb71f12f9da9d6984abb0",
+          "sha256": "5da30b15923c582b433d4c2612f73fabf963fe0662ea700112585bd0d7a8ab80",
           "part": null
         }
       ],
@@ -60,11 +60,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "53d3554e55890c413d21901414abb342bc6fd317d56b8e7288a4cbc6ca8c0b5c",
+          "sha256": "dca2c25a97b18a7ba7ed4bdc157c5b0ab4f9f81dea6d1c74b35a4934eda4db22",
           "part": null
         }
       ],
-      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. Marker selection in the workflow is schematic. The benchmark uses means and positive fractions for all 47 markers. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. The frozen model predictions were mapped to the shared label set before evaluation. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) The shared-23 reference and the same four archived models' Leiden assignments in the fixed mid-jejunum field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. The frozen model predictions were mapped to the shared label set before evaluation. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) The shared-23 reference and the same four archived models' Leiden assignments in the fixed mid-jejunum field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
       "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
@@ -79,19 +79,19 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "d38733cb4a8025dedad515c438830a2727f7aeb76644c0ee9b69a8c93b3fbce8",
+          "sha256": "b7361e2fa202323df8105878fa066c889130826fbd57fd7935be7afcee160dd5",
           "part": "A–C"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "24dc1cbeb22c51db51b2a79563877433f5f0c8d8875d13b509f9798c66eca499",
+          "sha256": "fea5103626a880caca4b882a27528bf417bc808d2d679b39629e6bd2c593ff11",
           "part": "D"
         }
       ],
-      "caption": "Figure 4. Leiden–GPT-6 Sol reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives each eligible field equal weight within a donor. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. The stacked bars show observed reference agreement, the gap to the cluster-majority upper bound, and 100% minus the upper bound. (C) Reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). The four added cohorts met a 70% Leiden–GPT reference agreement cutoff. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Tables S16 and S19 give details for the original cohorts. (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels.",
+      "caption": "Figure 4. Leiden–GPT-6 Sol reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. The asterisk marks B004, the development donor. Reference agreement gives each eligible field equal weight within a donor. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. The stacked bars show observed reference agreement, the gap to the cluster-majority upper bound, and 100% minus the upper bound. (C) Reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). The four added cohorts met a 70% Leiden–GPT reference agreement cutoff. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Tables S16 and S19 give the protocols and scores for all displayed cohorts. (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "388f4cba38fb6de197eb1542ea9e0f7a714d0bf87ac4b57370fbba9a39bbc00f"
+        "sha256": "633085c1972e9b01a24dc93ee16cf7991b7850e6f62067b05e77c76d6c44eff8"
       }
     },
     "S1": {
@@ -103,7 +103,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "26c962bd4d9647c8e56f5d0e252dd7917f80aa6648aa65cf4e1c2dc846c40fff",
+          "sha256": "71d9dede3235d5e5ef788aa0ef4da73dd66fd6cadf66c55a79dc9ca2bb9de61c",
           "part": null
         }
       ],
@@ -126,7 +126,7 @@
           "part": null
         }
       ],
-      "caption": "Figure S2. Matched prompt controls and exploratory analysis of reference-agreement estimates. (A) Agreement with and without correct clustering-method names. (B) Agreement with and without measured expression from the 15 nearest other cells within each field for Leiden–Opus 5.5 and Leiden–Astra. Panels A and B use the same 62,369 shared-23 eligible B004 test cells as Figure 3 and average the two test fields equally. (C) Brier scores for raw shared-label vote agreement, logistic recalibration, and a development-set constant. Projected matching votes use all four archived model outputs as the denominator. (D) Selective reference-label error versus coverage for archived Astra–Leiden in each test field. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
+      "caption": "Figure S2. Matched prompt controls and exploratory analysis of reference-agreement estimates. (A) Agreement with and without correct clustering-method names. (B) Agreement with and without measured expression from the 15 nearest other cells within each field for Leiden–Opus 5.5 and Leiden–Astra. Panels A and B use the same 62,369 shared-23 eligible B004 test cells as Figure 3 and average the two test fields equally. (C) Brier scores for raw shared-label vote agreement, logistic recalibration, and a development-set constant. Projected matching votes use all four archived model outputs as the denominator. (D) Selective reference-label error versus coverage for archived Astra–Leiden in each test field. Raw and recalibrated curves coincide at all plotted points in both fields. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
       "native_notebook": "notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb",
       "renderer": "scripts/render_reviewer47_figures.py",
       "replay": "scripts/replay_completed_reviewer47.py",
@@ -142,7 +142,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S3.png",
-          "sha256": "0761ac362c490a05285ac473083c4dbb7ef9f087eb0f42665ad5abf475c3191f",
+          "sha256": "fe15af27c596f1222d246e151162b6ebaa12980f8f4be1e736e9dc4270b1c177",
           "part": null
         }
       ],
@@ -158,11 +158,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "1411ea3755d904417c83213939c35cd3bdb4a97b47b57fb2b12988a9d72f3096",
+          "sha256": "f7064c337d1d3394d8a4260fe0177779ecdf5e9a643b5004960ed2f912746457",
           "part": null
         }
       ],
-      "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented cells use cluster-majority labels calculated separately for each condition from its shared-23 eligible directed 15-unit matches. Light gray shows the other cells, including unmatched and ineligible segmented objects. The maps are representative examples. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
+      "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented cells use cluster-majority labels calculated separately for each condition from its shared-23 eligible directed 15-unit matches. Light gray shows the other cells, including unmatched and ineligible segmented objects. The maps are representative examples shown at a common scale. Bars represent 2,000 source-coordinate units. Source data: Duke Research Data Repository record 565 (Availability of Data and Materials).",
       "native_notebook": "notebooks/final_figures/figure_s02_spatial_celltypes.ipynb"
     },
     "S5": {
@@ -189,7 +189,7 @@
           "part": "C"
         }
       ],
-      "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for processed Leiden and FlowSOM. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Both panels use shared-23 eligible objects with the same regional CellID, coordinates, and archived reference ID and label, matched within 10 source-coordinate units in both conditions (Section 2.2 and Table S1). Cluster-majority labels were assigned separately for each condition using the pooled eligible matched objects. The FlowSOM configuration was the same across segmentation methods. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
+      "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for processed Leiden and FlowSOM. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Scores are rounded to two decimals. Five cells summarize fewer than eight regions. Panels B and C use shared-23 eligible objects with the same regional CellID, coordinates, and archived reference ID and label, matched within 10 source-coordinate units in both conditions (Section 2.2 and Table S1). Cluster-majority labels were assigned separately for each condition using the pooled eligible matched objects. The FlowSOM configuration was the same across segmentation methods. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
       "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb"
     },
     "S6": {
@@ -207,7 +207,7 @@
           "part": null
         }
       ],
-      "caption": "Figure S6. Reference cell types and clustering performance. (A) Mean stored protein expression and above-zero fractions for all 47 channels across 23 shared reference types and 203,220 eligible B004 cells. Color scales are normalized per marker for display. (B) Shared-23 reference maps of the eight original B004 fields. (C) Shared-label cell counts for the original largest cluster sets in their archived order. (D) Regional adjusted Rand and adjusted mutual information scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster.",
+      "caption": "Figure S6. Reference cell types and clustering performance. (A) Mean stored protein expression and above-zero fractions for all 47 channels across 23 shared reference types and 203,220 eligible B004 cells. All 47 channels are plotted with selected marker labels. Color scales are normalized per marker for display. (B) Shared-23 reference maps of the eight original B004 fields. (C) Shared-label cell counts for the original largest cluster sets in their archived order. The categorical cell-type colors in panels B and C follow Figure 3E. (D) Regional adjusted Rand and adjusted mutual information scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric.",
       "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
     },
     "S7": {
@@ -216,7 +216,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "a613e171dcfcb3970d1f3d517b7e6507914092304b68ef89a43935e6d355558b",
+          "sha256": "4581b18311328d468743e54b8136bd44aac79023428a6d213bf8e52c1bccd9a2",
           "part": null
         }
       ],
@@ -229,7 +229,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S8.png",
-          "sha256": "471a082d8d334c7f14dda659f1670858904ab09e18d802affb43589bad53ee65",
+          "sha256": "07a7e9443d7f02e481c6a38c889da95f9dbec259f2df1b969bef95780baac13c",
           "part": null
         }
       ],
@@ -248,7 +248,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S9.png",
-          "sha256": "72af00180fc095edf6cb5ba712980aa501a43ffb5180b142d1d099c533590dfe",
+          "sha256": "364169218666ddc90033599315b0cd4c0f9906b74a88134de181e63309ad83ba",
           "part": null
         }
       ],
@@ -267,7 +267,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "1a5d07e2657b3a9a6798748375ff63f2014abc8784b9a1083bb21eec950ae857",
+          "sha256": "81ac898287046947e29b7c83dcbc0f3b01934cbdd34a3e407bed1982be1b93b9",
           "part": null
         }
       ],
@@ -283,7 +283,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "8e110e9c1115b245a33ed6e301fd0b64fe808a6b42a8db488ea0d97bdc78c3b3",
+          "sha256": "722d9a49a0324e6d9ddbb9a37635db0b6b7f1f8ffd0c8fd9430db5c2f0539cb3",
           "part": null
         }
       ],
@@ -301,7 +301,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "a51c673ea04ac4de469d35cece0200c4a37c982c93c79f2947b3c23e1941d13c",
+          "sha256": "c2fb458572ceb817ee6bc1e76f999e4a23579d8f25a5efc8be182ba582b8d878",
           "part": null
         }
       ],
@@ -315,7 +315,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S13.png",
-          "sha256": "6278936313e60dfbb65f9a2a8ada8b3220c382985e03608f71345168c027f9e2",
+          "sha256": "651fba83710e1eacdf4c225beb5535f72dac6c8cda45e047af6e26b05c457031",
           "part": null
         }
       ],
@@ -339,7 +339,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S15.png",
-          "sha256": "92fbbcb782b14cd236dfd1ab012ce00814b172c43f250a2d7645ecb070ce07cb",
+          "sha256": "147f857996b34d3408ab5fb99439abefdc94d7c2641b9cc5e2425b2ac010ce74",
           "part": null
         }
       ],
@@ -356,11 +356,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S16.png",
-          "sha256": "975b9fe238049677f2e7a67b3988abb9da1fec3095f3e61b8631295291c91fc9",
+          "sha256": "700657c1bc9abb0bd1b759d5ea179d6e51db61bb711a4e13d25c7b6d47a78fd2",
           "part": null
         }
       ],
-      "caption": "Figure S16. Reference agreement with and without gray-dot maps for HuBMAP intestinal clusters at K=200. GPT-6 Sol used maximum reasoning to annotate 384 selected cluster slices from 64 fields across eight donors. Each of two passes compared cluster-level summaries for 47 protein markers with the same summaries plus one two-panel gray-dot map per target, yielding 1,536 saved annotations. Both arms were projected to shared-23 and evaluated on the same reference-eligible cells. Scores weight cells equally within a field and weight donors, regions, and passes equally. (A) Reference agreement and paired change for rank bands 1–6 (672,057 eligible cells), 1–2 (355,271), and 3–6 (316,786). At ranks 1–6, agreement increased from 42.99% to 48.44%. The gains were 3.88 and 7.03 percentage points in the two passes. Weighting eligible cells equally across fields gave 37.04% and 43.63%, a 6.59-point increase. (B) Regional change for ranks 1–2. Symbols show each pass and their mean. Horizontal segments show the range of means obtained by omitting one donor at a time. Ileum and mid-jejunum each exceeded 10 points in both passes. The ileum mean was 55.20 points in two previously examined fields and 6.77 points in the other six. The mid-jejunum mean was 14.47 points across all donors and 6.04 points after omitting B012. The paired estimates describe the selected clusters in this eight-donor dataset."
+      "caption": "Figure S16. Reference agreement with and without gray-dot maps for HuBMAP intestinal clusters at K=200. GPT-6 Sol used maximum reasoning to annotate 384 selected cluster slices from 64 fields across eight donors. Each of two passes compared cluster-level summaries for 47 protein markers with the same summaries plus one two-panel gray-dot map per target, yielding 1,536 saved annotations. Both arms were projected to shared-23 and evaluated on the same reference-eligible cells. Scores weight cells equally within a field and weight donors, regions, and passes equally. (A) Reference agreement and paired change for rank bands 1–6 (672,057 eligible cells), 1–2 (355,271), and 3–6 (316,786). At ranks 1–6, agreement increased from 42.99% to 48.44%. The gains were 3.88 and 7.03 percentage points in the two passes. Weighting eligible cells equally across fields gave 37.04% and 43.63%, a 6.59-point increase. (B) Regional change for ranks 1–2, calculated as agreement with markers plus maps minus agreement with markers alone. Symbols show each pass and their mean. Horizontal segments show the descriptive range of means obtained by omitting one donor at a time. Ileum and mid-jejunum each exceeded 10 points in both passes. The ileum mean was 55.20 points in two previously examined fields and 6.77 points in the other six. The mid-jejunum mean was 14.47 points across all donors and 6.04 points after omitting B012. The paired estimates describe the selected clusters in this eight-donor dataset."
     },
     "S17": {
       "source_figure_id": null,
@@ -371,7 +371,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S17.png",
-          "sha256": "d71a173b2aadb6243c744d43287d61a2107d7ef44dfd1a2d36fa1984275bacf3",
+          "sha256": "489a252196e632a8677abcfe144119ab663171f3414515c37274e9656b97185b",
           "part": null
         }
       ],
@@ -383,7 +383,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S18.png",
-          "sha256": "a92c5bce94036d224cb90f1c13e34b8d15605c7ae5553720642430b510efa791",
+          "sha256": "c46175e407e7ef4d84a62a8dd7bd7b39a730633783db0d5f8bf60cd2dae35a9e",
           "part": null
         }
       ],

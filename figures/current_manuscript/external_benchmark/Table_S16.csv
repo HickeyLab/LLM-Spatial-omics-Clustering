@@ -1,0 +1,24 @@
+Cohort,Assay,Eligible cells,K,Weighting,Reference scope,Supervised split
+"Greenbaum decidua, first trimester",MIBI-TOF,"29,997",32,Equal donor,All labels,Held-out donor
+"Greenbaum decidua, second trimester",MIBI-TOF,"29,991",31,Equal donor,All labels,Held-out donor
+Bandyopadhyay normal marrow,CODEX,"30,000",32,Equal donor,All labels,Held-out donor
+COSMIC fatal COVID-19 lung,IMC,"26,105",32,Equal donor,All labels,Held-out donor
+Baker acute tubular injury kidney,IMC,"30,000",31,Equal donor,All labels,Held-out donor
+Rendeiro autopsy lung controls,IMC,"9,024",32,Equal donor,All labels,Held-out donor
+Sariyar prenatal lung,PhenoCycler Fusion,"30,000",32,Equal specimen,All labels,Held-out specimen
+STELLAR Barrett’s esophagus,CODEX,"45,958",32,Pooled cells,All labels,Separate tonsil reference
+STELLAR tonsil,CODEX,"173,968",32,Pooled cells,All labels,Separate Barrett reference
+Schürch colorectal cancer,CODEX,"258,385",32,Equal patient,All labels,Held-out patient
+Zhang mouse motor cortex,MERFISH,"117,945",31,Pooled cells,All labels,Mouse 1 → mouse 2
+IMMUcan breast,IMC,"20,662",24,Equal patient,Eligible reference,Held-out patient
+IMMUcan thoracic lung,IMC,"5,183",24,Equal patient,Eligible reference,Held-out patient
+IMMUcan head and neck,IMC,"6,974",24,Equal patient,Eligible reference,Held-out patient
+IMMUcan renal,IMC,"3,654",24,Equal patient,Eligible reference,Held-out patient
+IMMUcan colorectal,IMC,"6,195",24,Equal patient,Eligible reference,Held-out patient
+CellSighter melanoma lymph nodes,MIBI,"22,505",75,Equal field,Eligible reference,Held-out field
+Hoch–Schulz metastatic melanoma,IMC,"8,071",36,Equal patient,Eligible reference,Held-out patient
+Damond pancreas,IMC,"18,000",42,Equal patient,Eligible reference,Held-out patient
+Steenbuck–Damond islet panel,IMC,"29,328",32,Equal patient,Eligible reference,5 patient-disjoint folds
+STARLING human tonsil,IMC,"1,967",32,Equal patient,Eligible reference,Held-out patient
+Sorin lung adenocarcinoma,IMC,"27,489",32,Equal patient,Eligible reference,5 patient-disjoint folds
+Lee stage III colorectal cancer,IMC,"29,952",31,Equal patient,Eligible reference,5 patient-disjoint folds

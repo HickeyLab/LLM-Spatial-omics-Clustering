@@ -4,6 +4,8 @@ The saved working revision contains 22 figures in 25 artwork placements. The [di
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
 
+The [external benchmark record](../figures/current_manuscript/external_benchmark/README.md) contains the protocols, agreement scores, and expansion screening results for Figure 4C.
+
 | Manuscript figure | Panels | Current artwork | Earlier replay |
 | --- | --- | --- | --- |
 | 1. Spillover compensation | A–F | [PNG](../figures/current_manuscript/PNG/Figure_1.png) | [figure_01_spillover_compensation.ipynb](../notebooks/final_figures/figure_01_spillover_compensation.ipynb) |
