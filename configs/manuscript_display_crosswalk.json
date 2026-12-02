@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "c01ba080816d97bdb50f0f28bafc93c072878a83caff17b3ad19c9f4c5b56f9d",
+  "caption_source_docx_sha256": "2da032d9ff8b5c1d31c767934b0e6898f068633c7faf27e9ef9aedd86317d2db",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -197,17 +197,16 @@
       "panels": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "58f0d4636c04409567eea2f2ccbaaed187c9a50f7fcbd81203f34cf8fad8db0b",
+          "sha256": "95024fbc06aab00322cc05edcca264abb732891b1a1a3389f09e9a43bf0fbc76",
           "part": null
         }
       ],
-      "caption": "Figure S6. Reference cell types and clustering performance. (A) Mean stored protein expression and above-zero fractions for all 47 channels across 23 shared reference types and 203,220 eligible B004 cells. All 47 channels are plotted with selected marker labels. Color scales are normalized per marker for display. (B) Shared-23 reference maps of the eight original B004 fields. (C) Shared-label cell counts for the original largest cluster sets in their archived order. Cell-type colors in panels B–D follow Figure 3E. (D) Regional adjusted Rand and adjusted mutual information scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel D, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. Adjusted Rand and adjusted mutual information use neutral points.",
+      "caption": "Figure S6. Reference cell types and clustering performance. (A) Mean stored protein expression and above-zero fractions for all 47 channels across 23 shared reference types and 203,220 eligible B004 cells. All 47 channels are plotted with selected marker labels. Color scales are normalized per marker for display. (B) Shared-label cell counts for the original largest cluster sets in their archived order. Cell-type colors in panels B–C follow Figure 3E. (C) Regional adjusted Rand and adjusted mutual information scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel C, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. Adjusted Rand and adjusted mutual information use neutral points.",
       "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
     },
     "S7": {
