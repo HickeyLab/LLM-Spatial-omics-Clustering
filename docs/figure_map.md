@@ -6,11 +6,13 @@ Figure 4 is available as one full-resolution image and as two manuscript artwork
 
 The [external benchmark record](../figures/current_manuscript/external_benchmark/README.md) contains the protocols, agreement scores, and expansion screening results for Figure 4C.
 
+The [DeepSeek repeat scores](../figures/current_manuscript/figure_3bc_deepseek_scores.csv) record the December 2, 2026 rerun used in Figures 3B–C. DeepSeek V4.1 Flash 1017 ran on Morph FP8 with the original prompts and settings for 1,128 clusters across four methods. Scores use the same shared 23 labels and the equal mean of the two original B004 test fields. Figures 3D–E and S7 use the archived predictions.
+
 | Manuscript figure | Panels | Current artwork | Earlier replay |
 | --- | --- | --- | --- |
 | 1. Spillover compensation | A–F | [PNG](../figures/current_manuscript/PNG/Figure_1.png) | [figure_01_spillover_compensation.ipynb](../notebooks/final_figures/figure_01_spillover_compensation.ipynb) |
 | 2. Unsupervised clustering benchmark | A–H | [PNG](../figures/current_manuscript/PNG/Figure_2.png) | [figure_02_clustering_method_benchmark.ipynb](../notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb) |
-| 3. Historical annotation benchmark | A–E | [PNG](../figures/current_manuscript/PNG/Figure_3.png) | [figure_03_llm_annotation_benchmark.ipynb](../notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb) |
+| 3. Annotation benchmark | A–E | [PNG](../figures/current_manuscript/PNG/Figure_3.png) | [figure_03_llm_annotation_benchmark.ipynb](../notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb) |
 | 4. HuBMAP and external cohort benchmark | A–D | [Complete Figure 4](../figures/current_manuscript/Figure_4_Complete.png) · [A–C](../figures/current_manuscript/PNG/Figure_4.png) · [D](../figures/current_manuscript/PNG/Figure_4_Continuation.png) | — |
 | S1. Leiden–Opus 5.5 confusion and agreement components | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S1.png) | [figure_s06_annotation_diagnostics.ipynb](../notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb) |
 | S2. Prompt controls and reference-agreement estimates | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S2.png) | [figure_s09_prompt_controls_and_calibration.ipynb](../notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb) |
