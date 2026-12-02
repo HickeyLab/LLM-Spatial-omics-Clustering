@@ -24,7 +24,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [figure_s08_marker_representation_controls.ipynb](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb) |
 | S9. CD8+ T marker-expression profiles | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | [figure_s11_cd8_profiles.ipynb](../notebooks/final_figures/figure_s11_cd8_profiles.ipynb) |
 | S10. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
-| S11. Reference maps across 24 fields | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
+| S11. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
 | S12. B004 Noise-label sensitivity | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [render_figure_s15.py](../scripts/render_figure_s15.py) |
 | S13. Gray-dot map ablation | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | — |
 | S14. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S14.png) | — |

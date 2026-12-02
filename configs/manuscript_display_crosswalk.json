@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "4941bb05c15af3413cfb6d6244efc5d261efa24b8b9e5c254c05d1e0f3c9bbb5",
+  "caption_source_docx_sha256": "c01e48ec82a96739e062d9c0a966e55415f7bd88b459c91154cf26f62d3df579",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -280,17 +280,16 @@
       "source_figure_id": null,
       "panels": [
         "A",
-        "B",
-        "C"
+        "B"
       ],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "2e5dc23e5f3a156964a8ea60fd109bff85d9eaec6fedf852b4a59a09a247ba26",
+          "sha256": "0529d8b8b04fd280dc0a0c1e6b90923e2004c7944c021537248c8ed22b07f791",
           "part": null
         }
       ],
-      "caption": "Figure S11. CODEX tissue sections and spatial maps of reference labels. (A,B) Cell-centroid maps of the 24 regions from donors B004, B005, and B006. Rows align four small-intestinal sites (A) and four colon sites (B). Source specimen IDs appear below the maps. Colors show the shared reference labels for 759,409 cells. The remaining 50,141 cells are shown in faint gray. Scale bar, 0.75 mm. (C) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm."
+      "caption": "Figure S11. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show eight anatomical sites, and columns show donors. Colors show the shared 23 reference labels for 2,046,305 cells. The remaining 111,850 cells are shown in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm."
     },
     "S12": {
       "source_figure_id": "S15",
