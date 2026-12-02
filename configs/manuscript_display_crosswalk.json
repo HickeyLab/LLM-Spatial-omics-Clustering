@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "ee5f60ebd3adeb592ba6ba97da9d021bb089b8f446799c66e741a65268953973",
+  "caption_source_docx_sha256": "1166cc03d59016f75ee6e5fb06ff90831a48cd6eb4347001155e3b14cc4441f2",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -19,7 +19,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_1.png",
-          "sha256": "ddc7f2b9efa4fe823e173f36f979c9c11d42d11449f0bc259f7000d1fef17a3f",
+          "sha256": "5d243255573eaf560526c389fffb9bc534a87468561562758059f866002f8b85",
           "part": null
         }
       ],
@@ -41,11 +41,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_2.png",
-          "sha256": "5da30b15923c582b433d4c2612f73fabf963fe0662ea700112585bd0d7a8ab80",
+          "sha256": "35b9bb18f219159fa458f5514e44b67cb945b7e9efc419e3f2c0fea75a7d78a9",
           "part": null
         }
       ],
-      "caption": "Figure 2. Benchmarking unsupervised clustering against reference labels. (A) Workflow from CODEX images and cell features to clustering and reference-majority labeling, created with BioRender.com. (B,C) Shared-23 reference counts and the corresponding mid-jejunum spatial view. (D) The original UMAP embedding colored by reference or global cluster-majority label, with the original inset window. (E,G) Cell-count-weighted F1 and cluster purity using reference-majority labels assigned separately within each region. Points identify regions. Boxes show medians and interquartile ranges, with 1.5-interquartile-range whiskers. (F,H) Cell-type F1 and recall using one global reference-majority label per cluster, with reference-cell counts at right. Panels B–H represent the 203,220 eligible B004 cells and 23 shared labels. Majority-label ties are resolved alphabetically. The eight regions are within-donor observations. The original 28-label conditional comparisons are reported in Table S7.",
+      "caption": "Figure 2. Benchmarking unsupervised clustering against reference labels. (A) Workflow from CODEX images and cell features to clustering and reference-majority labeling, created with BioRender.com. (B) Shared-23 reference counts across B004. (C) Reference-labeled cell centroids in B004-A-404 (mid-jejunum). (D) The original UMAP embedding colored by reference or global cluster-majority label, with the original inset window. (E,G) Cell-count-weighted F1 and cluster purity using reference-majority labels assigned separately within each region. Points identify regions. Boxes show medians and interquartile ranges, with 1.5-interquartile-range whiskers. (F,H) Cell-type F1 and recall using one global reference-majority label per cluster, with reference-cell counts at right. Panels B–H represent the 203,220 eligible B004 cells and 23 shared labels. Majority-label ties are resolved alphabetically. The eight regions are within-donor observations. The original 28-label conditional comparisons are reported in Table S7.",
       "native_notebook": "notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb"
     },
     "3": {
@@ -60,11 +60,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "dca2c25a97b18a7ba7ed4bdc157c5b0ab4f9f81dea6d1c74b35a4934eda4db22",
+          "sha256": "a40fb2d8fbdcce8d339765cd9deab1d62e08ca58f314c8033e1541611f32a791",
           "part": null
         }
       ],
-      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. The frozen model predictions were mapped to the shared label set before evaluation. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) The shared-23 reference and the same four archived models' Leiden assignments in the fixed mid-jejunum field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. The frozen model predictions were mapped to the shared label set before evaluation. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 eligible cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
       "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
@@ -79,19 +79,19 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "b7361e2fa202323df8105878fa066c889130826fbd57fd7935be7afcee160dd5",
+          "sha256": "a8f9ebbd3aa8eaeb0342bb596745b73cc89fe6b5cacefff3b4df4ea859ed8407",
           "part": "A–C"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "fea5103626a880caca4b882a27528bf417bc808d2d679b39629e6bd2c593ff11",
+          "sha256": "572d9053712ab965a26417e5a7d911d6ee7d1adf8b0ed5f32ab56df81b1e8c3c",
           "part": "D"
         }
       ],
       "caption": "Figure 4. Leiden–GPT-6 Sol reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. The asterisk marks B004, the development donor. Reference agreement gives each eligible field equal weight within a donor. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. The stacked bars show observed reference agreement, the gap to the cluster-majority upper bound, and 100% minus the upper bound. (C) Reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). The four added cohorts met a 70% Leiden–GPT reference agreement cutoff. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Table S16 gives the protocols for all displayed cohorts. (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "633085c1972e9b01a24dc93ee16cf7991b7850e6f62067b05e77c76d6c44eff8"
+        "sha256": "352635925adf77fe4e05fe49b7f9b2517a28b3478d6c9528ab13c941f01f0b53"
       }
     },
     "S1": {
@@ -103,7 +103,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "71d9dede3235d5e5ef788aa0ef4da73dd66fd6cadf66c55a79dc9ca2bb9de61c",
+          "sha256": "8089674dd874b8f4e62b149868a118b71f313c2c72e43e45a12aa2729d42f7f5",
           "part": null
         }
       ],
@@ -158,7 +158,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "f7064c337d1d3394d8a4260fe0177779ecdf5e9a643b5004960ed2f912746457",
+          "sha256": "a4170e91dd9cf2419e053744d2ac6f62eb1d821608a802d52a93b7264db48be2",
           "part": null
         }
       ],
@@ -235,7 +235,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S8.png",
-          "sha256": "81ac898287046947e29b7c83dcbc0f3b01934cbdd34a3e407bed1982be1b93b9",
+          "sha256": "18ee0d84fbb5b9d4654e90ac370b65240484ae8e88cd4722ea9c07344b2965e4",
           "part": null
         }
       ],
@@ -273,15 +273,19 @@
     },
     "S11": {
       "source_figure_id": null,
-      "panels": [],
+      "panels": [
+        "A",
+        "B",
+        "C"
+      ],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "5e4183b4b923c9e12ea04806138a713a4621f47f9b48cde1ee355bcc36666f28",
+          "sha256": "86f1c361812bc105cf76b392d68f50c4dc6550659257e252d45ca171c5f2821d",
           "part": null
         }
       ],
-      "caption": "Figure S11. Spatial distribution of reference-labeled cells across the 24 study regions. Columns show B004, B005, and B006, and rows align the eight anatomical sites. Each dot represents one benchmark cell at its tissue coordinates. Colors show the shared reference labels of the 759,409 eligible cells. The other 50,141 cells remain visible in faint gray for spatial context. All panels use the same spatial scale. The scale bar represents 2,000 pixels in the source images."
+      "caption": "Figure S11. CODEX tissue sections and spatial maps of reference labels. (A,B) Cell-centroid maps of the 24 regions from donors B004, B005, and B006. Rows align four small-intestinal sites (A) and four colon sites (B). Source specimen IDs appear below the maps. Colors show the shared reference labels for 759,409 cells. The remaining 50,141 cells are shown in faint gray. Scale bar, 0.75 mm. (C) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm."
     },
     "S12": {
       "source_figure_id": "S15",
@@ -307,7 +311,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S13.png",
-          "sha256": "14ca74224479d58ca27e3df46384cff6d8cda9a5f37d59129f189d57a51f7f22",
+          "sha256": "99ddb0b1dae52725cf4b52b53c147ebdc2d5517b2c72e1625fe7ad83c917c4b0",
           "part": null
         }
       ],
@@ -322,7 +326,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S14.png",
-          "sha256": "3f593e2d6f3c812b662900ac24b4b5cde3d7109a114c4ed088cb023c91650688",
+          "sha256": "648238b6caeec2edbfbd493e437e0f8e0035d4239745de001a226ee9d8751077",
           "part": null
         }
       ],
