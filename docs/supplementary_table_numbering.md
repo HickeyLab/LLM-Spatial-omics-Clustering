@@ -1,6 +1,6 @@
 # Current supplementary tables
 
-The saved manuscript contains 21 displayed supplementary tables. Table S7 is supplied as two companion files. The [table crosswalk](../configs/supplementary_table_crosswalk.json) pins the current sources and their hashes.
+Table S7 is supplied as two companion files. The [table crosswalk](../configs/supplementary_table_crosswalk.json) records the reviewer and donor replay sources.
 
 | Display label | Content | Current source |
 | --- | --- | --- |
@@ -17,6 +17,7 @@ The saved manuscript contains 21 displayed supplementary tables. Table S7 is sup
 | S13a–b | Native-28-label cross-donor annotation and complete prediction delivery | [Donor source bank](../data/frozen/donor47_deepseek_completion_20261116/manifest.json) |
 | S14a–b | Frozen cross-donor clustering and SpatialSort seed sensitivity; ready | [Table_S14a.csv](tables/ieee_donor47_20261116/Table_S14a.csv), [Table_S14b.csv](tables/ieee_donor47_20261116/Table_S14b.csv) |
 | S15a–b | Same-cell native-28-label versus projected-23-label sensitivity | [Donor source bank](../data/frozen/donor47_deepseek_completion_20261116/manifest.json) |
+| S16 | Protocols for the 23 external cohorts in Figure 4C | [Table S16](../figures/current_manuscript/external_benchmark/Table_S16.csv) |
 
 Tables S6a and S8a–d report single-run outcomes with equal weighting of the two B004 test regions. The original 28-label vocabulary includes Noise, and absent-class F1 is zero within each test region before equal region averaging. The [saved table notes](tables/ieee_reviewer47_20261119/source_tables.json) specify the units and denominators.
 
@@ -24,4 +25,4 @@ S7 contains all six method pairs for weighted F1 and cluster purity, with Holm c
 
 Earlier versions of S2B, S6b and S6c are available in the [IEEE archive](tables/ieee/manifest.json) and [November 11 reviewer table snapshot](tables/ieee_reviewer47_20261111/manifest.json). Earlier studies and their reconstruction entry points are available in the [checksum archive](../data/historical/publication_before_primary47_20261109/index.json).
 
-The [B004 and methods table package](tables/ieee_reviewer47_20261119/README.md) contains the editable tables and previews. The [B005/B006 table package](tables/ieee_donor47_20261116/manifest.json) contains S13a–b, S14a–b and S15a–b. Figure 5C–D presents the equal-donor classifier comparison. S15 includes coverage under the projected vocabulary.
+The [B004 and methods table package](tables/ieee_reviewer47_20261119/README.md) contains the editable tables and previews. The [B005/B006 table package](tables/ieee_donor47_20261116/manifest.json) contains S13a–b, S14a–b and S15a–b. S15 includes coverage under the projected vocabulary.
