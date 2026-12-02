@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-02T18:28:45.557944+00:00",
+  "created_utc": "2026-12-02T18:33:40.103902+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "b53fc458ef3c5b0655052dd5f8fc17b2dd94669940a6ed4ef2f681abc174632d",
+  "source_manuscript_docx_sha256": "c01ba080816d97bdb50f0f28bafc93c072878a83caff17b3ad19c9f4c5b56f9d",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-02T13:28:04.565849-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-02T13:33:01.092978-05:00 America/New_York",
   "figure_count": 19,
   "png_count": 22,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
@@ -243,8 +243,8 @@
       "current_figure": "S2",
       "part": null,
       "filename": "PNG/Figure_S2.png",
-      "sha256": "87607096147c845081ea3f0a6d8646ad98c059ce11b6759d748bc6332398e61c",
-      "bytes": 429968,
+      "sha256": "441a63df1d2e7184df88999121a49a0c5bf96fe4a39fa2149ca2c0ebeea82e5b",
+      "bytes": 441057,
       "dimensions_px": [
         3900,
         3146
@@ -260,13 +260,13 @@
         2048,
         1652
       ],
-      "live_docx_image_sha256": "9d0e2f780dd4cd92281c41ce030e99d0c83a218ae1da0a1f149c5ca86ee57e8d",
+      "live_docx_image_sha256": "569e8b7e7a645fefdda706525b6c0638b57cee76b6d706e8c80003630b6074dc",
       "live_display_width_inches": 5.69,
       "live_display_height_inches": 4.589933289588801,
       "native_export_pixels_per_display_inch": 685.4130052724076,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.455199
+        "filter": "LANCZOS",
+        "mae_0_255": 0.33302
       },
       "live_docx_crop_1_over_100000": {
         "l": 2,
@@ -274,7 +274,7 @@
         "r": 2,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "b2163750f6ce6208952fe7cfe74991a427961308a0248001d4bbd331f59e85f2"
+      "source_manuscript_docx_sha256": "c01ba080816d97bdb50f0f28bafc93c072878a83caff17b3ad19c9f4c5b56f9d"
     },
     {
       "current_figure": "S3",
