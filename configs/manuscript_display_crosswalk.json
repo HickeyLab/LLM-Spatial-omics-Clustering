@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "2da032d9ff8b5c1d31c767934b0e6898f068633c7faf27e9ef9aedd86317d2db",
+  "caption_source_docx_sha256": "15172c1d576c05e140053b4720b04ad45c70cbef0193e6d3ef83c73dae6d18f8",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -88,7 +88,7 @@
           "part": "D"
         }
       ],
-      "caption": "Figure 4. Leiden–GPT-6 Sol reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives each eligible field equal weight within a donor. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. The stacked bars show observed reference agreement, the gap to the cluster-majority upper bound, and the fraction beyond that bound. Ticks mark the upper bound. (C) Reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). The four added cohorts met a 70% Leiden–GPT reference agreement cutoff. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Table S16 gives the protocols for all displayed cohorts. (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels.",
+      "caption": "Figure 4. Leiden–GPT-6 Sol reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives each eligible field equal weight within a donor. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. The stacked bars show observed reference agreement in green and the gap to the cluster-majority upper bound in peach. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. (C) Reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). The four added cohorts met a 70% Leiden–GPT reference agreement cutoff. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Table S16 gives the protocols for all displayed cohorts. (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
         "sha256": "c049e671e238aa381be3f9f5457cdd5fcbda297abc95ec19f8615e3d9b2dc7ca"
@@ -215,11 +215,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "f42e19bab51b7a04f2ca61b52fc425bdb9411f54995cb91a45e313d4e05270bb",
+          "sha256": "2b6ba955110887428d094876b1869bae5a923d8b0fb1bf7c3cf348790c3a431a",
           "part": null
         }
       ],
-      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Within each original B004 test field, the components are shared-23 reference agreement, the gap to the cluster-majority ceiling, and the within-cluster minority-reference fraction. Values average the two test fields equally. Scores use the same 62,369 eligible cells and frozen model assignments as Figure 3.",
+      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Green shows shared-23 reference agreement and peach shows the gap to the cluster-majority upper bound. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. Components are computed within each original B004 test field and averaged equally across the two fields. Scores use the same 62,369 eligible cells and frozen model assignments as Figure 3.",
       "native_notebook": "notebooks/final_figures/figure_s07_agreement_decomposition.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
