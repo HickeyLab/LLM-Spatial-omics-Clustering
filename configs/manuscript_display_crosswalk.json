@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "15172c1d576c05e140053b4720b04ad45c70cbef0193e6d3ef83c73dae6d18f8",
+  "caption_source_docx_sha256": "62826acefb0d3349f0c43b83726a9d121d22d38fe3c618a5a4c7954332e76403",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -60,7 +60,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "01814f9b5f5873c34be9a60f673d0310a3fb493ce80b5b3ad140ae5c6f922a6e",
+          "sha256": "6b1042a85ed3455c46028c54adb52bd76691ddd64a1da265e3967d6e407429db",
           "part": null
         }
       ],
