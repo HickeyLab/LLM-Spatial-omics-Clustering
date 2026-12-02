@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-02T15:06:29.980747+00:00",
+  "created_utc": "2026-12-02T15:10:27.387464+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "1166cc03d59016f75ee6e5fb06ff90831a48cd6eb4347001155e3b14cc4441f2",
+  "source_manuscript_docx_sha256": "94566f61cb9e1ece9fd8a12706e377959d7067190d21f78b83e8a7e3453f70e9",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-02T10:04:45.057923-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-02T10:08:55.973949-05:00 America/New_York",
   "figure_count": 19,
   "png_count": 22,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
@@ -653,8 +653,8 @@
       "current_figure": "S11",
       "part": null,
       "filename": "PNG/Figure_S11.png",
-      "sha256": "86f1c361812bc105cf76b392d68f50c4dc6550659257e252d45ca171c5f2821d",
-      "bytes": 9751152,
+      "sha256": "fab8c91df82da47d24c828c3454f2a15b40973e43cb05fe4ceea6039eaeb4ddc",
+      "bytes": 9810607,
       "dimensions_px": [
         3900,
         3999
@@ -670,13 +670,13 @@
         1997,
         2048
       ],
-      "live_docx_image_sha256": "82e33deb546e6c21454a0f40ea139d9fe48f909369ce0450e0bd177b16d59310",
+      "live_docx_image_sha256": "815c9eea21d40dc641f13e02f99eb16c270ca28abc1eb90bbdf00569e02b35c2",
       "live_display_width_inches": 6.5,
       "live_display_height_inches": 6.668234908136483,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "LANCZOS",
-        "mae_0_255": 2.65646
+        "mae_0_255": 2.677007
       },
       "live_docx_crop_1_over_100000": {
         "l": 17,
@@ -684,7 +684,7 @@
         "r": 17,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "1166cc03d59016f75ee6e5fb06ff90831a48cd6eb4347001155e3b14cc4441f2"
+      "source_manuscript_docx_sha256": "94566f61cb9e1ece9fd8a12706e377959d7067190d21f78b83e8a7e3453f70e9"
     },
     {
       "current_figure": "S12",
