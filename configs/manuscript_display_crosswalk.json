@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-02",
-  "caption_source_docx_sha256": "d171a2f5790a4c2e7af76f3be661433d4d7c1fdcc599b4c67cb92a2a99df8878",
+  "caption_source_docx_sha256": "1006f3b6d5511f50384816c2b50978ea50b6ac1665d2e4ef251de690fad672b2",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -211,52 +211,20 @@
       "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
     },
     "S7": {
-      "source_figure_id": "S5",
-      "panels": [],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "4581b18311328d468743e54b8136bd44aac79023428a6d213bf8e52c1bccd9a2",
-          "part": null
-        }
-      ],
-      "caption": "Figure S7. One-label-per-cluster reference-agreement ceilings for the frozen B004 cluster assignments across 203,220 shared-23 eligible cells. Bars use pooled cells. Points use one cluster-majority label computed within each of the eight regions.",
-      "native_notebook": "notebooks/final_figures/figure_s05_reference_bounds.ipynb"
-    },
-    "S8": {
       "source_figure_id": "S7",
       "panels": [],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S8.png",
+          "path": "figures/current_manuscript/PNG/Figure_S7.png",
           "sha256": "07a7e9443d7f02e481c6a38c889da95f9dbec259f2df1b969bef95780baac13c",
           "part": null
         }
       ],
-      "caption": "Figure S8. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Within each original B004 test field, the components are shared-23 reference agreement, the gap to the cluster-majority ceiling, and the within-cluster minority-reference fraction. Values average the two test fields equally. Scores use the same 62,369 eligible cells and frozen model assignments as Figure 3.",
+      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover the 16 historical method–model conditions using marker means and positive fractions. Within each original B004 test field, the components are shared-23 reference agreement, the gap to the cluster-majority ceiling, and the within-cluster minority-reference fraction. Values average the two test fields equally. Scores use the same 62,369 eligible cells and frozen model assignments as Figure 3.",
       "native_notebook": "notebooks/final_figures/figure_s07_agreement_decomposition.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
-    "S9": {
-      "source_figure_id": "S10",
-      "panels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S9.png",
-          "sha256": "364169218666ddc90033599315b0cd4c0f9906b74a88134de181e63309ad83ba",
-          "part": null
-        }
-      ],
-      "caption": "Figure S9. Paired effects of adding positive fractions to marker means. Results are shown for (A) Gemini 4 Argon, (B) Claude Opus 5.5, (C) GPT-6 Astra, and (D) DeepSeek V4.1 Flash 1017. Points show shared-23 agreement averaged equally across the two original B004 test fields. Paired points use the same eligible cells, fixed clustering method, and original annotation inputs.",
-      "native_notebook": "notebooks/final_figures/figure_s10_paired_representations.ipynb",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
-    },
-    "S10": {
+    "S8": {
       "source_figure_id": "S8",
       "panels": [
         "A",
@@ -266,88 +234,70 @@
       ],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S10.png",
+          "path": "figures/current_manuscript/PNG/Figure_S8.png",
           "sha256": "81ac898287046947e29b7c83dcbc0f3b01934cbdd34a3e407bed1982be1b93b9",
           "part": null
         }
       ],
-      "caption": "Figure S10. LLM input-representation controls using B004 clustering results. Panels show (A) Gemini 4 Argon, (B) Claude Opus 5.5, (C) GPT-6 Astra, and (D) DeepSeek V4.1 Flash 1017. The 64 complete annotation conditions compare selected marker names, selected marker means, means for all 47 markers, and all-marker means with positive fractions. The two original B004 test fields contribute equally. We mapped the archived outputs to the shared-23 vocabulary and scored all conditions on the same 62,369 eligible cells. Assignments outside the shared vocabulary counted as disagreements.",
+      "caption": "Figure S8. LLM input-representation controls using B004 clustering results. Panels show (A) Gemini 4 Argon, (B) Claude Opus 5.5, (C) GPT-6 Astra, and (D) DeepSeek V4.1 Flash 1017. The 64 complete annotation conditions compare selected marker names, selected marker means, means for all 47 markers, and all-marker means with positive fractions. The two original B004 test fields contribute equally. We mapped the archived outputs to the shared-23 vocabulary and scored all conditions on the same 62,369 eligible cells. Assignments outside the shared vocabulary counted as disagreements.",
       "native_notebook": "notebooks/final_figures/figure_s08_marker_representation_controls.ipynb",
       "renderer": "scripts/render_reviewer47_figures.py",
       "replay": "scripts/replay_completed_reviewer47.py",
       "scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
     },
-    "S11": {
+    "S9": {
       "source_figure_id": "S11",
       "panels": [],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S11.png",
+          "path": "figures/current_manuscript/PNG/Figure_S9.png",
           "sha256": "722d9a49a0324e6d9ddbb9a37635db0b6b7f1f8ffd0c8fd9430db5c2f0539cb3",
           "part": null
         }
       ],
-      "caption": "Figure S11. Marker-expression profiles of model-annotated CD8+ T groups. Profiles of cells in clusters assigned CD8+ T by a cross-model summary. Each cluster receives its most frequent label across Astra, Opus 5.5, Argon, and DeepSeek, with ties resolved in that order without reference assignments. Each model contributes one accepted prediction per cluster. All 47 stored marker channels are shown, including CD123 and CDX2. Dot color represents mean stored processed expression, min–max scaled independently by marker across the four method groups, without further transformation. Dot size represents the positive fraction for each marker in the group. These fractions are not validated as indicators of whether cells express the marker. Profiles reflect combined clustering and annotation assignments and neither independently validate labels nor measure repeated-call consistency. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek). n is the number of cells in each method group. Marker symbols refer to measured protein channels, rather than gene-expression measurements.",
+      "caption": "Figure S9. Marker-expression profiles of model-annotated CD8+ T groups. Profiles of cells in clusters assigned CD8+ T by a cross-model summary. Each cluster receives its most frequent label across Astra, Opus 5.5, Argon, and DeepSeek, with ties resolved in that order without reference assignments. Each model contributes one accepted prediction per cluster. All 47 stored marker channels are shown, including CD123 and CDX2. Dot color represents mean stored processed expression, min–max scaled independently by marker across the four method groups, without further transformation. Dot size represents the positive fraction for each marker in the group. These fractions are not validated as indicators of whether cells express the marker. Profiles reflect combined clustering and annotation assignments and neither independently validate labels nor measure repeated-call consistency. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek). n is the number of cells in each method group. Marker symbols refer to measured protein channels, rather than gene-expression measurements.",
       "native_notebook": "notebooks/final_figures/figure_s11_cd8_profiles.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
     },
-    "S12": {
-      "source_figure_id": "S12",
-      "panels": [
-        "A",
-        "B",
-        "C"
-      ],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "c2fb458572ceb817ee6bc1e76f999e4a23579d8f25a5efc8be182ba582b8d878",
-          "part": null
-        }
-      ],
-      "caption": "Figure S12. Cross-donor clustering results and SpatialSort comparisons across random seeds. (A,B) Clustering purity and adjusted Rand index (ARI), respectively, against shared-23 reference labels in B005 and B006. The eight fields contribute equally within each donor. B005 has 270,216 eligible cells and B006 has 285,973. (C) Global common-cell partition ARI compares SpatialSort seeds 42 and 43 on the original full cell population and uses partition memberships only. Seed 42 supplies the primary partition.",
-      "renderer": "scripts/render_donor47_figures.py",
-      "scored_inputs": "data/frozen/donor47_deepseek_completion_20261116/manifest.json"
-    },
-    "S13": {
+    "S10": {
       "source_figure_id": null,
       "panels": [],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S13.png",
+          "path": "figures/current_manuscript/PNG/Figure_S10.png",
           "sha256": "651fba83710e1eacdf4c225beb5535f72dac6c8cda45e047af6e26b05c457031",
           "part": null
         }
       ],
-      "caption": "Figure S13. Reference agreement under the original 28-label vocabulary and harmonized 23-label vocabulary. All three estimates use the same 2,046,305 eligible Yang cells, frozen K=300 Leiden partitions, and scoring weights across eight HuBMAP donors. The first estimate scores predictions from the 28-label prompt using the original vocabulary. The second maps those same predictions and reference labels to the shared 23-label vocabulary. The third uses predictions from an annotation set prompted with the shared 23-label vocabulary. Reference agreement is averaged equally across fields within each donor and equally across donors."
+      "caption": "Figure S10. Reference agreement under the original 28-label vocabulary and harmonized 23-label vocabulary. All three estimates use the same 2,046,305 eligible Yang cells, frozen K=300 Leiden partitions, and scoring weights across eight HuBMAP donors. The first estimate scores predictions from the 28-label prompt using the original vocabulary. The second maps those same predictions and reference labels to the shared 23-label vocabulary. The third uses predictions from an annotation set prompted with the shared 23-label vocabulary. Reference agreement is averaged equally across fields within each donor and equally across donors."
     },
-    "S14": {
+    "S11": {
       "source_figure_id": null,
       "panels": [],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S14.png",
+          "path": "figures/current_manuscript/PNG/Figure_S11.png",
           "sha256": "5e4183b4b923c9e12ea04806138a713a4621f47f9b48cde1ee355bcc36666f28",
           "part": null
         }
       ],
-      "caption": "Figure S14. Spatial distribution of reference-labeled cells across the 24 study regions. Columns show B004, B005, and B006, and rows align the eight anatomical sites. Each dot represents one benchmark cell at its tissue coordinates. Colors show the shared reference labels of the 759,409 eligible cells. The other 50,141 cells remain visible in faint gray for spatial context. All panels use the same spatial scale. The scale bar represents 2,000 pixels in the source images."
+      "caption": "Figure S11. Spatial distribution of reference-labeled cells across the 24 study regions. Columns show B004, B005, and B006, and rows align the eight anatomical sites. Each dot represents one benchmark cell at its tissue coordinates. Colors show the shared reference labels of the 759,409 eligible cells. The other 50,141 cells remain visible in faint gray for spatial context. All panels use the same spatial scale. The scale bar represents 2,000 pixels in the source images."
     },
-    "S15": {
+    "S12": {
       "source_figure_id": "S15",
       "panels": [],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S15.png",
+          "path": "figures/current_manuscript/PNG/Figure_S12.png",
           "sha256": "147f857996b34d3408ab5fb99439abefdc94d7c2641b9cc5e2425b2ac010ce74",
           "part": null
         }
       ],
-      "caption": "Figure S15. Sensitivity to making Noise a permissible model-assigned label in B004. Two saved annotation pairs used the frozen K=300 Leiden partition and GPT-6.2 Astra at maximum reasoning effort. Each pair contains one accepted annotation set with Noise available and one with Noise unavailable. All four sets were mapped to the shared 23-label vocabulary and scored on the same 62,369 reference-eligible cells, with equal weight for transverse colon and mid-jejunum. Assignments outside the shared vocabulary count as errors. Left, cell-level reference agreement. Right, fixed-23-label macro-F1 on a 0–1 scale. Availability of Noise changed reference agreement by −1.30 percentage points in the first pair and +1.60 points in the second pair.",
+      "caption": "Figure S12. Sensitivity to making Noise a permissible model-assigned label in B004. Two saved annotation pairs used the frozen K=300 Leiden partition and GPT-6.2 Astra at maximum reasoning effort. Each pair contains one accepted annotation set with Noise available and one with Noise unavailable. All four sets were mapped to the shared 23-label vocabulary and scored on the same 62,369 reference-eligible cells, with equal weight for transverse colon and mid-jejunum. Assignments outside the shared vocabulary count as errors. Left, cell-level reference agreement. Right, fixed-23-label macro-F1 on a 0–1 scale. Availability of Noise changed reference agreement by −1.30 percentage points in the first pair and +1.60 points in the second pair.",
       "renderer": "scripts/render_figure_s15.py",
       "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json"
     },
-    "S16": {
+    "S13": {
       "source_figure_id": null,
       "panels": [
         "A",
@@ -355,14 +305,14 @@
       ],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S16.png",
+          "path": "figures/current_manuscript/PNG/Figure_S13.png",
           "sha256": "700657c1bc9abb0bd1b759d5ea179d6e51db61bb711a4e13d25c7b6d47a78fd2",
           "part": null
         }
       ],
-      "caption": "Figure S16. Reference agreement with and without gray-dot maps for HuBMAP intestinal clusters at K=200. GPT-6 Sol used maximum reasoning to annotate 384 selected cluster slices from 64 fields across eight donors. Each of two passes compared cluster-level summaries for 47 protein markers with the same summaries plus one two-panel gray-dot map per target, yielding 1,536 saved annotations. Both arms were projected to shared-23 and evaluated on the same reference-eligible cells. Scores weight cells equally within a field and weight donors, regions, and passes equally. (A) Reference agreement and paired change for rank bands 1–6 (672,057 eligible cells), 1–2 (355,271), and 3–6 (316,786). At ranks 1–6, agreement increased from 42.99% to 48.44%. The gains were 3.88 and 7.03 percentage points in the two passes. Weighting eligible cells equally across fields gave 37.04% and 43.63%, a 6.59-point increase. (B) Regional change for ranks 1–2, calculated as agreement with markers plus maps minus agreement with markers alone. Symbols show each pass and their mean. Horizontal segments show the descriptive range of means obtained by omitting one donor at a time. Ileum and mid-jejunum each exceeded 10 points in both passes. The ileum mean was 55.20 points in two previously examined fields and 6.77 points in the other six. The mid-jejunum mean was 14.47 points across all donors and 6.04 points after omitting B012. The paired estimates describe the selected clusters in this eight-donor dataset."
+      "caption": "Figure S13. Reference agreement with and without gray-dot maps for HuBMAP intestinal clusters at K=200. GPT-6 Sol used maximum reasoning to annotate 384 selected cluster slices from 64 fields across eight donors. Each of two passes compared cluster-level summaries for 47 protein markers with the same summaries plus one two-panel gray-dot map per target, yielding 1,536 saved annotations. Both arms were projected to shared-23 and evaluated on the same reference-eligible cells. Scores weight cells equally within a field and weight donors, regions, and passes equally. (A) Reference agreement and paired change for rank bands 1–6 (672,057 eligible cells), 1–2 (355,271), and 3–6 (316,786). At ranks 1–6, agreement increased from 42.99% to 48.44%. The gains were 3.88 and 7.03 percentage points in the two passes. Weighting eligible cells equally across fields gave 37.04% and 43.63%, a 6.59-point increase. (B) Regional change for ranks 1–2, calculated as agreement with markers plus maps minus agreement with markers alone. Symbols show each pass and their mean. Horizontal segments show the descriptive range of means obtained by omitting one donor at a time. Ileum and mid-jejunum each exceeded 10 points in both passes. The ileum mean was 55.20 points in two previously examined fields and 6.77 points in the other six. The mid-jejunum mean was 14.47 points across all donors and 6.04 points after omitting B012. The paired estimates describe the selected clusters in this eight-donor dataset."
     },
-    "S17": {
+    "S14": {
       "source_figure_id": null,
       "panels": [
         "A",
@@ -370,24 +320,24 @@
       ],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S17.png",
+          "path": "figures/current_manuscript/PNG/Figure_S14.png",
           "sha256": "489a252196e632a8677abcfe144119ab663171f3414515c37274e9656b97185b",
           "part": null
         }
       ],
-      "caption": "Figure S17. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible Yang cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. The two K=100 runs used the same partitions, marker profiles, instructions, and cluster grouping. K values are evenly spaced for display and the two observations at K=100 are offset. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. Across the displayed runs, the highest equal-donor reference agreement (61.41%) and field-averaged macro-F1 (0.4558) occurred at K=100. Rare-label recall peaked at K=50 (62.06%). The two K=100 runs differed by 1.45 percentage points and agreed on 740 of 800 cluster labels. The sweep is exploratory."
+      "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible Yang cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. The two K=100 runs used the same partitions, marker profiles, instructions, and cluster grouping. K values are evenly spaced for display and the two observations at K=100 are offset. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. Across the displayed runs, the highest equal-donor reference agreement (61.41%) and field-averaged macro-F1 (0.4558) occurred at K=100. Rare-label recall peaked at K=50 (62.06%). The two K=100 runs differed by 1.45 percentage points and agreed on 740 of 800 cluster labels. The sweep is exploratory."
     },
-    "S18": {
+    "S15": {
       "source_figure_id": null,
       "panels": [],
       "images": [
         {
-          "path": "figures/current_manuscript/PNG/Figure_S18.png",
+          "path": "figures/current_manuscript/PNG/Figure_S15.png",
           "sha256": "c46175e407e7ef4d84a62a8dd7bd7b39a730633783db0d5f8bf60cd2dae35a9e",
           "part": null
         }
       ],
-      "caption": "Figure S18. Repeatability of shared-23 annotation at K=300. Three annotation sets used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible Yang cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%)."
+      "caption": "Figure S15. Repeatability of shared-23 annotation at K=300. Three annotation sets used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible Yang cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%)."
     }
   }
 }

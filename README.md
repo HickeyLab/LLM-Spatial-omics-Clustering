@@ -2,7 +2,7 @@
 
 ## Current manuscript figures
 
-Browse [Figures 1–4 and S1–S18](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 25 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
+Browse [Figures 1–4 and S1–S15](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 22 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
 
 ## Archived replay snapshot
 
@@ -16,7 +16,7 @@ In B004, Leiden, FlowSOM, SpatialSort and PIXIE have 300, 299, 229 and 300 occup
 
 ### Figure reproduction
 
-The [notebook index](notebooks/final_figures/README.md) describes frozen replay sources. The [display crosswalk](configs/manuscript_display_crosswalk.json) records current artwork hashes and links to related [native figure exports](figures/publication). The [frozen B004 Leiden Noise sensitivity results](data/frozen/b004_astra_noise_20261120/manifest.json) support Figure S15.
+The [notebook index](notebooks/final_figures/README.md) describes frozen replay sources. The [display crosswalk](configs/manuscript_display_crosswalk.json) records current artwork hashes and links to related [native figure exports](figures/publication). The [frozen B004 Leiden Noise sensitivity results](data/frozen/b004_astra_noise_20261120/manifest.json) support [current Figure S12](figures/current_manuscript/PNG/Figure_S12.png).
 
 ### Annotation results and scoring
 
