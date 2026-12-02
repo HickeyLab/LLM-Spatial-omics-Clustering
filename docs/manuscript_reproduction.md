@@ -34,15 +34,15 @@ The [current B004 and processing table exports](tables/ieee_reviewer47_20261119/
 
 ## Manuscript artwork and figure generation
 
-The [saved manuscript artwork](../figures/current_manuscript/PNG) uses the current figure numbers, including S14 and S15. The [figure and notebook index](../notebooks/final_figures/README.md) maps current figure numbers to stable renderer identifiers and source files. In the native renderer, figures S1–S10 refer to the earlier file identifiers documented in the index.
+The [saved manuscript artwork](../figures/current_manuscript/PNG) uses the current figure numbers. The [figure map](figure_map.md) links current figures to the [stable renderer identifiers and source files](../notebooks/final_figures/README.md).
 
-To render current Figures S2 and S10 from the completed B004 results, use a fresh output directory:
+To reproduce the archived B004 prompt and marker-representation controls underlying current Figures S2 and S8, use a fresh output directory:
 
 ```bash
 python3.12 scripts/render_reviewer47_figures.py --output outputs/reviewer47_completed_figures
 ```
 
-Figure S15 uses the [frozen B004 Leiden Noise sensitivity results](../data/frozen/b004_astra_noise_20261120/manifest.json). Rebuild the two panels offline:
+Current Figure S12 uses predictions from the frozen B004 Leiden Noise sensitivity analyses. The offline command reproduces the earlier scoring and filename. [Frozen inputs](../data/frozen/b004_astra_noise_20261120/manifest.json)
 
 ```bash
 python3.12 scripts/render_figure_s15.py --output outputs/Figure_S15.png
@@ -55,7 +55,7 @@ python3.12 scripts/render_publication_figures.py --figures 2 3 4 S4 S5 S6 S7 S10
 python3.12 scripts/verify_publication_figures.py --figures 2 3 4 S4 S5 S6 S7 S10 S11
 ```
 
-The renderer checks input hashes before producing 600 dpi PNG/TIFF and editable SVG/native PDF exports. The [figure map](figure_map.md) identifies the source for each panel. Figure 2E–H uses the original 28-label vocabulary, including Noise. The [Figure 2 scoring bundle](../data/frozen/figure2_native28_20261119/README.md) links the numerical replay for the current manuscript composite and Table S7. Figure S6D uses the original non-Noise labels and Figure S7A uses the original 28-label vocabulary including Noise.
+The renderer checks input hashes before producing 600 dpi PNG/TIFF and editable SVG/native PDF exports. In the legacy exports, panels 2E–H and S7A use the original 28-label vocabulary, including Noise, and S6D uses the original non-Noise labels. The Figure 2 scoring bundle contains the numerical replay for Table S7. [Figure 2 scoring bundle](../data/frozen/figure2_native28_20261119/README.md)
 
 To synchronize verified changed exports into manuscript artwork and notebook previews, use:
 
@@ -82,7 +82,7 @@ DONOR_REPLAY=$(mktemp -d)
 python3.12 "$DONOR_BANK/scientific_inputs/score_core.py" --bundle "$DONOR_BANK/scientific_inputs" --output "$DONOR_REPLAY/replayed"
 ```
 
-The scoring replay uses saved labels and frozen classifiers. It requires no credentials or model calls and reproduces the files indexed by the [score manifest](../data/frozen/donor47_deepseek_completion_20261116/score_manifest.json). Figure 5 reports equal-region and equal-donor annotation scores. S12 reports the unchanged clustering results. S13 scores both vocabularies on the same reference-eligible cells. The [saved manuscript PNGs](../figures/current_manuscript/PNG) preserve manuscript layout. The renderer produces editable native exports from the same scores.
+The scoring replay uses saved labels and frozen classifiers. It runs offline and reproduces the files indexed by the score manifest. The legacy renderer uses IDs 5, S12, and S13. Tables S14a and S14b report the donor clustering and seed-comparison results in the current manuscript. [Score manifest](../data/frozen/donor47_deepseek_completion_20261116/score_manifest.json)
 
 To regenerate and verify donor figures and tables, install `requirements-publication-figures.txt` and use the same scratch directory:
 
