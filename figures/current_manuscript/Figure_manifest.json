@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-03T19:05:55.586669+00:00",
+  "created_utc": "2026-12-03T19:38:45.427716+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "0ffa89d38facaa119da73a496a69b5031b8dd2620291e87106286c7788742ecc",
+  "source_manuscript_docx_sha256": "12be47caef35cf80f815f946ca86788efb1ccfa9818b91ca89626a0cd62157c5",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-03T14:04:37.661812-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-03T14:37:48.912143-05:00 America/New_York",
   "figure_count": 19,
   "png_count": 22,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
@@ -132,8 +132,8 @@
       "current_figure": "4",
       "part": "A–C",
       "filename": "PNG/Figure_4.png",
-      "sha256": "fda22e4f838ae547abfa4287d6825859cfb6f1a9761e588682d02eb4fd1c2b8c",
-      "bytes": 1513493,
+      "sha256": "c6228de3e31cd57ad5449691a92219b9b88c04c6acf88e8dd5a43a467f9e1a4f",
+      "bytes": 1463176,
       "dimensions_px": [
         3810,
         3472
@@ -149,13 +149,13 @@
         2048,
         1866
       ],
-      "live_docx_image_sha256": "510e593a38a3214dc1562e2a6b29de4ce23bd1f85d815189b47eeeb7835ceca0",
+      "live_docx_image_sha256": "6aff3d26d5c99efdfab69de05f5963bd2d63484406578e51ac40b4d928f8605d",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 5.79,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 1.481016
+        "mae_0_255": 1.479076
       },
       "live_docx_crop_1_over_100000": {
         "l": 37,
@@ -163,7 +163,7 @@
         "r": 37,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "0ffa89d38facaa119da73a496a69b5031b8dd2620291e87106286c7788742ecc"
+      "source_manuscript_docx_sha256": "12be47caef35cf80f815f946ca86788efb1ccfa9818b91ca89626a0cd62157c5"
     },
     {
       "current_figure": "4",
@@ -829,11 +829,11 @@
       "source_manuscript_docx_sha256": "27c61792f738166462695faf97b5a26710676a423cf33f34c959d9fc712ae834"
     }
   ],
-  "captions_sha256": "d4f43bd7a46de4e0c088d2c8faaea29c005d43c334ef94ccad164c7c31b9884a",
+  "captions_sha256": "1569d1c68a14788907429e3953180ade3f8a659b93ecddef5eb0f87eb69e3b08",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
-      "sha256": "561f8f2a2f88c7d44ceb6fe0dc577087e9b2c9e1dc43a5be9bf9b4d3757e1262",
+      "sha256": "c0d8aae6151858c497313cf48774101462978c938e4bd2170b38221ab37ee160",
       "dimensions_px": [
         3810,
         5294
