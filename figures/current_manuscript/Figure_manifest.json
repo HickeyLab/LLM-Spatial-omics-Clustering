@@ -465,8 +465,8 @@
       "current_figure": "S6",
       "part": null,
       "filename": "PNG/Figure_S6.png",
-      "sha256": "95024fbc06aab00322cc05edcca264abb732891b1a1a3389f09e9a43bf0fbc76",
-      "bytes": 1054696,
+      "sha256": "3a7b0273b89506bf1f44a313be7f1294fa7bfade3cd53b5c35ebbc3b29ac1ade",
+      "bytes": 1230702,
       "dimensions_px": [
         3900,
         4955
@@ -482,13 +482,13 @@
         1612,
         2048
       ],
-      "live_docx_image_sha256": "576ff65f95b99f12ec29de83786aa00ce2d90aca6f17970d0c132fc41f1bb163",
+      "live_docx_image_sha256": "e2398cadfd9427685ffded519e3a924957f5755beb1f2e31f218e5c57ee38419",
       "live_display_width_inches": 5.75,
       "live_display_height_inches": 7.305448381452319,
       "native_export_pixels_per_display_inch": 678.2608695652174,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 0.766874
+        "mae_0_255": 0.811295
       },
       "live_docx_crop_1_over_100000": {
         "l": 2,
@@ -496,7 +496,7 @@
         "r": 2,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "2da032d9ff8b5c1d31c767934b0e6898f068633c7faf27e9ef9aedd86317d2db"
+      "source_manuscript_docx_sha256": "82249b1801e13e0734f42fe7136ec24426c3bb85debe1752d94ecb22a3140be7"
     },
     {
       "current_figure": "S7",
