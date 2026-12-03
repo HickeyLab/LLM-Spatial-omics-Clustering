@@ -81,7 +81,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "58b95b6f854e8cdd39b45d606df14864380ce2c7f49bf9e01e9e5ceeccc04530",
+          "sha256": "5481c84b8d8c87a033ec669405b3de5a9216c24979971ab01ce74abfbedd23e4",
           "part": "A–C"
         },
         {
@@ -93,7 +93,7 @@
       "caption": "Figure 4. Leiden–GPT reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) The eight HuBMAP donor rows use the frozen K=300 Leiden partitions and the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives each eligible field equal weight within a donor. The K=300 analysis includes 2,046,305 eligible cells from 64 fields. The stacked bars show observed reference agreement in green and the gap to the cluster-majority upper bound in peach. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. (C) Leiden–GPT-6 Astra reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). Astra annotated the frozen Leiden clusters at maximum reasoning through the native OpenAI Responses API, using the archived marker summaries and allowed labels. Mean reference agreement across equally weighted cohorts was 69.13%. The four added cohorts met a 70% reference agreement cutoff using Sol. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Table S16 gives the protocols for all displayed cohorts. (D) The reference and Leiden–GPT-6 Sol maps show the same 18,868 eligible cells in B008 sigmoid colon from the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. The predicted labels matched the reference for 13,962 cells (74.00%). The field was selected for visual similarity after comparing the paired maps. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "7372ce4a29a77d0de008a6ea9d9227e1dc4c44c19fd46ca032e1377b886d7626"
+        "sha256": "2508a5427710110570b2b6813401c7cbf3c8cb6841d820366c59cc71daf864b3"
       }
     },
     "S1": {
