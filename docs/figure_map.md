@@ -4,7 +4,7 @@ The saved working revision contains 19 figures in 22 artwork placements. The [di
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
 
-The [external benchmark record](../figures/current_manuscript/external_benchmark/README.md) contains the protocols, agreement scores, and expansion screening results for Figure 4C.
+The [HuBMAP benchmark record](../figures/current_manuscript/Figure_4B_protocol.md) describes the annotation protocol and links the donor scores for Figure 4B. The [external benchmark record](../figures/current_manuscript/external_benchmark/README.md) contains the protocols, agreement scores, and expansion screening results for Figure 4C.
 
 Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on Morph FP8. The rerun used the original prompts and model settings for 1,128 clusters across four methods. Figures 3B–C and S7 give the two original B004 test fields equal weight. Figure 3D pools the 62,369 cells eligible for shared-23 scoring across both fields. Figure 3E shows the predictions in B004-A-404. [Figure 3B–C scores](../figures/current_manuscript/figure_3bc_deepseek_scores.csv) · [Figure 3D recall](../figures/current_manuscript/figure_3d_leiden_recall.csv) · [Figure S7 components](../figures/current_manuscript/figure_s7_agreement_components.csv)
 
