@@ -18,10 +18,11 @@ import numpy as np
 from PIL import Image
 
 
-WIDTH_IN = 5.08
-HEIGHT_IN = 3.12
+WIDTH_IN = 5.70
+HEIGHT_IN = 3.42
 DPI = 600
-TEXT_PT = 5
+TEXT_PT = 5.5
+PANEL_PT = 8
 EXPECTED_COUNTS_SHA256 = "67aaf148bf91490e92013cc1fb0b63b0751021d052b357f378ccbee811b3d7eb"
 OUTSIDE_LABEL = "Outside shared-23"
 
@@ -50,9 +51,9 @@ def read_counts(path):
 def draw_panel(fig, panel, data, title, maximum, ticks, formatter, labels, palette, fonts):
     regular, bold = fonts
     panel_left = panel * WIDTH_IN / 2
-    left = panel_left + 0.73
-    width = 1.70
-    bottom = 1.025
+    left = panel_left + 0.80
+    width = 1.92
+    bottom = 1.055
     height = width * data.shape[0] / data.shape[1]
     top = bottom + height
     center = left + width / 2
@@ -81,13 +82,13 @@ def draw_panel(fig, panel, data, title, maximum, ticks, formatter, labels, palet
     for tick in scale.ax.get_xticklabels():
         tick.set_fontproperties(regular)
 
-    fig.text((panel_left + 0.06) / WIDTH_IN, (top + 0.31) / HEIGHT_IN, "AB"[panel],
+    fig.text((panel_left + 0.065) / WIDTH_IN, (top + 0.31) / HEIGHT_IN, "AB"[panel],
              fontproperties=bold, ha="left", va="center")
     fig.text(center / WIDTH_IN, (top + 0.31) / HEIGHT_IN, title,
              fontproperties=regular, ha="center", va="center")
     fig.text((panel_left + 0.06) / WIDTH_IN, (bottom + height / 2) / HEIGHT_IN,
              "Reference label", fontproperties=regular, ha="center", va="center", rotation=90)
-    fig.text(center / WIDTH_IN, 0.06 / HEIGHT_IN, "Model-assigned label",
+    fig.text(center / WIDTH_IN, 0.075 / HEIGHT_IN, "Model-assigned label",
              fontproperties=regular, ha="center", va="center")
     return ax, scale.ax, heatmap
 
@@ -101,7 +102,8 @@ def verify_layout(fig, grid_axes):
         if text.get_visible() and text.get_text()
     ]
     for text in labels:
-        if text.get_fontsize() != TEXT_PT:
+        expected = PANEL_PT if text in fig.texts and text.get_text() in {"A", "B"} else TEXT_PT
+        if text.get_fontsize() != expected:
             raise ValueError(f"Text size differs from {TEXT_PT} pt: {text.get_text()}")
         box = text.get_window_extent(renderer)
         if not (boundary.contains(box.x0, box.y0) and boundary.contains(box.x1, box.y1)):
@@ -123,8 +125,8 @@ def main():
     args = parser.parse_args()
 
     labels, counts, fractions = read_counts(args.counts)
-    fonts = tuple(FontProperties(fname=args.font_dir / name, size=TEXT_PT)
-                  for name in ("Arial.ttf", "Arial Bold.ttf"))
+    fonts = tuple(FontProperties(fname=args.font_dir / name, size=size)
+                  for name, size in (("Arial.ttf", TEXT_PT), ("Arial Bold.ttf", PANEL_PT)))
     for font in fonts:
         if not Path(font.get_file()).is_file():
             raise FileNotFoundError(font.get_file())
