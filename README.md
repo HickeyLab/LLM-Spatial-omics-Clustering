@@ -2,7 +2,7 @@
 
 ## Current manuscript figures
 
-Browse the [current figures](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 21 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
+Browse the [current figures](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 19 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
 
 Browse the [current supplementary tables](docs/supplementary_table_numbering.md) and the [Source Data](data/source_data/README.md) for tables moved out of the manuscript. The [Figure 4B benchmark record](figures/current_manuscript/Figure_4_benchmark.md) covers the eight HuBMAP donors and the 23 external cohorts displayed in the heatmap.
 
@@ -18,7 +18,7 @@ In B004, Leiden, FlowSOM, SpatialSort and PIXIE have 300, 299, 229 and 300 occup
 
 ### Figure reproduction
 
-The [notebook index](notebooks/final_figures/README.md) describes frozen replay sources. The [display crosswalk](configs/manuscript_display_crosswalk.json) records current artwork hashes and links to related [native figure exports](figures/publication). The [frozen B004 Leiden Noise sensitivity results](data/frozen/b004_astra_noise_20261120/manifest.json) support [current Figure S12](figures/current_manuscript/PNG/Figure_S12.png).
+The [notebook index](notebooks/final_figures/README.md) describes frozen replay sources. The [display crosswalk](configs/manuscript_display_crosswalk.json) records current artwork hashes and links to related [native figure exports](figures/publication). The [B004 Leiden Noise-label sensitivity data](figures/current_manuscript/figure_s12_agreement_changes.csv) and [frozen results](data/frozen/b004_astra_noise_20261120/manifest.json) remain available.
 
 ### Annotation results and scoring
 
@@ -32,7 +32,7 @@ The [B004 presentation amendment](docs/revision/b004_astra_presentation_amendmen
 
 ### Cross-donor evaluation
 
-B005 and B006 contain **288,188 and 301,280 cells**, respectively, with eight regions each. Frozen Leiden, FlowSOM, SpatialSort and PIXIE partitions retain every donor cell. FlowSOM used three all-cell passes; primary SpatialSort used seed 42 at 50 actual sweeps with `dmh_iter=5`. Native Leiden-parent and PIXIE image inputs retain Hoechst1 as well as 47 proteins; all annotation profiles use 47 proteins only. The [donor score bank](data/frozen/donor47_deepseek_completion_20261116/manifest.json) provides the terminal response bank and offline results. Figure S12 and Tables S14a/b use equal-region clustering metrics and global common-cell seed ARI as specified.
+B005 and B006 contain **288,188 and 301,280 cells**, respectively, with eight regions each. Frozen Leiden, FlowSOM, SpatialSort and PIXIE partitions retain every donor cell. FlowSOM used three all-cell passes; primary SpatialSort used seed 42 at 50 actual sweeps with `dmh_iter=5`. Native Leiden-parent and PIXIE image inputs retain Hoechst1 as well as 47 proteins; all annotation profiles use 47 proteins only. The [donor score bank](data/frozen/donor47_deepseek_completion_20261116/manifest.json) provides the terminal response bank and offline results. The [archived donor clustering figure](figures/publication/Figure_S12.png) and its [companion tables](docs/tables/ieee_donor47_20261116/manifest.json) use equal-region clustering metrics and global common-cell seed ARI as specified.
 
 The all-marker means plus fractions arm contains **32 donor–method–model sets, 128 accepted logical items and 9,468 of 9,468 delivered cluster predictions**. Five DeepSeek recoveries supplied the 375 labels absent from the November 14 bank. All 123 previously accepted responses, frozen assignments and B004 classifier baselines were preserved. Equal-donor agreement ranges from **21.14% to 38.57%** across the 16 LLM–method combinations. The B004-selected Leiden–Astra pipeline reaches **35.87%**. The 23-label sensitivity uses the same reference-eligible cells for both vocabularies. [Offline scoring replay](docs/manuscript_reproduction.md#completed-cross-donor-scoring) and [six donor tables](docs/tables/ieee_donor47_20261116/manifest.json) are available.
 

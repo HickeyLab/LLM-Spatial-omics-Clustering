@@ -4,7 +4,7 @@ The [combined score table](Figure_4_benchmark_scores.csv) contains every value p
 
 ## HuBMAP donors
 
-The eight donors use the Yang reference mapped to the shared 23-label vocabulary. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 eligible cells. [Figure S16](PNG/Figure_S16.png) shows the donor-level agreement components.
+The eight donors use the Yang reference mapped to the shared 23-label vocabulary. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 eligible cells. The [HuBMAP donor scores](Figure_4B_scores.csv) report agreement, the gap to the upper bound, and disagreement remaining at the bound.
 
 B004 was the development donor. For the seven-donor transfer comparison, the four classical classifiers and Seurat used 47 markers and the 83,191 shared-23 eligible cells in the four frozen B004 training fields. STELLAR used all 90,296 native-vocabulary cells in the same training fields. Its native per-cell argmax was projected onto the shared vocabulary for scoring. The [supervised run record](hubmap_benchmark/README.md) gives the estimators and source inputs.
 

@@ -287,22 +287,6 @@
       ],
       "caption": "Figure S11. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show eight anatomical sites, and columns show donors. Colors show the shared 23 reference labels for 2,046,305 cells. The remaining 111,850 cells are shown in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm."
     },
-    "S12": {
-      "source_figure_id": "S15",
-      "panels": [],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "a730d94827e7c59bf44c3cc75c8b3ce5cd17de09a2c9ecf83cab451ea76c6bda",
-          "part": null
-        }
-      ],
-      "caption": "Figure S12. Sensitivity to making Noise a permissible model-assigned label in B004. Two saved annotation pairs used the frozen K=300 Leiden partition and Astra at maximum reasoning effort. Each pair contains one accepted annotation set with Noise available and one with Noise unavailable. All four sets were mapped to the shared 23-label vocabulary and scored on the same 62,369 reference-eligible cells, with equal weight for transverse colon and mid-jejunum. Assignments outside the shared vocabulary count as errors. Gains are cells whose model-assigned label matched their reference label only when Noise was available. Losses are cells that matched only when Noise was unavailable, split by whether they were reassigned to Noise or another label. Values are differences between cell-level reference agreement percentages. Net changes use unrounded values.",
-      "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json",
-      "earlier_renderer": "scripts/render_figure_s15.py",
-      "source_data": "figures/current_manuscript/figure_s12_agreement_changes.csv",
-      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
-    },
     "S14": {
       "source_figure_id": null,
       "panels": [
@@ -333,20 +317,6 @@
       ],
       "caption": "Figure S15. Repeatability of shared-23 annotation at K=300. Astra. Three annotation sets at maximum reasoning used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible HuBMAP cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%).",
       "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
-    },
-    "S16": {
-      "source_figure_id": null,
-      "panels": [],
-      "caption": "Figure S16. Agreement components for Leiden–Astra across HuBMAP donors. Astra annotated each donor’s frozen K=300 Leiden partition using the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives equal weight to the eight fields within each donor. Green shows reference agreement, peach shows the gap to the cluster-majority upper bound, and gray shows the disagreement remaining at that bound. Ticks mark the bound and labels give the percentage for each bar segment.",
-      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd",
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S16.png",
-          "sha256": "b4a1a9eb1151e1081e83e8fadbe02b67aa3ffd552c625c989e6e912ff02e3e5a",
-          "part": null,
-          "alt_text": "Eight stacked HuBMAP donor bars show Astra reference agreement, the gap to the cluster-majority upper bound, and the disagreement remaining at that bound."
-        }
-      ]
     }
   }
 }

@@ -44,7 +44,7 @@ To reproduce the archived B004 prompt and marker-representation controls underly
 python3.12 scripts/render_reviewer47_figures.py --output outputs/reviewer47_completed_figures
 ```
 
-Current Figure S12 uses predictions from the frozen B004 Leiden Noise sensitivity analyses. The offline command reproduces the earlier scoring and filename. [Frozen inputs](../data/frozen/b004_astra_noise_20261120/manifest.json)
+The [B004 Leiden Noise-label sensitivity data](../figures/current_manuscript/figure_s12_agreement_changes.csv) report changes by held-out field. The offline command reproduces the earlier scoring and artwork from the [frozen inputs](../data/frozen/b004_astra_noise_20261120/manifest.json).
 
 ```bash
 python3.12 scripts/render_figure_s15.py --output outputs/Figure_S15.png
