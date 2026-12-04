@@ -112,12 +112,6 @@ def block(draw, top, title, rows, fonts):
         row_top = top + index * ROW_HEIGHT
         row_middle = row_top + ROW_HEIGHT // 2
         label = row["name"]
-        if row["key"] == "B004":
-            qualifier = (
-                "development, B005-trained"
-                if row["supervised_split"] == B004_RECIPROCAL_SPLIT else "development"
-            )
-            label = f"{label} ({qualifier})"
         if draw.textlength(label, font=font) > GRID_LEFT - 315:
             raise ValueError(f"Benchmark row label is too wide: {label}.")
         draw.text((GRID_LEFT - 32, row_middle), label, font=font, fill=INK, anchor="rm")
