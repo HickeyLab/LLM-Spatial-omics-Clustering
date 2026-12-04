@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T23:42:02.676173+00:00",
+  "created_utc": "2026-12-04T23:50:23.372067+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7",
-  "source_saved_export": "Saved working manuscript DOCX after figure typography update",
-  "source_saved_export_time_local": "2026-12-04T18:39:09.875412-05:00 America/New_York",
+  "source_manuscript_docx_sha256": "e61993ab66f454fe6aff151c9727b5ec0ff2fa44ac0b6e9424cf96e3c01758a1",
+  "source_saved_export": "Saved working manuscript DOCX after figure pagination update",
+  "source_saved_export_time_local": "2026-12-04T18:48:26.622535-05:00 America/New_York",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
@@ -745,5 +745,23 @@
     "body_pt": 5.5,
     "bold_panel_title_and_letter_pt": 8.0,
     "scale": "At manuscript placement widths"
+  },
+  "saved_manuscript_pagination": {
+    "pdf_sha256": "6b81c52e33e2f2f62c576c88d7c5aebeacd7441451c7bd7742e17706593af9d1",
+    "pdf_page_count": 51,
+    "figures": {
+      "2": {
+        "artwork_page": 15,
+        "caption_page": 15
+      },
+      "S1": {
+        "artwork_page": 32,
+        "caption_page": 32
+      },
+      "S2": {
+        "artwork_page": 32,
+        "caption_page": 32
+      }
+    }
   }
 }
