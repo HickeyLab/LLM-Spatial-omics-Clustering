@@ -21,7 +21,7 @@ WORKFLOW_BOTTOM = 660
 GRID_LEFT, GRID_RIGHT = 1084, 3716
 ROW_HEIGHT = 75
 METHODS = (
-    ("astra", ("Leiden–GPT-6", "Astra")),
+    ("astra", ("Leiden–Astra",)),
     ("ceiling", ("Cluster-majority", "upper bound")),
     ("stellar", ("STELLAR",)),
     ("xgboost", ("XGBoost",)),
@@ -189,7 +189,7 @@ def relabel_map(baseline, font_dir):
     font = ImageFont.truetype(font_dir / "Arial Bold.ttf", 43)
     draw.text((284, 35), "C", font=font, fill="black", anchor="lt")
     heading_font = ImageFont.truetype(font_dir / "Arial.ttf", 42)
-    draw.text((2280, 141), "Leiden–GPT-6 Astra", font=heading_font, fill="black", anchor="mm")
+    draw.text((2280, 141), "Leiden–Astra", font=heading_font, fill="black", anchor="mm")
     difference = ImageChops.difference(baseline.convert("RGB"), result.convert("RGB"))
     for box in (old_letter, old_heading, scale_suffix):
         if not difference.crop(box).getbbox():
