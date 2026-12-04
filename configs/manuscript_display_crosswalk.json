@@ -257,20 +257,6 @@
       "replay": "scripts/replay_completed_reviewer47.py",
       "scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
     },
-    "S9": {
-      "source_figure_id": "S11",
-      "panels": [],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S9.png",
-          "sha256": "f7e71f16f77984e2bcc001db0aca3c94532d307d2578948347d66bc6aa9eab0a",
-          "part": null
-        }
-      ],
-      "caption": "Figure S9. Marker-expression profiles of model-annotated CD8+ T groups. Profiles of cells in clusters assigned CD8+ T by a cross-model summary. Each cluster receives its most frequent label across Astra, Opus 5.5, Argon, and DeepSeek, with ties resolved in that order without reference assignments. Each model contributes one accepted prediction per cluster. All 47 stored marker channels are shown, including CD123 and CDX2. Dot color represents mean stored processed expression, min–max scaled independently by marker across the four method groups, without further transformation. Dot size represents the positive fraction for each marker in the group. These fractions are not validated as indicators of whether cells express the marker. Profiles reflect combined clustering and annotation assignments and neither independently validate labels nor measure repeated-call consistency. Model names are GPT-6 Astra (Astra), Claude Opus 5.5 (Opus 5.5), Gemini 4 Argon (Argon), and DeepSeek V4.1 Flash 1017 (DeepSeek). n is the number of cells in each method group. Marker symbols refer to measured protein channels, rather than gene-expression measurements.",
-      "native_notebook": "notebooks/final_figures/figure_s11_cd8_profiles.ipynb",
-      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json"
-    },
     "S10": {
       "source_figure_id": null,
       "panels": [
