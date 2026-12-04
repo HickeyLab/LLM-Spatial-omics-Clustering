@@ -866,7 +866,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "4f3b5c1079196fb2d7dd11cce1cd26ed5282726a279db949b94f48206a6bd2c9",
+  "captions_sha256": "0935d8ac1f34369bc7cdf11405104a6b1e5608b7844ea41c3ff9f0a50ef5dc06",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -884,5 +884,5 @@
       "saved_manuscript_caption_page": 21
     }
   },
-  "caption_source_note": "This saved export supplies the Figure 4 and S16 captions. The other captions retain their previous repository sources."
+  "caption_source_note": "The display index records the newer saved caption source for Figure 4 and Figures S10, S13, S14, and S15. Other captions retain their prior repository sources, including Figure S16 from this saved artwork export."
 }
