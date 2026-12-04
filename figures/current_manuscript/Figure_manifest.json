@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T19:32:29.441956+00:00",
+  "created_utc": "2026-12-04T19:45:21.119889+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289",
@@ -795,11 +795,11 @@
       "current_figure": "S15",
       "part": null,
       "filename": "PNG/Figure_S15.png",
-      "sha256": "c46175e407e7ef4d84a62a8dd7bd7b39a730633783db0d5f8bf60cd2dae35a9e",
-      "bytes": 193791,
+      "sha256": "9f35419a4e9b9ccbad0e6f56fc8469076c01acea35f0d7933a4d8e35ea9cc41f",
+      "bytes": 143063,
       "dimensions_px": [
         3900,
-        2130
+        1737
       ],
       "mode": "RGB",
       "dpi_metadata": [
@@ -810,23 +810,23 @@
       "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        1119
+        912
       ],
-      "live_docx_image_sha256": "89b2dc1d7deaecd7a64a91bb8f88d64fb0d61c2c8b5b91e6f9fce3d39f87ed2a",
+      "live_docx_image_sha256": "ae04ab0de867a0004b49793b2d6f180ea7806eb4c92975b9bfe6d9ec4e834e8f",
       "live_display_width_inches": 6.5,
-      "live_display_height_inches": 3.5555555555555554,
+      "live_display_height_inches": 2.894530839895013,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.464463
+        "filter": "BICUBIC",
+        "mae_0_255": 0.237117
       },
       "live_docx_crop_1_over_100000": {
-        "l": 57,
+        "l": 0,
         "t": 0,
-        "r": 57,
+        "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "27c61792f738166462695faf97b5a26710676a423cf33f34c959d9fc712ae834"
+      "source_manuscript_docx_sha256": "0e0246a7545f01b8beca0bd1353f982c04a274edb60845f3728d9f8c1420aed4"
     },
     {
       "current_figure": "S16",

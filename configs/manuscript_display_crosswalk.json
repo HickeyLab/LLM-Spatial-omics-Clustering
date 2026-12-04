@@ -348,8 +348,9 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S15.png",
-          "sha256": "c46175e407e7ef4d84a62a8dd7bd7b39a730633783db0d5f8bf60cd2dae35a9e",
-          "part": null
+          "sha256": "9f35419a4e9b9ccbad0e6f56fc8469076c01acea35f0d7933a4d8e35ea9cc41f",
+          "part": null,
+          "alt_text": "Reference agreement for three annotation runs across eight HuBMAP donors. The plotted markers identify the three runs, and the adjacent columns give each donor’s percentage scores."
         }
       ],
       "caption": "Figure S15. Repeatability of shared-23 annotation at K=300. Three GPT-6.2 Sol annotation sets at maximum reasoning used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible Yang cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%).",
