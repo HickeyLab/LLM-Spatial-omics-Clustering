@@ -330,13 +330,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S14.png",
-          "sha256": "5cd4801db5e73fd7fda669530716fb8af416062f6a8d99d597cc7862fd174a4c",
+          "sha256": "729dc0f0af073740ea3b8bf947261403919c9262da35f91f566153018efe18d7",
           "part": null,
-          "alt_text": "Eight donor plots show reference agreement across cluster counts for B004, B005, B006, B008, B009, B010, B011, and B012. Two lower plots show macro-F1 and rare-label recall."
+          "alt_text": "The equal-donor mean and eight donor plots show reference agreement across cluster counts for B004, B005, B006, B008, B009, B010, B011, and B012. Two lower plots show macro-F1 and rare-label recall."
         }
       ],
-      "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. GPT-6 Astra. (A) Cell-level reference agreement by donor. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible HuBMAP cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. Each partition was annotated at maximum reasoning. The plotted K=100 scores average two runs. K values are evenly spaced for display. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. The highest equal-donor reference agreement was 60.91% at K=250. The highest field-averaged macro-F1 was 0.4541 at K=100, and the highest rare-label recall was 62.06% at K=50. The sweep is exploratory.",
-      "caption_source_docx_sha256": "732441adc9b0b1a9f5afc93542d0edc7672ff079e19deef50e76b007cea15925"
+      "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. GPT-6 Astra. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible HuBMAP cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. Each partition was annotated at maximum reasoning. The plotted K=100 scores average two runs. K values are evenly spaced for display. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. The highest equal-donor reference agreement was 60.91% at K=250. The highest field-averaged macro-F1 was 0.4541 at K=100, and the highest rare-label recall was 62.06% at K=50. The sweep is exploratory.",
+      "caption_source_docx_sha256": "4876de5ea7fffe99a1037d00771104f32b71855efea63ff36f993adafc30d219"
     },
     "S15": {
       "source_figure_id": null,
