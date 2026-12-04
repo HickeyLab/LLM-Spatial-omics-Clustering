@@ -32,8 +32,11 @@ CELL_TYPES = (
     "CD66+ Enterocyte", "Endothelial", "Smooth muscle", "M2 Macrophage",
     "Neuroendocrine",
 )
-DIMENSIONS = {"B": (3114, 1164), "C": (2868, 2394)}
-FONT_SIZE = 5
+DIMENSIONS = {"B": (3375, 1164), "C": (3375, 2394)}
+FONT_SIZE = 5.5
+PANEL_SIZE = 8
+SHARED_LEFT = 0.181
+SHARED_WIDTH = 0.799
 UNIT_AXES = {
     "B": r"Mean cell-type ΔF1" + "\n" + "within region",
     "C": "Mean regional ΔF1",
@@ -111,14 +114,14 @@ def load_panels(args):
 
 def canvas(panel):
     width, height = DIMENSIONS[panel]
-    fig = plt.figure(figsize=(width / DPI, height / DPI), dpi=DPI, facecolor="white")
-    fig.text(0.006, 0.985, panel, fontweight="bold", fontsize=6.6, ha="left", va="top")
+    fig = plt.figure(figsize=((width + 0.02) / DPI, (height + 0.02) / DPI), dpi=DPI, facecolor="white")
+    fig.text(0.013, 0.975, panel, fontweight="bold", fontsize=PANEL_SIZE, ha="left", va="top")
     return fig
 
 
 def draw_b(region_scores, intervals, regions):
     fig = canvas("B")
-    ax = fig.add_axes((0.115, 0.221, 0.855, 0.545))
+    ax = fig.add_axes((SHARED_LEFT, 0.145, SHARED_WIDTH, 0.617))
     ax.set_title("Leiden", pad=3.5)
     for index, method in enumerate(SEGMENTATION_METHODS):
         scores = [float(region_scores[(method, region)]["mean_celltype_delta"])
@@ -131,14 +134,13 @@ def draw_b(region_scores, intervals, regions):
         ax.scatter(index, float(ci["mean_region_mean_celltype_delta"]),
                    marker="D", color=INK, s=13, linewidths=0, zorder=5)
     ax.axhline(0, color="#a0a4a5", linewidth=0.80, zorder=1)
-    ax.set(xlim=(-0.48, 5.48), ylim=(-0.1, 0.1), yticks=np.linspace(-0.1, 0.1, 5),
+    ax.set(xlim=(-0.5, 5.5), ylim=(-0.1, 0.1), yticks=np.linspace(-0.1, 0.1, 5),
            xticks=range(len(SEGMENTATION_METHODS)), xticklabels=SEGMENTATION_METHODS,
            ylabel=UNIT_AXES["B"])
     ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(length=2.3, pad=2)
     ax.grid(axis="y", color=GRID, linewidth=0.55, zorder=0)
     ax.set_axisbelow(True)
-    plt.setp(ax.get_xticklabels(), rotation=29, ha="right", rotation_mode="anchor")
     legend_handles = (
         Line2D([], [], marker="o", markersize=3, markeredgewidth=0, color=BLUE,
                linestyle="None", label="Tissue region"),
@@ -154,7 +156,7 @@ def draw_b(region_scores, intervals, regions):
 
 def draw_c(class_scores):
     fig = canvas("C")
-    ax = fig.add_axes((0.255, 0.22, 0.675, 0.71))
+    ax = fig.add_axes((SHARED_LEFT, 0.169, SHARED_WIDTH, 0.76))
     values = np.array([[float(class_scores[(method, label)]["mean_difference"])
                         for method in SEGMENTATION_METHODS] for label in CELL_TYPES])
     cmap = LinearSegmentedColormap.from_list("regional_effect", PALETTE, N=257)
@@ -165,7 +167,6 @@ def draw_c(class_scores):
            yticks=range(len(CELL_TYPES)), yticklabels=CELL_TYPES)
     ax.tick_params(length=0, pad=2)
     ax.spines[:].set_visible(False)
-    plt.setp(ax.get_xticklabels(), rotation=40, ha="right", rotation_mode="anchor")
     ax.set_xticks(np.arange(0.5, len(SEGMENTATION_METHODS) - 0.5), minor=True)
     ax.set_yticks(np.arange(0.5, len(CELL_TYPES) - 0.5), minor=True)
     ax.grid(which="minor", color="white", linewidth=0.32)
@@ -176,7 +177,7 @@ def draw_c(class_scores):
             formatted = "0.00"
         ax.text(col, row, formatted.replace("-", "−"), color=INK, fontsize=FONT_SIZE,
                 va="center", ha="center")
-    color_axis = fig.add_axes((0.255, 0.078, 0.675, 0.016))
+    color_axis = fig.add_axes((SHARED_LEFT, 0.077, SHARED_WIDTH, 0.016))
     bar = fig.colorbar(heatmap, cax=color_axis, orientation="horizontal",
                        ticks=np.linspace(-0.6, 0.6, 7))
     bar.outline.set_visible(False)

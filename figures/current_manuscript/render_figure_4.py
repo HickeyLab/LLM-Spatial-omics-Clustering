@@ -9,9 +9,14 @@ import subprocess
 
 from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFont
 
+import figure_4_typography as typography
+
 
 PACKAGE = Path(__file__).resolve().parent
 BASELINE_REF = "d5f0ab33623fb79b9106555dc406117a17fe6e2e"
+TYPOGRAPHY_SOURCE_REF = "1d79d5206b2886e266efc675176710122a3823de"
+TYPOGRAPHY_SOURCE_A_B_SHA256 = "8d34173b5002e18323b1de09b6129e2dad655231e8e49b358358167f6806b642"
+TYPOGRAPHY_SOURCE_C_SHA256 = "9ce743754cca5274fc26c5c53bba631fe6f9ddc9bc0bb7bd3806769aef321167"
 FIGURE_4_SHA256 = "bee39278642ef48ab159acc6b0ab8f503349a9ae4d2ede3bb712930818c75574"
 CONTINUATION_SHA256 = "c10a0f8cb28aac1310acca3afc30c66609f6a312c9a972c5ffa251753b14b683"
 WIDTH, HEIGHT = 3810, 3472
@@ -42,10 +47,10 @@ DIVIDER = "#65746e"
 ROLE_MARKER = "#9b501f"
 
 
-def baseline_image(file, expected_sha256):
+def baseline_image(file, expected_sha256, ref=BASELINE_REF):
     relative_path = f"figures/current_manuscript/PNG/{file}"
     data = subprocess.check_output(
-        ["git", "show", f"{BASELINE_REF}:{relative_path}"], cwd=PACKAGE
+        ["git", "show", f"{ref}:{relative_path}"], cwd=PACKAGE
     )
     if sha256(data).hexdigest() != expected_sha256:
         raise ValueError(f"Unexpected baseline checksum for {file}.")
@@ -111,7 +116,7 @@ def block(draw, top, title, rows, font, title_font):
         row_top = top + index * ROW_HEIGHT
         row_middle = row_top + ROW_HEIGHT // 2
         label = row["name"]
-        if draw.textlength(label, font=font) > GRID_LEFT - 315:
+        if draw.textlength(label, font=font) > GRID_LEFT - 230:
             raise ValueError(f"Benchmark row label is too wide: {label}.")
         draw.text((GRID_LEFT - 32, row_middle), label, font=font, fill=INK, anchor="rm")
         if row["key"] in STELLAR_TEST or row["key"] == STELLAR_TRAIN:
@@ -157,14 +162,14 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
     canvas.paste(top_band, (0, 0))
     draw = ImageDraw.Draw(canvas)
     regular_path, bold_path = font_dir / "Arial.ttf", font_dir / "Arial Bold.ttf"
-    font = ImageFont.truetype(regular_path, 42)
-    title_font = ImageFont.truetype(regular_path, 44)
-    flag = ImageFont.truetype(bold_path, 46)
-    legend_font = ImageFont.truetype(regular_path, 41)
+    font = ImageFont.truetype(regular_path, 46)
+    title_font = ImageFont.truetype(bold_path, 67)
+    flag = ImageFont.truetype(bold_path, 67)
+    legend_font = ImageFont.truetype(regular_path, 46)
     draw.text((285, 733), "B", font=flag, fill="black", anchor="lm")
     for index, (_, lines) in enumerate(METHODS):
         for line_index, line in enumerate(lines):
-            if draw.textlength(line, font=font) > (GRID_RIGHT - GRID_LEFT) / len(METHODS) - 12:
+            if draw.textlength(line, font=font) > (GRID_RIGHT - GRID_LEFT) / len(METHODS) - 6:
                 raise ValueError(f"Benchmark column label is too wide: {line}.")
             y = 724 + (2 * line_index + 1 - len(lines)) * 25
             draw.text((column_center(index), y), line, font=font, fill=INK, anchor="mm")
@@ -216,12 +221,15 @@ def main():
     args = parser.parse_args()
     hubmap, external = score_rows(args.scores)
     original = baseline_image("Figure_4.png", FIGURE_4_SHA256)
-    map_image = baseline_image("Figure_4_Continuation.png", CONTINUATION_SHA256)
+    workflow_image = baseline_image("Figure_4.png", TYPOGRAPHY_SOURCE_A_B_SHA256, TYPOGRAPHY_SOURCE_REF)
+    map_image = baseline_image("Figure_4_Continuation.png", TYPOGRAPHY_SOURCE_C_SHA256, TYPOGRAPHY_SOURCE_REF)
     if original.size != (WIDTH, HEIGHT) or map_image.size != (WIDTH, MAP_HEIGHT):
         raise ValueError("Unexpected dimensions for existing Figure 4 artwork.")
 
-    figure = paint_heatmap(original, hubmap, external, args.font_dir)
-    continuation = relabel_map(map_image, args.font_dir)
+    typography.FONT_DIR = args.font_dir
+    workflow, _ = typography.transform(workflow_image.crop((0, 0, WIDTH, WORKFLOW_BOTTOM)), typography.workflow_labels(), 457.84052)
+    figure = paint_heatmap(workflow, hubmap, external, args.font_dir)
+    continuation, _ = typography.transform(map_image, typography.map_labels(), 457.56427)
     combined = Image.new("RGBA", (WIDTH, HEIGHT + ASSEMBLY_GAP + MAP_HEIGHT), "white")
     combined.paste(figure.convert("RGBA"), (0, 0))
     combined.paste(continuation, (0, HEIGHT + ASSEMBLY_GAP))
@@ -231,6 +239,7 @@ def main():
         "Figure_4.png": figure,
         "Figure_4_Continuation.png": continuation,
         "Figure_4_Complete.png": combined,
+        "Figure_4B.png": figure.crop((0, WORKFLOW_BOTTOM, WIDTH, HEIGHT)),
         "Figure_S16.png": supplementary_bars(original),
     }
     for filename, image in outputs.items():
