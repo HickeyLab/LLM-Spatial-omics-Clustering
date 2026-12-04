@@ -4,7 +4,7 @@
 
 Browse the [current figures](figures/current_manuscript/PNG), their [captions](figures/current_manuscript/Figure_captions.txt), and the [current figure map](docs/figure_map.md). The [manifest](figures/current_manuscript/Figure_manifest.json) records the 22 manuscript artwork files and the [complete Figure 4](figures/current_manuscript/Figure_4_Complete.png). Figure S5 is supplied in parts A, B, and C.
 
-The [supplementary table index](docs/supplementary_table_numbering.md) links to the table sources. The [Figure 4B benchmark record](figures/current_manuscript/Figure_4_benchmark.md) covers the eight HuBMAP donors and the 23 external cohorts displayed in the heatmap.
+Browse the [current supplementary tables](docs/supplementary_table_numbering.md) and the [Source Data](data/source_data/README.md) for tables moved out of the manuscript. The [Figure 4B benchmark record](figures/current_manuscript/Figure_4_benchmark.md) covers the eight HuBMAP donors and the 23 external cohorts displayed in the heatmap.
 
 ## Archived replay snapshot
 

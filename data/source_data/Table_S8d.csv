@@ -1,0 +1,17 @@
+Clustering method,Input,Agreement (%),Macro-F1
+Leiden,Selected marker names,43.13,0.3563
+Leiden,Selected marker means,48.08,0.4187
+Leiden,Means for all 47 markers,51.28,0.4414
+Leiden,Means and positive fractions for all 47 markers,42.25,0.3252
+FlowSOM,Selected marker names,22.62,0.2020
+FlowSOM,Selected marker means,24.13,0.2555
+FlowSOM,Means for all 47 markers,24.36,0.2416
+FlowSOM,Means and positive fractions for all 47 markers,23.82,0.2373
+SpatialSort,Selected marker names,33.16,0.2004
+SpatialSort,Selected marker means,28.30,0.2083
+SpatialSort,Means for all 47 markers,19.68,0.1405
+SpatialSort,Means and positive fractions for all 47 markers,17.78,0.1358
+PIXIE,Selected marker names,42.72,0.2804
+PIXIE,Selected marker means,42.10,0.2873
+PIXIE,Means for all 47 markers,40.70,0.2203
+PIXIE,Means and positive fractions for all 47 markers,37.06,0.2139

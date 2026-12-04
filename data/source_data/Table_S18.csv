@@ -1,0 +1,33 @@
+Clustering,Model or classifier,B005 (%),B006 (%),Mean (%),Macro-F1
+Leiden,GPT-6 Astra,42.25,44.66,43.46,0.365
+Leiden,Claude Opus 5.5,40.14,46.20,43.17,0.353
+Leiden,Gemini 4 Argon,38.06,45.03,41.54,0.353
+Leiden,DeepSeek V4.1 Flash 1017,39.31,27.33,33.32,0.282
+FlowSOM,GPT-6 Astra,36.74,35.31,36.02,0.342
+FlowSOM,Claude Opus 5.5,37.52,38.02,37.77,0.353
+FlowSOM,Gemini 4 Argon,37.54,41.13,39.34,0.359
+FlowSOM,DeepSeek V4.1 Flash 1017,31.14,27.02,29.08,0.294
+SpatialSort,GPT-6 Astra,32.98,34.00,33.49,0.222
+SpatialSort,Claude Opus 5.5,31.64,32.12,31.88,0.222
+SpatialSort,Gemini 4 Argon,30.49,33.30,31.90,0.222
+SpatialSort,DeepSeek V4.1 Flash 1017,29.88,20.12,25.00,0.168
+PIXIE,GPT-6 Astra,36.91,32.76,34.84,0.194
+PIXIE,Claude Opus 5.5,37.98,30.81,34.39,0.193
+PIXIE,Gemini 4 Argon,38.21,28.61,33.41,0.191
+PIXIE,DeepSeek V4.1 Flash 1017,37.94,24.62,31.28,0.171
+Leiden,"Logistic regression, means",—,—,65.49,0.448
+Leiden,"Logistic regression, means and fractions",—,—,64.36,0.461
+Leiden,"Nearest centroid, means",—,—,57.41,0.426
+Leiden,"Nearest centroid, means and fractions",—,—,57.48,0.427
+FlowSOM,"Logistic regression, means",—,—,57.86,0.424
+FlowSOM,"Logistic regression, means and fractions",—,—,56.99,0.424
+FlowSOM,"Nearest centroid, means",—,—,50.88,0.388
+FlowSOM,"Nearest centroid, means and fractions",—,—,50.90,0.383
+SpatialSort,"Logistic regression, means",—,—,49.64,0.242
+SpatialSort,"Logistic regression, means and fractions",—,—,53.16,0.246
+SpatialSort,"Nearest centroid, means",—,—,42.55,0.216
+SpatialSort,"Nearest centroid, means and fractions",—,—,40.81,0.211
+PIXIE,"Logistic regression, means",—,—,52.46,0.210
+PIXIE,"Logistic regression, means and fractions",—,—,49.78,0.206
+PIXIE,"Nearest centroid, means",—,—,48.79,0.218
+PIXIE,"Nearest centroid, means and fractions",—,—,48.58,0.217
