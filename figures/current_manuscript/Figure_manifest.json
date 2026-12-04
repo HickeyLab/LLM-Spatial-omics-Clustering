@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T22:44:24.933368+00:00",
+  "created_utc": "2026-12-04T22:48:03.488990+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -724,13 +724,13 @@
       "current_figure": "S15",
       "part": null,
       "filename": "PNG/Figure_S15.png",
-      "sha256": "2c4de0118ee50e09923fcc1ce7711b2c704759dfd59ce62327a7d93e9b23544c",
-      "bytes": 137433,
+      "sha256": "8cb02fe147112096fde4015ced25bde9a6d62d84152fb376060ff8eafd78480d",
+      "bytes": 154013,
       "dimensions_px": [
-        3900,
-        1737
+        3260,
+        1400
       ],
-      "mode": "RGB",
+      "mode": "RGBA",
       "dpi_metadata": [
         599.9988,
         599.9988
@@ -739,15 +739,15 @@
       "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        912
+        880
       ],
-      "live_docx_image_sha256": "5ab7af0079f7a98928b346cfeae4cc8220d3876a341959475f7c548d7bd72b14",
+      "live_docx_image_sha256": "b63906dcaf5de86954bee0aad6629a3132737d2e6c37c24f557c2ed95be40c4b",
       "live_display_width_inches": 6.5,
-      "live_display_height_inches": 2.894530839895013,
-      "native_export_pixels_per_display_inch": 600.0,
+      "live_display_height_inches": 2.792969160104987,
+      "native_export_pixels_per_display_inch": 501.53846153846155,
       "live_content_match": {
         "filter": "BICUBIC",
-        "mae_0_255": 0.228421
+        "mae_0_255": 0.476916
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -755,7 +755,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "52e3a5d7b53e93e8de8b7b417b0ca66d92141e225ec127a54a020a881f519527"
+      "source_manuscript_docx_sha256": "b179b056b915e6120da7147bfef661376ce0678541f6da77f808d13a66ca4c1a"
     },
     {
       "current_figure": "S16",
