@@ -1,13 +1,13 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T22:12:55.175597+00:00",
+  "created_utc": "2026-12-04T22:25:43.281506+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
   "source_saved_export": "Saved Google Docs manuscript Word export",
   "source_saved_export_time_local": "2026-12-04T15:27:22.525847-05:00 America/New_York",
-  "figure_count": 20,
-  "png_count": 23,
+  "figure_count": 19,
+  "png_count": 22,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
@@ -573,40 +573,6 @@
       "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564"
     },
     {
-      "current_figure": "S9",
-      "part": null,
-      "filename": "PNG/Figure_S9.png",
-      "sha256": "f7e71f16f77984e2bcc001db0aca3c94532d307d2578948347d66bc6aa9eab0a",
-      "bytes": 154425,
-      "dimensions_px": [
-        2048,
-        420
-      ],
-      "mode": "RGB",
-      "dpi_metadata": null,
-      "native_file_copied_byte_exactly": true,
-      "source": "saved_manuscript_attachment",
-      "live_docx_image_dimensions_px": [
-        2048,
-        420
-      ],
-      "live_docx_image_sha256": "f7e71f16f77984e2bcc001db0aca3c94532d307d2578948347d66bc6aa9eab0a",
-      "live_display_width_inches": 5.97,
-      "live_display_height_inches": 1.2215540244969378,
-      "native_export_pixels_per_display_inch": 343.0485762144054,
-      "live_content_match": {
-        "filter": "exact bytes",
-        "mae_0_255": 0.0
-      },
-      "live_docx_crop_1_over_100000": {
-        "l": 0,
-        "t": 113,
-        "r": 0,
-        "b": 113
-      },
-      "source_manuscript_docx_sha256": "b2163750f6ce6208952fe7cfe74991a427961308a0248001d4bbd331f59e85f2"
-    },
-    {
       "current_figure": "S10",
       "part": null,
       "filename": "PNG/Figure_S10.png",
@@ -866,7 +832,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "7ade3dfe6fdbea4f95ca47317ceb45d547eda36e4d4eb20ce0d1599a55a59930",
+  "captions_sha256": "bc6db633c87d193c50e49482dd9d8c0617aec5ccbbb8cf07e609bd3dd039dc1b",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
