@@ -1,11 +1,11 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T19:08:14.294722+00:00",
+  "created_utc": "2026-12-04T19:24:50.647808+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d",
+  "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-04T14:05:33.592345-05:00 America/New_York",
+  "source_saved_export_time_local": "2026-12-04T14:23:14.630790-05:00 America/New_York",
   "figure_count": 20,
   "png_count": 23,
   "numbering": "Working revised manuscript display labels. Figure 4 uses an A–B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
@@ -132,8 +132,8 @@
       "current_figure": "4",
       "part": "A–B",
       "filename": "PNG/Figure_4.png",
-      "sha256": "90612ce9b0252f50ff6d209757ff3b16113696a7dfcbda90fa3918ecffa5c567",
-      "bytes": 1422101,
+      "sha256": "85d20b60d660a5e520ed5736aee3ddf3f2ba2c8d07c4c8fb80decc86b6ee9cd0",
+      "bytes": 1434566,
       "dimensions_px": [
         3810,
         3472
@@ -149,13 +149,13 @@
         2048,
         1866
       ],
-      "live_docx_image_sha256": "b9af092c5e94bda33deff2c89655fe083956981253ca00e4d59a6224bfba70f0",
+      "live_docx_image_sha256": "b7308627d2dc446b1ac11315a6c441ba7ed0bf54a72e2f359457bc286eed5e3b",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 5.79,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 1.36905
+        "mae_0_255": 1.384006
       },
       "live_docx_crop_1_over_100000": {
         "l": 37,
@@ -163,7 +163,7 @@
         "r": 37,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
+      "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289"
     },
     {
       "current_figure": "4",
@@ -866,11 +866,11 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "0935d8ac1f34369bc7cdf11405104a6b1e5608b7844ea41c3ff9f0a50ef5dc06",
+  "captions_sha256": "6aa1ef3425ecd126175698db00feb552d16b2674113d5eebef0ac196ba0075d8",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
-      "sha256": "dee8c47e00825037c15aab5d7de61843a1edaf6401d5ccfba9f7d5b330a1c599",
+      "sha256": "a804ae90a87cd2b38644ba020d360fc101f6138129b72d62567ce9d1002871ec",
       "dimensions_px": [
         3810,
         5294
@@ -884,5 +884,5 @@
       "saved_manuscript_caption_page": 21
     }
   },
-  "caption_source_note": "The display index records the newer saved caption source for Figure 4 and Figures S10, S13, S14, and S15. Other captions retain their prior repository sources, including Figure S16 from this saved artwork export."
+  "caption_source_note": "This saved artwork export supplies the Figure 4 caption. Other captions retain the sources recorded in the display index, including the prior updates to Figures S10, S13, S14, and S15."
 }

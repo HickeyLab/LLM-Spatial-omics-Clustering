@@ -1,5 +1,5 @@
 block,key,name,reference,supervised_split,eligible_cells,fields,weighting,astra,ceiling,stellar,xgboost,linear_svm,random_forest,adaboost,seurat
-HuBMAP,B004,B004,Yang shared 23-label reference,Development donor,203220,8,Equal field,63.1769332181,73.2900420106,,,,,,
+HuBMAP,B004,B004,Yang shared 23-label reference,Frozen B005 labeled training fields to development donor,203220,8,Equal field,63.1769332181,73.2900420106,66.93803137444802,72.82637591862937,48.117597813627604,66.64411570904684,39.67147686830915,67.81178007619494
 HuBMAP,B005,B005,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,270216,8,Equal field,54.635687053,75.07756199,57.28574207065857,66.16080797904311,67.92684935279519,60.764067679460794,33.24073914570363,73.13760785102623
 HuBMAP,B006,B006,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,285973,8,Equal field,59.9926967085,74.6860483373,54.89888924711296,73.24268947782843,65.89068202603863,67.24774476715703,37.8404863130982,68.73895920245769
 HuBMAP,B008,B008,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,259854,8,Equal field,64.7398805196,78.8508075179,69.22864242578456,62.80798435770404,62.97641102407706,60.97844640522945,29.868904054985347,80.11847761513799

@@ -31,6 +31,7 @@ METHODS = (
     ("seurat", ("Seurat",)),
 )
 DONORS = ("B004", "B005", "B006", "B008", "B009", "B010", "B011", "B012")
+B004_RECIPROCAL_SPLIT = "Frozen B005 labeled training fields to development donor"
 STELLAR_TEST = {"stellar_paper_barrett", "schurch_crc_native", "zhang_merfish_cortex"}
 STELLAR_TRAIN = "stellar_paper_tonsil"
 RAMP = ("#dc8386", "#fffdfa", "#78b599")
@@ -75,8 +76,10 @@ def score_rows(path):
             raise ValueError(f"Missing or invalid partition comparison for {row['key']}.")
         if row["block"] == "External" and len(values) != len(METHODS):
             raise ValueError(f"Missing external comparator score for {row['key']}.")
-        if row["key"] == "B004" and len(values) != 2:
-            raise ValueError("Unexpected held-out scores for the development donor.")
+        if row["key"] == "B004":
+            expected = len(METHODS) if row["supervised_split"] == B004_RECIPROCAL_SPLIT else 2
+            if len(values) != expected:
+                raise ValueError("The B004 scores do not match their recorded training split.")
     return hubmap, external
 
 
@@ -110,7 +113,11 @@ def block(draw, top, title, rows, fonts):
         row_middle = row_top + ROW_HEIGHT // 2
         label = row["name"]
         if row["key"] == "B004":
-            label = f"{label} (development)"
+            qualifier = (
+                "development, B005-trained"
+                if row["supervised_split"] == B004_RECIPROCAL_SPLIT else "development"
+            )
+            label = f"{label} ({qualifier})"
         if draw.textlength(label, font=font) > GRID_LEFT - 315:
             raise ValueError(f"Benchmark row label is too wide: {label}.")
         draw.text((GRID_LEFT - 32, row_middle), label, font=font, fill=INK, anchor="rm")
@@ -129,7 +136,7 @@ def block(draw, top, title, rows, fonts):
     return bottom
 
 
-def legend(draw, top, font, bold):
+def legend(draw, top, font, bold, note):
     for index, (role, text) in enumerate((
         ("test", "STELLAR paper test cohort"),
         ("reference", "STELLAR paper training reference"),
@@ -137,7 +144,7 @@ def legend(draw, top, font, bold):
         x = 283 if index == 0 else 930
         marker(draw, role, x, top + 29)
         draw.text((x + 25, top + 29), text, font=font, fill=INK, anchor="lm")
-    draw.text((283, top + 91), "–  No matched supervised score", font=font, fill=SUBTLE_INK, anchor="lm")
+    draw.text((283, top + 91), note, font=font, fill=SUBTLE_INK, anchor="lm")
 
     left, right, ramp_top = 2876, GRID_RIGHT, top + 53
     draw.text(((left + right) // 2, top + 16), "Reference agreement (%)", font=bold, fill=INK, anchor="mm")
@@ -167,9 +174,13 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
                 raise ValueError(f"Benchmark column label is too wide: {line}.")
             y = 724 + (2 * line_index + 1 - len(lines)) * 25
             draw.text((column_center(index), y), line, font=font, fill=INK, anchor="mm")
-    bottom = block(draw, 780, "HuBMAP donors (Yang reference)", hubmap, (font, bold))
+    bottom = block(draw, 780, "HuBMAP donors", hubmap, (font, bold))
     bottom = block(draw, bottom + 29, "External cohorts", external, (font, bold))
-    legend(draw, bottom + 21, legend_font, legend_bold)
+    note = (
+        "B004 supervised classifiers trained on B005"
+        if hubmap[0]["supervised_split"] == B004_RECIPROCAL_SPLIT else "–  No matched supervised score"
+    )
+    legend(draw, bottom + 21, legend_font, legend_bold, note)
     if canvas.crop((0, 0, WIDTH, WORKFLOW_BOTTOM)).tobytes() != top_band.tobytes():
         raise ValueError("The heatmap changed the workflow artwork.")
     return canvas
