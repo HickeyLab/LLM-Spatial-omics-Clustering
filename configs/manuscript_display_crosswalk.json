@@ -108,13 +108,16 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "e3a286f2dec1fdfd4cc003abe0377023c022962f1f7212badfb5c0412fdb760a",
+          "sha256": "84fa4572594d458830803a8865acf1f8e5021ace50694c406215f9eacf013eec",
           "part": null
         }
       ],
-      "caption": "Figure S1. Supplementary Leiden–Opus 5.5 annotation results using marker means and positive fractions. (A) Shared-23 confusion counts and row fractions shown as percentages for archived Leiden–Opus 5.5 assignments on 62,369 pooled eligible B004 test cells. The final column contains assignments outside the shared vocabulary. (B) Reference agreement, gap to the cluster-majority ceiling, and minority-reference fraction for all 300 clusters and 203,220 eligible B004 cells. Clusters are ordered by decreasing eligible cluster-majority fraction, with cluster ID breaking ties.",
+      "caption": "Figure S1. Confusion matrices for Leiden–Opus 5.5 annotation using marker means and positive fractions. (A) Cell counts. (B) Row fractions (%), calculated within each reference label. Both panels use the shared 23-label vocabulary and pool 62,369 reference-eligible cells from the two B004 test regions. The final column contains assignments outside the shared vocabulary. The cluster-level agreement decomposition for all 300 Leiden clusters across 203,220 reference-eligible B004 cells is provided in the Figure S1 source data.",
       "native_notebook": "notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb",
-      "scored_inputs": "data/frozen/annotation47_results_20261110/manifest.json"
+      "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
+      "caption_source_docx_sha256": "46723a933aa4a773331051bca7f08ae9ad4574b8326559e49b8d059479beb4f5",
+      "source_data": "figures/current_manuscript/figure_s1_source_data.md",
+      "renderer": "figures/current_manuscript/render_figure_s1.py"
     },
     "S2": {
       "source_figure_id": "S9",
