@@ -307,13 +307,15 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "147f857996b34d3408ab5fb99439abefdc94d7c2641b9cc5e2425b2ac010ce74",
+          "sha256": "2d10468f01d6c93fe50fccb8934635939e69eed4afea150fdafd485e93bf6434",
           "part": null
         }
       ],
-      "caption": "Figure S12. Sensitivity to making Noise a permissible model-assigned label in B004. Two saved annotation pairs used the frozen K=300 Leiden partition and GPT-6.2 Astra at maximum reasoning effort. Each pair contains one accepted annotation set with Noise available and one with Noise unavailable. All four sets were mapped to the shared 23-label vocabulary and scored on the same 62,369 reference-eligible cells, with equal weight for transverse colon and mid-jejunum. Assignments outside the shared vocabulary count as errors. Left, cell-level reference agreement. Right, fixed-23-label macro-F1 on a 0–1 scale. Availability of Noise changed reference agreement by −1.30 percentage points in the first pair and +1.60 points in the second pair.",
-      "renderer": "scripts/render_figure_s15.py",
-      "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json"
+      "caption": "Figure S12. Sensitivity to making Noise a permissible model-assigned label in B004. Two saved annotation pairs used the frozen K=300 Leiden partition and GPT-6 Astra at maximum reasoning effort. Each pair contains one accepted annotation set with Noise available and one with Noise unavailable. All four sets were mapped to the shared 23-label vocabulary and scored on the same 62,369 reference-eligible cells, with equal weight for transverse colon and mid-jejunum. Assignments outside the shared vocabulary count as errors. Gains are cells whose model-assigned label matched their reference label only when Noise was available. Losses are cells that matched only when Noise was unavailable, split by whether they were reassigned to Noise or another label. Values are differences between cell-level reference agreement percentages. Net changes use unrounded values.",
+      "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json",
+      "earlier_renderer": "scripts/render_figure_s15.py",
+      "source_data": "figures/current_manuscript/figure_s12_agreement_changes.csv",
+      "caption_source_docx_sha256": "592b192fa7890021fe1a5835f2b2203d46b77dcb60428aac18c7ae7310dc7339"
     },
     "S13": {
       "source_figure_id": null,
@@ -366,14 +368,14 @@
     "S16": {
       "source_figure_id": null,
       "panels": [],
-      "caption": "Figure S16. Agreement components for Leiden–GPT-6.2 Astra across HuBMAP donors. Astra annotated each donor’s frozen K=300 Leiden partition using the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives equal weight to the eight fields within each donor. Green shows reference agreement, peach shows the gap to the cluster-majority upper bound, and gray shows the disagreement remaining at that bound. Ticks mark the bound and labels give the percentage for each bar segment.",
-      "caption_source_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d",
+      "caption": "Figure S16. Agreement components for Leiden–GPT-6 Astra across HuBMAP donors. Astra annotated each donor’s frozen K=300 Leiden partition using the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives equal weight to the eight fields within each donor. Green shows reference agreement, peach shows the gap to the cluster-majority upper bound, and gray shows the disagreement remaining at that bound. Ticks mark the bound and labels give the percentage for each bar segment.",
+      "caption_source_docx_sha256": "592b192fa7890021fe1a5835f2b2203d46b77dcb60428aac18c7ae7310dc7339",
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S16.png",
           "sha256": "b4a1a9eb1151e1081e83e8fadbe02b67aa3ffd552c625c989e6e912ff02e3e5a",
           "part": null,
-          "alt_text": "Eight stacked HuBMAP donor bars show Astra agreement with the Yang reference, the gap to the cluster-majority upper bound, and the disagreement remaining at that bound."
+          "alt_text": "Eight stacked HuBMAP donor bars show Astra reference agreement, the gap to the cluster-majority upper bound, and the disagreement remaining at that bound."
         }
       ]
     }
