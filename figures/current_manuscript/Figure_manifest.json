@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T19:45:21.119889+00:00",
+  "created_utc": "2026-12-04T19:54:14.572479+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289",
@@ -758,8 +758,8 @@
       "current_figure": "S14",
       "part": null,
       "filename": "PNG/Figure_S14.png",
-      "sha256": "3f6720ce1d75faf3a35eea807deb62fc83a93dfc8a39261c3f1529e560a9f5a7",
-      "bytes": 738673,
+      "sha256": "5cd4801db5e73fd7fda669530716fb8af416062f6a8d99d597cc7862fd174a4c",
+      "bytes": 415800,
       "dimensions_px": [
         4296,
         4410
@@ -775,13 +775,13 @@
         1995,
         2048
       ],
-      "live_docx_image_sha256": "7ada8a45ff79c978b553f53fd6e1c14d38dcbf7906833ff27b5b818a5193524a",
+      "live_docx_image_sha256": "2b9edc1b5571f48db3e7d2bec48052507a4b69226cd2c3f17918e4e92d75b589",
       "live_display_width_inches": 6.5,
       "live_display_height_inches": 6.672681539807524,
       "native_export_pixels_per_display_inch": 660.9230769230769,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 0.251787
+        "mae_0_255": 0.220959
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -789,7 +789,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "65a0da418b2d27030561c027cd3eb3ac0049a26bcd1e1ec73459919dc56d84e9"
+      "source_manuscript_docx_sha256": "31591e4a51fab104a0335d1606e0d85b497e4a46c6808976631721c250caaf23"
     },
     {
       "current_figure": "S15",
@@ -866,7 +866,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "6aa1ef3425ecd126175698db00feb552d16b2674113d5eebef0ac196ba0075d8",
+  "captions_sha256": "91df4b85a503357e13ac5bffb478e2d861c92cd344460a786f8009493e72bb07",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
