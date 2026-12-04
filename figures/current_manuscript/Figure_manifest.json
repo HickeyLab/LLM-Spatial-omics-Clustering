@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T19:59:31.094698+00:00",
+  "created_utc": "2026-12-04T20:04:50.831491+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289",
@@ -647,8 +647,8 @@
       "current_figure": "S11",
       "part": null,
       "filename": "PNG/Figure_S11.png",
-      "sha256": "0529d8b8b04fd280dc0a0c1e6b90923e2004c7944c021537248c8ed22b07f791",
-      "bytes": 13970818,
+      "sha256": "69c22cc30126a126461e0327520048b226840bedec49923a62f3c5bc6e4bee14",
+      "bytes": 13973417,
       "dimensions_px": [
         3900,
         4196
@@ -664,13 +664,13 @@
         1904,
         2048
       ],
-      "live_docx_image_sha256": "b3880cc34ef656e0151df2cf92e23b525601ca688fc95517a6ef7e09f5da6e26",
+      "live_docx_image_sha256": "de7c47b165cc6bb609db4f0217fbfdd935523d8eaa50e1aa8c35ad94f433a6d1",
       "live_display_width_inches": 6.5,
       "live_display_height_inches": 6.991596675415573,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 4.78943
+        "filter": "BICUBIC",
+        "mae_0_255": 4.5971
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -678,7 +678,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "c01e48ec82a96739e062d9c0a966e55415f7bd88b459c91154cf26f62d3df579"
+      "source_manuscript_docx_sha256": "cfd378abe6ba33237da0d93bce8e90aaabf969b8210973eb6e32e1476cbf8765"
     },
     {
       "current_figure": "S12",
