@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T23:05:28.380285+00:00",
+  "created_utc": "2026-12-04T23:11:53.509279+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -687,11 +687,11 @@
       "current_figure": "S14",
       "part": null,
       "filename": "PNG/Figure_S14.png",
-      "sha256": "729dc0f0af073740ea3b8bf947261403919c9262da35f91f566153018efe18d7",
-      "bytes": 437600,
+      "sha256": "d409a971aad0cbb70cd55716e55196fd998b8473f642692c694185623ea9825e",
+      "bytes": 421574,
       "dimensions_px": [
-        4296,
-        4410
+        3863,
+        3803
       ],
       "mode": "RGBA",
       "dpi_metadata": [
@@ -701,16 +701,16 @@
       "native_file_copied_byte_exactly": true,
       "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
-        1995,
-        2048
+        2048,
+        2016
       ],
-      "live_docx_image_sha256": "43307e5d673dff1090462f2b3458e19433c83540aad25279a2a106a206fdbd5a",
-      "live_display_width_inches": 6.5,
-      "live_display_height_inches": 6.672681539807524,
-      "native_export_pixels_per_display_inch": 660.9230769230769,
+      "live_docx_image_sha256": "589603b185417e160c8959f715117e0a6119f6dbd9cc9275b9ea693717676e56",
+      "live_display_width_inches": 5.84,
+      "live_display_height_inches": 5.750154199475066,
+      "native_export_pixels_per_display_inch": 661.4726027397261,
       "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.250795
+        "filter": "BICUBIC",
+        "mae_0_255": 0.337609
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -718,7 +718,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "4876de5ea7fffe99a1037d00771104f32b71855efea63ff36f993adafc30d219"
+      "source_manuscript_docx_sha256": "1ef55038ae1ea3bb6f75b1a619bae0dadb2bc82b4f4f421e1772a655611d3c42"
     },
     {
       "current_figure": "S15",
