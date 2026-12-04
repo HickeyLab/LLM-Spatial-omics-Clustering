@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T22:48:03.488990+00:00",
+  "created_utc": "2026-12-04T22:55:39.599027+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -795,7 +795,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "936ec0f4f1569813a5aa4eabaed08559b38ee634be78b44b0a0d072d92c26c56",
+  "captions_sha256": "9627f23970824321d77a13a901aab7f1afcac74129570f0e10287e334b8a4a6d",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -813,5 +813,5 @@
       "saved_manuscript_caption_page": 21
     }
   },
-  "caption_source_note": "Figure-specific sources are recorded in the display index. The latest saved export supplies the Figure S3 and S5 captions."
+  "caption_source_note": "Figure-specific sources are recorded in the display index."
 }
