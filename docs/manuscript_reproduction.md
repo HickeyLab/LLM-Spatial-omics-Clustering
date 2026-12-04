@@ -67,7 +67,7 @@ This maintenance command updates the native artwork and notebook previews. The s
 
 ## Independent compensation analyses
 
-Figures 1, S3, S4 and S5 use the compensation and matching inputs pinned to [Duke record 565](../configs/duke_record_565_manifest.json). The native renderer can reconstruct them from frozen inputs with the identifiers `1 S1 S2 S3A S3B S3C`.
+Figures 1, S3, S4 and S5 use the compensation and matching inputs pinned to [Duke record 565](../configs/duke_record_565_manifest.json). The native renderer reproduces the earlier exports with identifiers `1 S1 S2 S3A S3B S3C`. The current Figure S5B and S5C show Leiden results. [Figure S5 source data and renderer](../figures/current_manuscript/figure_s5_source_data.md)
 
 The Figure S6A profiles can be regenerated from the checksum-matched reference H5AD using `scripts/revision/prepare_reference47_profiles.py`. Its arguments specify the H5AD, exact reference-cell keys, protocol and a fresh output directory. The source uses the stored values for the 45 H5AD X channels and the CD123/CDX2 observation channels. The frozen profile CSV is sufficient for ordinary figure replay.
 

@@ -1,0 +1,277 @@
+method,clustering,variant,population,cell_type,n_regions,mean_difference
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,B,8,-0.1161265033142104
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.06025017751049264
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,0.015641635548352524
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.024221584186513392
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,CD8+ T,8,-0.029702596196901236
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Cycling TA,8,0.05164892548416719
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,DC,8,0.015575377181458926
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Endothelial,8,-0.029033307105236217
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Enterocyte,8,-0.044002429808960464
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Goblet,8,-0.07377910810522059
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,ICC,8,0.01779272406110372
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,M1 Macrophage,8,0.07468152570519584
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.06028554060350299
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,-0.021045491700829172
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,NK,8,0.13224382324992082
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Nerve,8,-0.03999933327005971
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.014893970806248706
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Neutrophil,8,-0.04230828070286148
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Paneth,8,0.020385213190045354
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Plasma,8,-0.018828378282236755
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Smooth muscle,8,-0.047652978904698745
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,Stroma,8,-0.03757275866312493
+CellSAM,FlowSOM,directed_10,shared_fixed_objects,TA,8,-0.017068678094281427
+CellSAM,Leiden,directed_10,shared_fixed_objects,B,8,0.21185605479086178
+CellSAM,Leiden,directed_10,shared_fixed_objects,CD4+ T cell,8,0.09622339526576199
+CellSAM,Leiden,directed_10,shared_fixed_objects,CD57+ Enterocyte,5,0.0
+CellSAM,Leiden,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,0.0041834694677076525
+CellSAM,Leiden,directed_10,shared_fixed_objects,CD8+ T,8,0.19339251788391731
+CellSAM,Leiden,directed_10,shared_fixed_objects,Cycling TA,8,0.15394190121177093
+CellSAM,Leiden,directed_10,shared_fixed_objects,DC,8,-0.013134963112336917
+CellSAM,Leiden,directed_10,shared_fixed_objects,Endothelial,8,-0.017433039716579155
+CellSAM,Leiden,directed_10,shared_fixed_objects,Enterocyte,8,0.0018765474620961453
+CellSAM,Leiden,directed_10,shared_fixed_objects,Goblet,8,0.127344526158736
+CellSAM,Leiden,directed_10,shared_fixed_objects,ICC,8,0.0
+CellSAM,Leiden,directed_10,shared_fixed_objects,M1 Macrophage,8,0.0
+CellSAM,Leiden,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.006121094688976161
+CellSAM,Leiden,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,-0.006725259760508813
+CellSAM,Leiden,directed_10,shared_fixed_objects,NK,8,0.0
+CellSAM,Leiden,directed_10,shared_fixed_objects,Nerve,8,0.06069559429694846
+CellSAM,Leiden,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.02010261518258056
+CellSAM,Leiden,directed_10,shared_fixed_objects,Neutrophil,8,0.038896163177536545
+CellSAM,Leiden,directed_10,shared_fixed_objects,Paneth,8,-0.037093566600772926
+CellSAM,Leiden,directed_10,shared_fixed_objects,Plasma,8,0.014140641330944826
+CellSAM,Leiden,directed_10,shared_fixed_objects,Smooth muscle,8,0.003609046844302244
+CellSAM,Leiden,directed_10,shared_fixed_objects,Stroma,8,-0.014351354998027123
+CellSAM,Leiden,directed_10,shared_fixed_objects,TA,8,0.07550436007380179
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,B,8,-0.12202038413780411
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,CD4+ T cell,8,0.013266702473763228
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,0.03368567588325653
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.10142332766202479
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,CD8+ T,8,-0.0396234727462553
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Cycling TA,8,0.059463517632321126
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,DC,8,-0.05427167728699899
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Endothelial,8,-0.04443371152384383
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Enterocyte,8,-0.036938064393636644
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Goblet,8,-0.018574732151639625
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,ICC,8,0.03957115849974655
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,M1 Macrophage,8,0.06252167588876127
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.03279307264899744
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,-0.0015409992349531484
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,NK,8,0.11673126614987081
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Nerve,8,-0.06747418939510255
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.10052221300787238
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Neutrophil,8,-0.023498235093337868
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Paneth,8,-0.039582767157150325
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Plasma,8,-0.04227700619900121
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Smooth muscle,8,-0.05829625208731677
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,Stroma,8,-0.07432372077643559
+CellposeCyto3,FlowSOM,directed_10,shared_fixed_objects,TA,8,-0.05280906174397675
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,B,8,0.14101453532935418
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.03135066521153376
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,CD57+ Enterocyte,5,0.0
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.08590398772644048
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,CD8+ T,8,-0.09081611082213728
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Cycling TA,8,0.0
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,DC,8,0.5410384277139051
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Endothelial,8,-0.09400385796931286
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Enterocyte,8,0.024039662724780884
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Goblet,8,0.011081087979804012
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,ICC,8,0.0
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,M1 Macrophage,8,0.0
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,M2 Macrophage,8,0.03390483089118416
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.10927731939165956
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,NK,8,0.0
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Nerve,8,-0.05063277515570497
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.1079720948711132
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Neutrophil,8,0.006635595848504858
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Paneth,8,-0.025040481266838485
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Plasma,8,0.017296984641228957
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Smooth muscle,8,-0.05892906121924388
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,Stroma,8,0.018924535691360232
+CellposeCyto3,Leiden,directed_10,shared_fixed_objects,TA,8,0.06575497483542483
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,B,8,-0.10882694312716767
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,CD4+ T cell,8,0.01083000388295393
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,-0.01165286231176662
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.006443697319592615
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,CD8+ T,8,-0.001644078813059953
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Cycling TA,8,-0.01395338960642542
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,DC,8,0.008886872962531156
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Endothelial,8,-0.040613936511360096
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Enterocyte,8,-0.0510949212026164
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Goblet,8,-0.06211087412891973
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,ICC,8,-0.07564701427363657
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,M1 Macrophage,8,-0.06908960420532745
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.048258917960264554
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.045183971702273236
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,NK,8,0.0
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Nerve,8,-0.05794885680762771
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.038439239091356346
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Neutrophil,8,-0.054557868871582225
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Paneth,8,-0.011364173955197898
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Plasma,8,-0.003536713455837573
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Smooth muscle,8,-0.06124119038895247
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,Stroma,8,-0.07611160133638922
+CellposeSAM,FlowSOM,directed_10,shared_fixed_objects,TA,8,-0.016762183091416943
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,B,8,4.8372740603416786e-05
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.012650736110000154
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,CD57+ Enterocyte,5,0.0
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,0.01633536697587517
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,CD8+ T,8,-0.011944750567368611
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Cycling TA,8,0.0
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,DC,8,-0.3696387275635326
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Endothelial,8,-0.04002588602093672
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Enterocyte,8,-0.029377246072159545
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Goblet,8,0.024221056559445425
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,ICC,8,0.0
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,M1 Macrophage,8,0.0
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,M2 Macrophage,8,0.03408891307934251
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,-0.009973843232759072
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,NK,8,0.0
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Nerve,8,-0.08278395634294661
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.029948090908600393
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Neutrophil,8,-0.02418194761045308
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Paneth,8,-0.1917104464579012
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Plasma,8,0.005603635402618847
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Smooth muscle,8,-0.04669017944099495
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,Stroma,8,-0.017367363117191018
+CellposeSAM,Leiden,directed_10,shared_fixed_objects,TA,8,0.0
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,B,8,-0.08622090657066493
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.01804273838987825
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,-0.0070709467308244685
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,0.0481590768917035
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,CD8+ T,8,-0.07975815951530886
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Cycling TA,8,-0.03306405255221658
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,DC,8,-0.09946367788214167
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Endothelial,8,-0.08809344319296258
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Enterocyte,8,-0.0826564304192515
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Goblet,8,0.03553501876581596
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,ICC,8,-0.023229073806353813
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,M1 Macrophage,8,0.08464375381316053
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.07151930361723513
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,-0.12389795600035233
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,NK,8,0.0
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Nerve,8,-0.08651271459724273
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.057657057787156324
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Neutrophil,8,0.00887308128666351
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Paneth,8,-0.02996489370657203
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Plasma,8,-0.05068880474331255
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Smooth muscle,8,-0.07640808564888214
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,Stroma,8,-0.10296027470660413
+InstanSeg,FlowSOM,directed_10,shared_fixed_objects,TA,8,-0.1202628078331305
+InstanSeg,Leiden,directed_10,shared_fixed_objects,B,8,-0.04793031135416312
+InstanSeg,Leiden,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.07525001887832261
+InstanSeg,Leiden,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,0.18427996430311094
+InstanSeg,Leiden,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.009057370059813316
+InstanSeg,Leiden,directed_10,shared_fixed_objects,CD8+ T,8,-0.022483820047054924
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Cycling TA,8,0.3949562328962457
+InstanSeg,Leiden,directed_10,shared_fixed_objects,DC,8,-0.10601008101838197
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Endothelial,8,-0.09787060586012279
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Enterocyte,8,-0.055898273009311425
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Goblet,8,-0.04104906232787969
+InstanSeg,Leiden,directed_10,shared_fixed_objects,ICC,8,0.0
+InstanSeg,Leiden,directed_10,shared_fixed_objects,M1 Macrophage,8,0.0
+InstanSeg,Leiden,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.10668473305983364
+InstanSeg,Leiden,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.0
+InstanSeg,Leiden,directed_10,shared_fixed_objects,NK,8,0.0
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Nerve,8,-0.17320931701933592
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.04906799667460935
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Neutrophil,8,-0.03428896205191537
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Paneth,8,-0.06251903448323316
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Plasma,8,-0.008781401058712057
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Smooth muscle,8,-0.06380600377979569
+InstanSeg,Leiden,directed_10,shared_fixed_objects,Stroma,8,-0.025684723346130495
+InstanSeg,Leiden,directed_10,shared_fixed_objects,TA,8,-0.009540750323415266
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,B,8,-0.04962687528559655
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.013948563483577384
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,0.006160477622654956
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.16357187234945178
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,CD8+ T,8,0.016367711557145746
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Cycling TA,8,-0.1279255147798721
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,DC,8,-0.033457674471217565
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Endothelial,8,-0.01604352519796326
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Enterocyte,8,-0.03527164687544812
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Goblet,8,-0.013768600840759176
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,ICC,8,-0.15497417595093504
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,M1 Macrophage,8,0.24059770868133215
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.03855366345316391
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.04502067142854126
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,NK,8,0.0
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Nerve,8,-0.022348833630938363
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.05570670144181413
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Neutrophil,8,0.02647894769239829
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Paneth,8,-0.010940123523163828
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Plasma,8,-0.01919948785315742
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Smooth muscle,8,-0.0531783625550135
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,Stroma,8,-0.0144894402690154
+Mesmer,FlowSOM,directed_10,shared_fixed_objects,TA,8,-0.09812724926133104
+Mesmer,Leiden,directed_10,shared_fixed_objects,B,8,-0.009024598844463414
+Mesmer,Leiden,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.0465482920567121
+Mesmer,Leiden,directed_10,shared_fixed_objects,CD57+ Enterocyte,6,0.0
+Mesmer,Leiden,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.0869524230821481
+Mesmer,Leiden,directed_10,shared_fixed_objects,CD8+ T,8,-0.16010223777035515
+Mesmer,Leiden,directed_10,shared_fixed_objects,Cycling TA,8,0.0
+Mesmer,Leiden,directed_10,shared_fixed_objects,DC,8,0.40914548651698085
+Mesmer,Leiden,directed_10,shared_fixed_objects,Endothelial,8,0.0178160317655192
+Mesmer,Leiden,directed_10,shared_fixed_objects,Enterocyte,8,-0.023707060459879706
+Mesmer,Leiden,directed_10,shared_fixed_objects,Goblet,8,-0.005087276158541038
+Mesmer,Leiden,directed_10,shared_fixed_objects,ICC,8,0.0
+Mesmer,Leiden,directed_10,shared_fixed_objects,M1 Macrophage,8,0.0
+Mesmer,Leiden,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.07380791767799011
+Mesmer,Leiden,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.001791980104079904
+Mesmer,Leiden,directed_10,shared_fixed_objects,NK,8,0.0
+Mesmer,Leiden,directed_10,shared_fixed_objects,Nerve,8,0.06393698313399701
+Mesmer,Leiden,directed_10,shared_fixed_objects,Neuroendocrine,8,0.0118363493493681
+Mesmer,Leiden,directed_10,shared_fixed_objects,Neutrophil,8,0.005925538105262564
+Mesmer,Leiden,directed_10,shared_fixed_objects,Paneth,8,0.10177501337915817
+Mesmer,Leiden,directed_10,shared_fixed_objects,Plasma,8,-0.0249049022315233
+Mesmer,Leiden,directed_10,shared_fixed_objects,Smooth muscle,8,-0.011003942785917653
+Mesmer,Leiden,directed_10,shared_fixed_objects,Stroma,8,0.09685075961539243
+Mesmer,Leiden,directed_10,shared_fixed_objects,TA,8,0.038162747618343845
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,B,8,-0.09756024380856831
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,CD4+ T cell,8,-0.024435263108934333
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,CD57+ Enterocyte,8,0.006797676896924433
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,-0.044075389586151356
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,CD8+ T,8,-0.038114440660425235
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Cycling TA,8,0.045211656503690745
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,DC,8,-0.021639865481222778
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Endothelial,8,-0.04327885746620265
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Enterocyte,8,-0.03794611159949399
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Goblet,8,0.01459724429925089
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,ICC,8,-0.05315008498396997
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,M1 Macrophage,8,-0.029374232056664264
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.0767941478502139
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.00025229392343130625
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,NK,8,0.0
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Nerve,8,-0.07738156741223261
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.04129578904626067
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Neutrophil,8,-0.07551255592263983
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Paneth,8,-0.012730680115759355
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Plasma,8,-0.023833038354147087
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Smooth muscle,8,-0.06901498921053707
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,Stroma,8,0.02140134858293322
+MicroSAM,FlowSOM,directed_10,shared_fixed_objects,TA,8,0.026799297419928085
+MicroSAM,Leiden,directed_10,shared_fixed_objects,B,8,0.01443603024219959
+MicroSAM,Leiden,directed_10,shared_fixed_objects,CD4+ T cell,8,0.04042293620764434
+MicroSAM,Leiden,directed_10,shared_fixed_objects,CD57+ Enterocyte,5,0.0
+MicroSAM,Leiden,directed_10,shared_fixed_objects,CD66+ Enterocyte,8,0.02504539522159932
+MicroSAM,Leiden,directed_10,shared_fixed_objects,CD8+ T,8,0.05660817041980008
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Cycling TA,8,0.36481085144599834
+MicroSAM,Leiden,directed_10,shared_fixed_objects,DC,8,0.0
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Endothelial,8,-0.08376939593432552
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Enterocyte,8,-0.013913067344271099
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Goblet,8,0.016968212198860952
+MicroSAM,Leiden,directed_10,shared_fixed_objects,ICC,8,0.0
+MicroSAM,Leiden,directed_10,shared_fixed_objects,M1 Macrophage,8,0.0
+MicroSAM,Leiden,directed_10,shared_fixed_objects,M2 Macrophage,8,-0.18404176932594013
+MicroSAM,Leiden,directed_10,shared_fixed_objects,MUC1+ Enterocyte,8,0.06049703756672512
+MicroSAM,Leiden,directed_10,shared_fixed_objects,NK,8,0.0
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Nerve,8,0.18483908989988046
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Neuroendocrine,8,-0.5503576149891793
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Neutrophil,8,-0.055700146307825674
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Paneth,8,-0.06437955401506804
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Plasma,8,0.01159446013855973
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Smooth muscle,8,-0.058604507274184856
+MicroSAM,Leiden,directed_10,shared_fixed_objects,Stroma,8,-0.0508452380574399
+MicroSAM,Leiden,directed_10,shared_fixed_objects,TA,8,0.0

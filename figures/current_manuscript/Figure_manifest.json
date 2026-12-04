@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T22:04:19.137510+00:00",
+  "created_utc": "2026-12-04T22:12:55.175597+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -391,8 +391,8 @@
       "current_figure": "S5",
       "part": "B",
       "filename": "PNG/Figure_S5_part_B.png",
-      "sha256": "81002502e72c1e781d06201ea60e42b53c6933f08e1355ebba9e27bf7f8f36b1",
-      "bytes": 172022,
+      "sha256": "f499a1d7af0f9037fca64295a9a990d2b38502d80d09128046f251c369eb0b08",
+      "bytes": 161272,
       "dimensions_px": [
         3114,
         1164
@@ -403,18 +403,18 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_higher_resolution_placement_artwork",
+      "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
         766
       ],
-      "live_docx_image_sha256": "a195330380bcf37734488cb62954bb330457cc3e94a73a217f650e8fa88b27c5",
+      "live_docx_image_sha256": "9b323c15f5174e3986e507e1ac6c30bd3a04458199cf92de2a2ec13d55888995",
       "live_display_width_inches": 5.19,
       "live_display_height_inches": 1.94,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 0.947082
+        "mae_0_255": 0.657937
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -422,14 +422,14 @@
         "r": 0,
         "b": 30
       },
-      "source_manuscript_docx_sha256": "08f584465e2f1a289e65962295534e17199325119950e9aa988c96a96163d341"
+      "source_manuscript_docx_sha256": "03a4ce6d4995ae4877ab5424cabec78e97bdd4e1abc6e9c9c3d1993214225c98"
     },
     {
       "current_figure": "S5",
       "part": "C",
       "filename": "PNG/Figure_S5_part_C.png",
-      "sha256": "9c1db5868b20154b0e7e5f7b39948cae3c029918d088c60e03c87d07c1f04604",
-      "bytes": 638853,
+      "sha256": "bee963fe2f20d0f34cbcfaf3abb9d0239d5bc9c8d5700d6b73ec0252169748a4",
+      "bytes": 457713,
       "dimensions_px": [
         2868,
         2394
@@ -440,18 +440,18 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_higher_resolution_placement_artwork",
+      "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
         1710
       ],
-      "live_docx_image_sha256": "e604436de69e08f1a500359b0db62b8e96c343a35ccaab04f37c54a64e7ddc08",
+      "live_docx_image_sha256": "eff5e493d1516cb2cd818d0967a08edbcbf37592e964424d0d9cd03c11f6b294",
       "live_display_width_inches": 4.78,
       "live_display_height_inches": 3.99,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 1.336101
+        "filter": "BOX",
+        "mae_0_255": 0.754818
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -459,7 +459,7 @@
         "r": 0,
         "b": 14
       },
-      "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564"
+      "source_manuscript_docx_sha256": "03a4ce6d4995ae4877ab5424cabec78e97bdd4e1abc6e9c9c3d1993214225c98"
     },
     {
       "current_figure": "S6",
@@ -866,7 +866,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "ebc092d687d1e6b888b7d93947121d018f5285ad24ac0352815057cdbd6150da",
+  "captions_sha256": "7ade3dfe6fdbea4f95ca47317ceb45d547eda36e4d4eb20ce0d1599a55a59930",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -884,5 +884,5 @@
       "saved_manuscript_caption_page": 21
     }
   },
-  "caption_source_note": "Figure-specific sources are recorded in the display index. The latest saved export supplies the Figure S12 and S16 captions."
+  "caption_source_note": "Figure-specific sources are recorded in the display index. The latest saved export supplies the Figure S3 and S5 captions."
 }

@@ -155,9 +155,9 @@
           "part": null
         }
       ],
-      "caption": "Figure S3. Cluster-quality metrics before and after spillover compensation. (A–C) Silhouette scores, Davies–Bouldin indices, and Calinski–Harabasz indices, respectively, calculated in principal component analysis (PCA) space for CellSAM, Mesmer, InstanSeg, CellposeCyto3, CellposeSAM, and MicroSAM segmentations. Gray and blue diamonds show the regional means before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation. Points represent imaged tissue regions (n = 8), with lines connecting measurements from the same region. Higher silhouette and Calinski–Harabasz values indicate better cluster separation, whereas lower Davies–Bouldin values indicate better separation. Metrics were calculated from the stored PCA representations and are descriptive. We evaluated compensation effects among segmented objects matched before and after compensation separately and compared cell-matching rules and clustering workflows (Figure S5).",
+      "caption": "Figure S3. Cluster-quality metrics before and after spillover compensation. (A–C) Silhouette scores, Davies–Bouldin indices, and Calinski–Harabasz indices, respectively, calculated in principal component analysis (PCA) space for CellSAM, Mesmer, InstanSeg, CellposeCyto3, CellposeSAM, and MicroSAM segmentations. Gray and blue diamonds show the regional means before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation. Points represent imaged tissue regions (n = 8), with lines connecting measurements from the same region. Higher silhouette and Calinski–Harabasz values indicate better cluster separation, whereas lower Davies–Bouldin values indicate better separation. Metrics were calculated from the stored PCA representations and are descriptive. We evaluated compensation effects among segmented objects matched before and after compensation separately and compared cell-matching rules for the Leiden workflow (Figure S5).",
       "native_notebook": "notebooks/final_figures/figure_s01_clustering_metrics.ipynb",
-      "caption_source_docx_sha256": "08839409f65af903f8593ac44c880b6e9634c89bff256048d503ac3982365a40"
+      "caption_source_docx_sha256": "03a4ce6d4995ae4877ab5424cabec78e97bdd4e1abc6e9c9c3d1993214225c98"
     },
     "S4": {
       "source_figure_id": "S2",
@@ -191,17 +191,18 @@
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_B.png",
-          "sha256": "81002502e72c1e781d06201ea60e42b53c6933f08e1355ebba9e27bf7f8f36b1",
+          "sha256": "f499a1d7af0f9037fca64295a9a990d2b38502d80d09128046f251c369eb0b08",
           "part": "B"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_C.png",
-          "sha256": "9c1db5868b20154b0e7e5f7b39948cae3c029918d088c60e03c87d07c1f04604",
+          "sha256": "bee963fe2f20d0f34cbcfaf3abb9d0239d5bc9c8d5700d6b73ec0252169748a4",
           "part": "C"
         }
       ],
-      "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for processed Leiden and FlowSOM. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Scores are rounded to two decimals. Five cells summarize fewer than eight regions. Panels B and C use shared-23 eligible objects with the same regional CellID, coordinates, and archived reference ID and label, matched within 10 source-coordinate units in both conditions (Section 2.2 and Table S1). Cluster-majority labels were assigned separately for each condition using the pooled eligible matched objects. The FlowSOM configuration was the same across segmentation methods. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
-      "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb"
+      "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for Leiden clusters. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Scores are rounded to two decimals. Five cells summarize fewer than eight regions. Panels B and C use shared-23 eligible objects with the same regional CellID, coordinates, and archived reference ID and label, matched within 10 source-coordinate units in both conditions (Section 2.2 and Table S1). Cluster-majority labels were assigned separately for each condition using the pooled eligible matched objects. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
+      "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb",
+      "caption_source_docx_sha256": "03a4ce6d4995ae4877ab5424cabec78e97bdd4e1abc6e9c9c3d1993214225c98"
     },
     "S6": {
       "source_figure_id": "S4",
