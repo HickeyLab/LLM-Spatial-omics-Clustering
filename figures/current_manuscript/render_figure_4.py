@@ -21,7 +21,7 @@ WORKFLOW_BOTTOM = 660
 GRID_LEFT, GRID_RIGHT = 1084, 3716
 ROW_HEIGHT = 75
 METHODS = (
-    ("astra", ("Leiden–GPT-6.2", "Astra")),
+    ("astra", ("Leiden–GPT-6", "Astra")),
     ("ceiling", ("Cluster-majority", "upper bound")),
     ("stellar", ("STELLAR",)),
     ("xgboost", ("XGBoost",)),
@@ -102,10 +102,9 @@ def column_center(index):
     return GRID_LEFT + (index + 0.5) * (GRID_RIGHT - GRID_LEFT) / len(METHODS)
 
 
-def block(draw, top, title, rows, fonts):
-    font, bold = fonts
+def block(draw, top, title, rows, font, title_font):
     draw.rectangle((265, top, GRID_RIGHT, top + 58), fill="#e9efeb")
-    draw.text((291, top + 29), title, font=bold, fill=INK, anchor="lm")
+    draw.text((291, top + 29), title, font=title_font, fill=INK, anchor="lm")
     top += 61
     bottom = top + ROW_HEIGHT * len(rows)
     for index, row in enumerate(rows):
@@ -130,7 +129,7 @@ def block(draw, top, title, rows, fonts):
     return bottom
 
 
-def legend(draw, top, font, bold, note):
+def legend(draw, top, font, show_missing):
     for index, (role, text) in enumerate((
         ("test", "STELLAR paper test cohort"),
         ("reference", "STELLAR paper training reference"),
@@ -138,10 +137,12 @@ def legend(draw, top, font, bold, note):
         x = 283 if index == 0 else 930
         marker(draw, role, x, top + 29)
         draw.text((x + 25, top + 29), text, font=font, fill=INK, anchor="lm")
-    draw.text((283, top + 91), note, font=font, fill=SUBTLE_INK, anchor="lm")
+    if show_missing:
+        draw.text((283, top + 91), "–  No matched supervised score", font=font,
+                  fill=SUBTLE_INK, anchor="lm")
 
     left, right, ramp_top = 2876, GRID_RIGHT, top + 53
-    draw.text(((left + right) // 2, top + 16), "Reference agreement (%)", font=bold, fill=INK, anchor="mm")
+    draw.text(((left + right) // 2, top + 16), "Reference agreement (%)", font=font, fill=INK, anchor="mm")
     for x in range(left, right + 1):
         draw.line(((x, ramp_top), (x, ramp_top + 21)), fill=color_at(100 * (x - left) / (right - left)))
     for value in range(0, 101, 25):
@@ -157,10 +158,9 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
     draw = ImageDraw.Draw(canvas)
     regular_path, bold_path = font_dir / "Arial.ttf", font_dir / "Arial Bold.ttf"
     font = ImageFont.truetype(regular_path, 42)
-    bold = ImageFont.truetype(bold_path, 44)
+    title_font = ImageFont.truetype(regular_path, 44)
     flag = ImageFont.truetype(bold_path, 46)
     legend_font = ImageFont.truetype(regular_path, 41)
-    legend_bold = ImageFont.truetype(bold_path, 41)
     draw.text((285, 733), "B", font=flag, fill="black", anchor="lm")
     for index, (_, lines) in enumerate(METHODS):
         for line_index, line in enumerate(lines):
@@ -168,13 +168,10 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
                 raise ValueError(f"Benchmark column label is too wide: {line}.")
             y = 724 + (2 * line_index + 1 - len(lines)) * 25
             draw.text((column_center(index), y), line, font=font, fill=INK, anchor="mm")
-    bottom = block(draw, 780, "HuBMAP donors", hubmap, (font, bold))
-    bottom = block(draw, bottom + 29, "External cohorts", external, (font, bold))
-    note = (
-        "B004 supervised classifiers trained on B005"
-        if hubmap[0]["supervised_split"] == B004_RECIPROCAL_SPLIT else "–  No matched supervised score"
-    )
-    legend(draw, bottom + 21, legend_font, legend_bold, note)
+    bottom = block(draw, 780, "HuBMAP donors", hubmap, font, title_font)
+    bottom = block(draw, bottom + 29, "External cohorts", external, font, title_font)
+    show_missing = any(not row[key] for row in hubmap for key, _ in METHODS)
+    legend(draw, bottom + 21, legend_font, show_missing)
     if canvas.crop((0, 0, WIDTH, WORKFLOW_BOTTOM)).tobytes() != top_band.tobytes():
         raise ValueError("The heatmap changed the workflow artwork.")
     return canvas
@@ -183,21 +180,23 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
 def relabel_map(baseline, font_dir):
     old_letter = (280, 31, 322, 70)
     old_heading = (2000, 116, 2559, 167)
+    scale_suffix = (593, 1688, 810, 1730)
     result = baseline.copy()
     draw = ImageDraw.Draw(result)
     draw.rectangle(old_letter, fill="white")
     draw.rectangle(old_heading, fill="white")
+    draw.rectangle(scale_suffix, fill="white")
     font = ImageFont.truetype(font_dir / "Arial Bold.ttf", 43)
     draw.text((284, 35), "C", font=font, fill="black", anchor="lt")
     heading_font = ImageFont.truetype(font_dir / "Arial.ttf", 42)
-    draw.text((2280, 141), "Leiden–GPT-6.2 Astra", font=heading_font, fill="black", anchor="mm")
+    draw.text((2280, 141), "Leiden–GPT-6 Astra", font=heading_font, fill="black", anchor="mm")
     difference = ImageChops.difference(baseline.convert("RGB"), result.convert("RGB"))
-    for box in (old_letter, old_heading):
+    for box in (old_letter, old_heading, scale_suffix):
         if not difference.crop(box).getbbox():
-            raise ValueError("A requested map heading change is missing.")
+            raise ValueError("A requested map label change is missing.")
         ImageDraw.Draw(difference).rectangle(box, fill="black")
     if difference.getbbox() or baseline.getchannel("A").tobytes() != result.getchannel("A").tobytes():
-        raise ValueError("The map relabeling changed pixels outside its two text labels.")
+        raise ValueError("The map relabeling changed pixels outside its text labels.")
     return result
 
 
