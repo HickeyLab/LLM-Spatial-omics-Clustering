@@ -44,7 +44,7 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
     def test_navigation_uses_the_current_figure_map(self):
         index = json.loads((ROOT / 'configs/manuscript_display_crosswalk.json').read_text())
         records = index['figures']
-        expected_ids = {str(i) for i in range(1, 5)} | {f'S{i}' for i in range(1, 16)}
+        expected_ids = {str(i) for i in range(1, 5)} | {f'S{i}' for i in range(1, 17)}
         self.assertEqual(set(records), expected_ids)
         self.assertEqual(records['S7']['source_figure_id'], 'S7')
         self.assertEqual(records['S8']['source_figure_id'], 'S8')
@@ -53,7 +53,7 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
         manifest_path = ROOT / index['current_artwork_manifest']
         artwork_manifest = json.loads(manifest_path.read_text())
         self.assertEqual(artwork_manifest['figure_count'], len(expected_ids))
-        self.assertEqual(artwork_manifest['png_count'], 22)
+        self.assertEqual(artwork_manifest['png_count'], 23)
         caption_path = ROOT / 'figures/current_manuscript/Figure_captions.txt'
         self.assertEqual(hashlib.sha256(caption_path.read_bytes()).hexdigest(),
                          artwork_manifest['captions_sha256'])
@@ -77,12 +77,14 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
                 self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), entry['sha256'])
                 images[image] = entry['sha256']
 
-        self.assertEqual(len(images), 22)
+        self.assertEqual(len(images), 23)
         self.assertEqual(images, {manifest_path.parent / entry['filename']: entry['sha256']
                                   for entry in artwork_manifest['files']})
         self.assertEqual(set(images), set((manifest_path.parent / 'PNG').glob('*.png')))
         self.assertEqual([Path(entry['path']).name for entry in records['4']['images']],
                          ['Figure_4.png', 'Figure_4_Continuation.png'])
+        self.assertEqual(records['4']['panels'], ['A', 'B', 'C'])
+        self.assertEqual([entry['part'] for entry in records['4']['images']], ['A–B', 'C'])
         self.assertEqual([Path(entry['path']).name for entry in records['S5']['images']],
                          [f'Figure_S5_part_{part}.png' for part in 'ABC'])
 

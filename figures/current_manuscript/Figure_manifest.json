@@ -1,14 +1,14 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-03T21:37:29.931996+00:00",
+  "created_utc": "2026-12-04T19:08:14.294722+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
-  "source_manuscript_docx_sha256": "c55640d4b1d1f0acea21ce94640ff7a7288b30e506c17e014e14877de113f55b",
+  "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d",
   "source_saved_export": "Saved Google Docs manuscript Word export",
-  "source_saved_export_time_local": "2026-12-03T16:36:54.262775-05:00 America/New_York",
-  "figure_count": 19,
-  "png_count": 22,
-  "numbering": "Working revised manuscript display labels. Figure 4 uses an A–C image and a panel D image on the same page. Figure S5 uses separate A, B and C images.",
+  "source_saved_export_time_local": "2026-12-04T14:05:33.592345-05:00 America/New_York",
+  "figure_count": 20,
+  "png_count": 23,
+  "numbering": "Working revised manuscript display labels. Figure 4 uses an A–B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
   "strict_all_elements_600dpi_certification": false,
@@ -130,10 +130,10 @@
     },
     {
       "current_figure": "4",
-      "part": "A–C",
+      "part": "A–B",
       "filename": "PNG/Figure_4.png",
-      "sha256": "bee39278642ef48ab159acc6b0ab8f503349a9ae4d2ede3bb712930818c75574",
-      "bytes": 1463310,
+      "sha256": "90612ce9b0252f50ff6d209757ff3b16113696a7dfcbda90fa3918ecffa5c567",
+      "bytes": 1422101,
       "dimensions_px": [
         3810,
         3472
@@ -149,13 +149,13 @@
         2048,
         1866
       ],
-      "live_docx_image_sha256": "0dfa65d0497df13ed49cd9795584774b54225b40bb96c4af774298870ab9c0cc",
+      "live_docx_image_sha256": "b9af092c5e94bda33deff2c89655fe083956981253ca00e4d59a6224bfba70f0",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 5.79,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 1.481145
+        "mae_0_255": 1.36905
       },
       "live_docx_crop_1_over_100000": {
         "l": 37,
@@ -163,14 +163,14 @@
         "r": 37,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "30615d78fdb4c2d71d435b04b709cac68f14cff8a76723fc7b4b9e4db4a47398"
+      "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     },
     {
       "current_figure": "4",
-      "part": "D",
+      "part": "C",
       "filename": "PNG/Figure_4_Continuation.png",
-      "sha256": "c10a0f8cb28aac1310acca3afc30c66609f6a312c9a972c5ffa251753b14b683",
-      "bytes": 2202420,
+      "sha256": "dec54bd88366a5290a90d0e6f44dd0561cffa68b83aecb0657d697f920bc96da",
+      "bytes": 2203835,
       "dimensions_px": [
         3810,
         1794
@@ -186,13 +186,13 @@
         2048,
         964
       ],
-      "live_docx_image_sha256": "e48e8bfb8dddd97a0155af93410f5d7ca428e49a2a10f9d9038d82976cedeaef",
+      "live_docx_image_sha256": "21c0aa450b9e712519adf37edcb8cffcea38b981b1a4d51fbfab7116e578a608",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 2.9893842957130357,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BICUBIC",
-        "mae_0_255": 1.543596
+        "mae_0_255": 1.54486
       },
       "live_docx_crop_1_over_100000": {
         "l": 7,
@@ -200,7 +200,7 @@
         "r": 7,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "c55640d4b1d1f0acea21ce94640ff7a7288b30e506c17e014e14877de113f55b"
+      "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     },
     {
       "current_figure": "S1",
@@ -827,13 +827,50 @@
         "b": 0
       },
       "source_manuscript_docx_sha256": "27c61792f738166462695faf97b5a26710676a423cf33f34c959d9fc712ae834"
+    },
+    {
+      "current_figure": "S16",
+      "part": null,
+      "filename": "PNG/Figure_S16.png",
+      "sha256": "b4a1a9eb1151e1081e83e8fadbe02b67aa3ffd552c625c989e6e912ff02e3e5a",
+      "bytes": 102954,
+      "dimensions_px": [
+        3810,
+        886
+      ],
+      "mode": "RGB",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_native_resolution_placement_artwork",
+      "live_docx_image_dimensions_px": [
+        2048,
+        476
+      ],
+      "live_docx_image_sha256": "90a22ab19e807574e5c8fad02486ca1c407919e292e61f6f1ba33d05c4eb8b87",
+      "live_display_width_inches": 6.5,
+      "live_display_height_inches": 1.5138888888888888,
+      "native_export_pixels_per_display_inch": 586.1538461538462,
+      "live_content_match": {
+        "filter": "BOX",
+        "mae_0_255": 0.70146
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "cb4ebb7533363b2d2ade4fd19246c017298cc780665600e69ffa3b0eb0916476",
+  "captions_sha256": "4f3b5c1079196fb2d7dd11cce1cd26ed5282726a279db949b94f48206a6bd2c9",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
-      "sha256": "553f29acad1b245ce2f3708adb526fd62ccffc7252338c532759b4fa11199dfe",
+      "sha256": "dee8c47e00825037c15aab5d7de61843a1edaf6401d5ccfba9f7d5b330a1c599",
       "dimensions_px": [
         3810,
         5294
@@ -842,10 +879,10 @@
         "PNG/Figure_4.png",
         "PNG/Figure_4_Continuation.png"
       ],
-      "gap_between_panels_px": 136,
-      "saved_manuscript_figure_page": 19,
-      "saved_manuscript_caption_page": 20,
-      "saved_manuscript_c_to_d_gap_pt": 17.78343
+      "gap_between_panels_px": 133,
+      "saved_manuscript_figure_page": 20,
+      "saved_manuscript_caption_page": 21
     }
-  }
+  },
+  "caption_source_note": "This saved export supplies the Figure 4 and S16 captions. The other captions retain their previous repository sources."
 }

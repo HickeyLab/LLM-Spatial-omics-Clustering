@@ -1,0 +1,27 @@
+{
+  "donors": 7,
+  "donors_astra_exceeded_all_supervised": [],
+  "eligible_cells": 1843085,
+  "equal_donor_means_pct": {
+    "adaboost": 37.83224584629573,
+    "astra": 62.15591015464286,
+    "ceiling": 76.75672387395714,
+    "linear_svm": 68.91408684155215,
+    "random_forest": 66.58190188611805,
+    "seurat": 75.41662225037228,
+    "sol": 57.27293428947143,
+    "stellar": 67.21605979975432,
+    "xgboost": 69.56675361997702
+  },
+  "fields": 56,
+  "supervised_method_donor_pairs": 42,
+  "supervised_top_by_donor": {
+    "B005": "seurat",
+    "B006": "xgboost",
+    "B008": "seurat",
+    "B009": "seurat",
+    "B010": "seurat",
+    "B011": "seurat",
+    "B012": "seurat"
+  }
+}

@@ -1,7 +1,9 @@
 Working revised manuscript figures
 
-Figures 1–4 and S1–S15 use 22 manuscript artwork PNGs. Panels A–C and D of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution with equal gaps. Figure S5 is supplied in parts A, B and C.
+Figures 1–4 and S1–S16 use 23 manuscript artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
 
-Figure_manifest.json records the caption-file checksum, each PNG checksum, and the match to its placement in the saved manuscript. When verified higher-resolution artwork is available, the package retains those original file bytes. Four placements use the exact embedded PNG. Figure_inventory.csv lists the files and dimensions.
+Figure_manifest.json records the caption-file checksum, each PNG checksum, and the match to its placement in the saved manuscript. When verified higher-resolution artwork is available, the package retains those original file bytes. The manifest identifies placements that use the exact embedded PNG. Figure_inventory.csv lists the files and dimensions.
+
+Figure_4_benchmark_scores.csv contains the values for the HuBMAP and external heatmap blocks. Figure_4_benchmark.md links the score sources and describes the matched supervised comparisons.
 
 The display index and figure map are at ../../configs/manuscript_display_crosswalk.json and ../../docs/figure_map.md. Earlier native exports and replay instructions describe previous snapshots.

@@ -1,0 +1,9 @@
+# HuBMAP supervised reference agreement
+
+The classical and Seurat classifiers use the same four frozen B004 training fields. The training set contains 83,191 cells with shared-vocabulary reference labels and 47 processed CODEX markers. The query donors are held out completely. The 23-label evaluation roster is fixed independently for each donor. All methods score the same eligible cell IDs, with each of the eight fields receiving equal weight within its donor.
+
+`run_classical.py` uses the Figure 4 external benchmark estimators and seed 20261123 with XGBoost 3.4.1 and scikit-learn 1.9.1. The linear SVM fits its scaler on B004. `run_seurat.py` invokes the Seurat 6.0.1 anchor-transfer adapter `seurat_transfer.R` using the continuous marker data layer, B004 feature scaling and PCA, and query-to-reference projection.
+
+Both drivers take staged NumPy files named by donor. Each file contains the matrix `x`, reference codes `y`, string arrays `cell_id` and `field_id`, and the ordered vocabularies `marker_names` and `label_names`. The pair `(field_id, cell_id)` identifies an individual cell. Target reference codes are used for evaluation after predictions are written. The drivers write one prediction archive and checksum receipt per method and donor.
+
+The archived STELLAR benchmark fit used all 90,296 cells from the same four B004 fields in the native 28-label vocabulary. Its method-native per-cell argmax predictions are mapped to the shared vocabulary. Predictions outside the shared vocabulary count as disagreement. The B005 and B006 native prediction archives were verified and reused by matching the frozen source checksums and cell keys. STELLAR was run with the same settings for B008–B012. The [validation summary](validation.json) reports completion of all 42 comparisons and the equal-donor means. The [Figure 4B protocol](../Figure_4B_protocol.md) links the aggregate scores and documents the supervision and scoring conventions.
