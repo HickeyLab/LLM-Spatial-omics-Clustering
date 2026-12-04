@@ -1,0 +1,8 @@
+Clustering method–LLM,Control,Blinded (%),Control (%),Change (percentage points),Changed projected assignments
+Leiden–Opus 5.5,Method name,56.24,49.71,-6.52,73
+FlowSOM–Opus 5.5,Method name,34.56,31.37,-3.19,47
+SpatialSort–Opus 5.5,Method name,38.00,32.76,-5.23,52
+PIXIE–Opus 5.5,Method name,49.98,49.66,-0.32,51
+Leiden–Opus 5.5,Neighborhood,56.24,51.06,-5.18,60
+Leiden–Astra,Method name,62.18,60.11,-2.07,34
+Leiden–Astra,Neighborhood,62.18,57.77,-4.41,34

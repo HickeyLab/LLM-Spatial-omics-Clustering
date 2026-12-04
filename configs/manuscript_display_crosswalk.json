@@ -122,24 +122,22 @@
     },
     "S2": {
       "source_figure_id": "S9",
-      "panels": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+      "panels": [],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S2.png",
-          "sha256": "441a63df1d2e7184df88999121a49a0c5bf96fe4a39fa2149ca2c0ebeea82e5b",
-          "part": null
+          "sha256": "a95b3e49a24cfcd4788ea40d1b5d0dfdcc04004bfcf37cc98b16cd6c758ca482",
+          "part": null,
+          "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 82.27% in transverse colon and 80.67% in mid-jejunum."
         }
       ],
-      "caption": "Figure S2. Matched prompt controls and exploratory analysis of reference-agreement estimates. (A) Agreement with and without correct clustering-method names. (B) Agreement with and without measured expression from the 15 nearest other cells within each field for Leiden–Opus 5.5 and Leiden–Astra. Panels A and B use the same 62,369 shared-23 eligible B004 test cells as Figure 3 and average the two test fields equally. (C) Brier scores for raw shared-label vote agreement, logistic recalibration, and a development-set constant. Projected matching votes use all four archived model outputs as the denominator. (D) Reference agreement among retained cells versus the percentage of cells excluded for archived Astra–Leiden in each test field. Raw and recalibrated curves coincide at all plotted points in both fields. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
+      "caption": "Figure S2. Reference agreement among retained cells in the two B004 test fields. For Leiden–Astra, each cutoff requires a minimum number of matching labels across four archived model outputs mapped to the shared 23-label vocabulary. The plot shows reference agreement among retained cells versus the percentage of eligible cells excluded. Raw vote agreement and fitted probabilities retained the same cells at each plotted cutoff. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
       "native_notebook": "notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb",
-      "renderer": "scripts/render_reviewer47_figures.py",
-      "replay": "scripts/replay_completed_reviewer47.py",
-      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
+      "caption_source_docx_sha256": "7cd695e8806128b1a5af5016960e1024ca2eef0602de80fb7317ca098bb25ad4",
+      "source_data": "figures/current_manuscript/figure_s2_coverage.csv",
+      "earlier_renderer": "scripts/render_reviewer47_figures.py",
+      "earlier_replay": "scripts/replay_completed_reviewer47.py",
+      "earlier_scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
     },
     "S3": {
       "source_figure_id": "S1",

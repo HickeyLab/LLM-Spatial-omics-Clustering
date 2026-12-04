@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T23:04:14.422318+00:00",
+  "created_utc": "2026-12-04T23:05:28.380285+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -243,13 +243,13 @@
       "current_figure": "S2",
       "part": null,
       "filename": "PNG/Figure_S2.png",
-      "sha256": "441a63df1d2e7184df88999121a49a0c5bf96fe4a39fa2149ca2c0ebeea82e5b",
-      "bytes": 441057,
+      "sha256": "a95b3e49a24cfcd4788ea40d1b5d0dfdcc04004bfcf37cc98b16cd6c758ca482",
+      "bytes": 299404,
       "dimensions_px": [
         3900,
-        3146
+        2130
       ],
-      "mode": "RGB",
+      "mode": "RGBA",
       "dpi_metadata": [
         599.9988,
         599.9988
@@ -258,23 +258,23 @@
       "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        1652
+        1119
       ],
-      "live_docx_image_sha256": "569e8b7e7a645fefdda706525b6c0638b57cee76b6d706e8c80003630b6074dc",
+      "live_docx_image_sha256": "c1147dbc037fe170bd02c51da69893496f0aec4c40f5a8d50aabbd56e4a4f15a",
       "live_display_width_inches": 5.69,
-      "live_display_height_inches": 4.589933289588801,
+      "live_display_height_inches": 3.1089402887139106,
       "native_export_pixels_per_display_inch": 685.4130052724076,
       "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.33302
+        "filter": "BOX",
+        "mae_0_255": 0.451103
       },
       "live_docx_crop_1_over_100000": {
-        "l": 2,
+        "l": 0,
         "t": 0,
-        "r": 2,
+        "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "c01ba080816d97bdb50f0f28bafc93c072878a83caff17b3ad19c9f4c5b56f9d"
+      "source_manuscript_docx_sha256": "7cd695e8806128b1a5af5016960e1024ca2eef0602de80fb7317ca098bb25ad4"
     },
     {
       "current_figure": "S3",
@@ -795,7 +795,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "b1ad2a71e3f876c14e1c244f91acf85fdb227dddf616e704d8254daaa1c0eb47",
+  "captions_sha256": "2d19933eae6e3af3df9a35fee0d8141a4aef18cac16502e3f5095868933d748d",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
