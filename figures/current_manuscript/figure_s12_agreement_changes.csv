@@ -1,0 +1,5 @@
+pair,assigned_reference_policy,field_id,eligible_cells,gained_correct,lost_correct_to_noise,lost_correct_to_another_label,net_correct
+1,all_reference,768b7adb649959b6a4e354867595032d,29580,121,809,38,-726
+1,all_reference,8da8f27977d946b8c912d42c8827b55c,32789,117,94,72,-49
+2,non_noise_reference,768b7adb649959b6a4e354867595032d,29580,1465,354,231,880
+2,non_noise_reference,8da8f27977d946b8c912d42c8827b55c,32789,289,34,179,76

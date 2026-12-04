@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T21:44:25.864948+00:00",
+  "created_utc": "2026-12-04T22:04:19.137510+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -684,13 +684,13 @@
       "current_figure": "S12",
       "part": null,
       "filename": "PNG/Figure_S12.png",
-      "sha256": "147f857996b34d3408ab5fb99439abefdc94d7c2641b9cc5e2425b2ac010ce74",
-      "bytes": 89610,
+      "sha256": "2d10468f01d6c93fe50fccb8934635939e69eed4afea150fdafd485e93bf6434",
+      "bytes": 99209,
       "dimensions_px": [
         3900,
-        1320
+        918
       ],
-      "mode": "RGB",
+      "mode": "RGBA",
       "dpi_metadata": [
         599.9988,
         599.9988
@@ -699,23 +699,23 @@
       "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        693
+        482
       ],
-      "live_docx_image_sha256": "b3033e8844090bab7a0d91eb5404d5ef69609866c7f4eb355647785d6cc0bf05",
+      "live_docx_image_sha256": "440b6df5fab092ea6e35c949ef3555fcd4e757650b783c7336b92b4387b3ee1d",
       "live_display_width_inches": 6.5,
-      "live_display_height_inches": 2.2,
+      "live_display_height_inches": 1.5297856517935258,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.197863
+        "filter": "BICUBIC",
+        "mae_0_255": 0.32709
       },
       "live_docx_crop_1_over_100000": {
-        "l": 12,
+        "l": 0,
         "t": 0,
-        "r": 12,
+        "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "27c61792f738166462695faf97b5a26710676a423cf33f34c959d9fc712ae834"
+      "source_manuscript_docx_sha256": "592b192fa7890021fe1a5835f2b2203d46b77dcb60428aac18c7ae7310dc7339"
     },
     {
       "current_figure": "S13",
@@ -866,7 +866,7 @@
       "source_manuscript_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d"
     }
   ],
-  "captions_sha256": "598d2a15614fd345d5698c2ebb8d85cad7ae19e6b200a6c2a7f068c609dc31db",
+  "captions_sha256": "ebc092d687d1e6b888b7d93947121d018f5285ad24ac0352815057cdbd6150da",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -884,5 +884,5 @@
       "saved_manuscript_caption_page": 21
     }
   },
-  "caption_source_note": "The display index records the saved caption sources, including the current revisions to Figures 4, S10, and S13–S15."
+  "caption_source_note": "Figure-specific sources are recorded in the display index. The latest saved export supplies the Figure S12 and S16 captions."
 }
