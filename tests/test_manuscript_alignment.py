@@ -102,8 +102,7 @@ class ManuscriptAlignmentTests(unittest.TestCase):
         crosswalk = json.loads((ROOT / 'configs/supplementary_table_crosswalk.json').read_text())['tables']
         self.assertEqual(len({e['path'] for e in crosswalk}), len(crosswalk))
         labels = {e['filename']: e['current_label'] for e in crosswalk}
-        displayed = {'S1', 'S2A', 'S6a', 'S6d', 'S9', 'S10', 'S11'}
-        displayed.update({'S14a', 'S14b'})
+        displayed = {'S1', 'S2A', 'S6a', 'S6d', 'S9', 'S10', 'S11', 'S14a'}
         self.assertEqual(set(labels.values()), displayed | {'S7'})
         for label in displayed:
             self.assertEqual(labels[f'Table_{label}.csv'], label)

@@ -82,7 +82,7 @@ DONOR_REPLAY=$(mktemp -d)
 python3.12 "$DONOR_BANK/scientific_inputs/score_core.py" --bundle "$DONOR_BANK/scientific_inputs" --output "$DONOR_REPLAY/replayed"
 ```
 
-The scoring replay uses saved labels and frozen classifiers. It runs offline and reproduces the files indexed by the score manifest. The legacy renderer uses IDs 5, S12, and S13. Tables S14a and S14b report the donor clustering and seed-comparison results in the current manuscript. [Score manifest](../data/frozen/donor47_deepseek_completion_20261116/score_manifest.json)
+The scoring replay uses saved labels and frozen classifiers. It runs offline and reproduces the files indexed by the score manifest. The legacy renderer uses IDs 5, S12, and S13. Table S14a reports the donor clustering results in the current manuscript. [Score manifest](../data/frozen/donor47_deepseek_completion_20261116/score_manifest.json)
 
 To regenerate and verify donor figures and tables, install `requirements-publication-figures.txt` and use the same scratch directory:
 
@@ -92,7 +92,7 @@ python3.12 scripts/verify_publication_figures.py --figures 5 S12 S13 --folder "$
 python3.12 scripts/revision/render_donor47_tables.py --output "$DONOR_REPLAY/tables"
 ```
 
-The [November 14 donor bank](../data/frozen/donor47_results_20261114/manifest.json) preserves the original 123 accepted items and 9,093 delivered predictions. Its replay and [table exports](tables/ieee_donor47_20261114/manifest.json) document that historical snapshot. The [current donor table package](tables/ieee_donor47_20261116/manifest.json) follows the saved manuscript.
+The [November 14 donor bank](../data/frozen/donor47_results_20261114/manifest.json) preserves the original 123 accepted items and 9,093 delivered predictions. Its replay and [table exports](tables/ieee_donor47_20261114/manifest.json) document that historical snapshot. The [November 16 donor table package](tables/ieee_donor47_20261116/manifest.json) preserves that replay snapshot. The [current table index](supplementary_table_numbering.md) identifies the retained donor table.
 
 ## Archived entry points
 

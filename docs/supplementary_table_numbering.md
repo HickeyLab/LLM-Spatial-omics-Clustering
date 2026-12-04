@@ -12,7 +12,7 @@ Table S7 is supplied as two companion files. The [table crosswalk](../configs/su
 | S9 | Five Opus 5.5 controls and two Astra–Leiden controls | [Table_S9.csv](tables/ieee_reviewer47_20261119/Table_S9.csv), [full contrasts](../data/frozen/astra_prompt_controls_results_20261115/control_contrasts.csv) |
 | S10 | Conventional B004 annotation classifiers | [Table_S10.csv](tables/ieee_reviewer47_20261119/Table_S10.csv) |
 | S11 | K100/K200 post-clustering coarsening | [Table_S11.csv](tables/ieee_reviewer47_20261119/Table_S11.csv) |
-| S14a–b | Frozen cross-donor clustering and SpatialSort seed sensitivity; ready | [Table_S14a.csv](tables/ieee_donor47_20261116/Table_S14a.csv), [Table_S14b.csv](tables/ieee_donor47_20261116/Table_S14b.csv) |
+| S14a | Frozen cross-donor clustering | [Table_S14a.csv](tables/ieee_donor47_20261116/Table_S14a.csv) |
 | S16 | Protocols for the 23 external cohorts in Figure 4B | [Table S16](../figures/current_manuscript/external_benchmark/Table_S16.csv) |
 
 Table S6a reports paired reference agreement and gives the two B004 test fields equal weight. The [earlier table notes](tables/ieee_reviewer47_20261119/source_tables.json) describe the archived export.
