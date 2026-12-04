@@ -14,7 +14,7 @@ The B004 row shows descriptive Astra agreement, its cluster-majority upper bound
 
 ## External cohorts
 
-The 23 external cohorts use the [archived cohort scores](external_benchmark/Figure_4C_scores.csv) and [Table S16 protocols](external_benchmark/Table_S16.csv). Each cohort retains its own eligible query cells, label set, frozen partition, supervision split and scoring weights. The [external benchmark record](external_benchmark/README.md) includes the expansion screening results.
+The 23 external cohorts use the [cohort scores](external_benchmark/Figure_4C_scores.csv) and [Table S16 protocols](external_benchmark/Table_S16.csv). Each cohort retains its own eligible query cells, label set, frozen partition, supervision split and scoring weights. The Barrett’s esophagus and tonsil classifiers used the 44 released marker values and the other specimen as the labeled reference. The [external benchmark record](external_benchmark/README.md) gives the reciprocal transfer protocol and expansion screening results.
 
 ## Rendering the artwork
 
