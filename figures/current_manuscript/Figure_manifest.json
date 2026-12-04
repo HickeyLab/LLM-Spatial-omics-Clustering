@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T22:59:47.524962+00:00",
+  "created_utc": "2026-12-04T23:04:14.422318+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "7bb827911bac9ac1c382f2b0e8f4c4f1d3a30d8b221d7a000b73c949d9a6a564",
@@ -650,10 +650,10 @@
       "current_figure": "S12",
       "part": null,
       "filename": "PNG/Figure_S12.png",
-      "sha256": "2d10468f01d6c93fe50fccb8934635939e69eed4afea150fdafd485e93bf6434",
-      "bytes": 99209,
+      "sha256": "a730d94827e7c59bf44c3cc75c8b3ce5cd17de09a2c9ecf83cab451ea76c6bda",
+      "bytes": 96599,
       "dimensions_px": [
-        3900,
+        3660,
         918
       ],
       "mode": "RGBA",
@@ -665,15 +665,15 @@
       "source": "verified_native_resolution_placement_artwork",
       "live_docx_image_dimensions_px": [
         2048,
-        482
+        514
       ],
-      "live_docx_image_sha256": "440b6df5fab092ea6e35c949ef3555fcd4e757650b783c7336b92b4387b3ee1d",
-      "live_display_width_inches": 6.5,
-      "live_display_height_inches": 1.5297856517935258,
+      "live_docx_image_sha256": "2ed2d9a8094db0e5ea7c440ea9584d6d82269098b942bed102c402ea317a19a1",
+      "live_display_width_inches": 6.1,
+      "live_display_height_inches": 1.529692694663167,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
-        "filter": "BICUBIC",
-        "mae_0_255": 0.32709
+        "filter": "BOX",
+        "mae_0_255": 0.487923
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -681,7 +681,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "592b192fa7890021fe1a5835f2b2203d46b77dcb60428aac18c7ae7310dc7339"
+      "source_manuscript_docx_sha256": "2bfe165417224d18790062579473a5e743f21d60b92a2046c6b5cf77d37e256f"
     },
     {
       "current_figure": "S14",
