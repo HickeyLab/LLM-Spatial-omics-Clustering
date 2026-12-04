@@ -1,6 +1,6 @@
 # Working revised manuscript figure map
 
-The saved working revision contains 19 figures in 22 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
+The saved working revision contains 18 figures in 21 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
 
@@ -27,7 +27,6 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S10. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
 | S11. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
 | S12. B004 Noise-label sensitivity | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) · [Source data](../figures/current_manuscript/figure_s12_agreement_changes.csv) | [render_figure_s15.py](../scripts/render_figure_s15.py) |
-| S13. Gray-dot map ablation | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | — |
 | S14. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S14.png) | — |
 | S15. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S15.png) | — |
 | S16. HuBMAP donor agreement components | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S16.png) | — |

@@ -304,23 +304,6 @@
       "source_data": "figures/current_manuscript/figure_s12_agreement_changes.csv",
       "caption_source_docx_sha256": "592b192fa7890021fe1a5835f2b2203d46b77dcb60428aac18c7ae7310dc7339"
     },
-    "S13": {
-      "source_figure_id": null,
-      "panels": [
-        "A",
-        "B",
-        "C"
-      ],
-      "images": [
-        {
-          "path": "figures/current_manuscript/PNG/Figure_S13.png",
-          "sha256": "7f235bf4b29943046ae75a3770761156496a2f30ededc23f541c4ca89d22b12e",
-          "part": null
-        }
-      ],
-      "caption": "Figure S13. Reference agreement with and without gray-dot maps for HuBMAP intestinal clusters at K=200. GPT-6 Astra. The archived runs used maximum reasoning to annotate 384 selected cluster slices from 64 fields across eight donors. Each of two passes compared cluster-level summaries for 47 protein markers with the same summaries plus one two-panel gray-dot map per target, yielding 1,536 saved annotations. Both arms were projected to shared-23 and evaluated on the same reference-eligible cells. Scores weight cells equally within a field and weight donors, regions, and passes equally. (A) Example gray-dot input for the rank-1 cluster slice in B005 ascending colon. “Whole tissue” shows the full field, and “Close up” shows a fixed crop. Yellow dots mark target cells, and gray dots mark other cells. (B) Reference agreement and paired change for rank bands 1–6 (672,057 eligible cells), 1–2 (355,271), and 3–6 (316,786). At ranks 1–6, agreement increased from 42.99% to 48.44%. The gains were 3.88 and 7.03 percentage points in the two passes. Weighting eligible cells equally across fields gave 37.04% and 43.63%, a 6.59-point increase. (C) Regional change for ranks 1–2, calculated as agreement with markers plus maps minus agreement with markers alone. Symbols show each pass and their mean. Horizontal segments show the descriptive range of means obtained by omitting one donor at a time. Ileum and mid-jejunum each exceeded 10 points in both passes. The ileum mean was 55.20 points in two previously examined fields and 6.77 points in the other six. The mid-jejunum mean was 14.47 points across all donors and 6.04 points after omitting B012. The paired estimates describe the selected clusters in this eight-donor dataset.",
-      "caption_source_docx_sha256": "732441adc9b0b1a9f5afc93542d0edc7672ff079e19deef50e76b007cea15925"
-    },
     "S14": {
       "source_figure_id": null,
       "panels": [
