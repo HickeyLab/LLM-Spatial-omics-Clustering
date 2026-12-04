@@ -335,11 +335,12 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S14.png",
-          "sha256": "3f6720ce1d75faf3a35eea807deb62fc83a93dfc8a39261c3f1529e560a9f5a7",
-          "part": null
+          "sha256": "5cd4801db5e73fd7fda669530716fb8af416062f6a8d99d597cc7862fd174a4c",
+          "part": null,
+          "alt_text": "Eight donor plots show reference agreement across cluster counts for B004, B005, B006, B008, B009, B010, B011, and B012. Two lower plots show macro-F1 and rare-label recall."
         }
       ],
-      "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible Yang cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. GPT-6.2 Sol annotated each partition at maximum reasoning. The plotted K=100 scores average two runs. K values are evenly spaced for display. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. The highest plotted equal-donor reference agreement was 60.91% at K=250. The highest field-averaged macro-F1 was 0.4541 at K=100, and the highest rare-label recall was 62.06% at K=50. The sweep is exploratory.",
+      "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. (A) Cell-level reference agreement by donor. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible Yang cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. GPT-6.2 Sol annotated each partition at maximum reasoning. The plotted K=100 scores average two runs. K values are evenly spaced for display. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. The highest equal-donor reference agreement was 60.91% at K=250. The highest field-averaged macro-F1 was 0.4541 at K=100, and the highest rare-label recall was 62.06% at K=50. The sweep is exploratory.",
       "caption_source_docx_sha256": "6747dd9916dc6879c148536218362ea62710c825fec3f16825626ea4bff444e4"
     },
     "S15": {
