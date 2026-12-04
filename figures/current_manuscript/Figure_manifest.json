@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-04T19:24:50.647808+00:00",
+  "created_utc": "2026-12-04T19:32:29.441956+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289",
@@ -132,8 +132,8 @@
       "current_figure": "4",
       "part": "A–B",
       "filename": "PNG/Figure_4.png",
-      "sha256": "85d20b60d660a5e520ed5736aee3ddf3f2ba2c8d07c4c8fb80decc86b6ee9cd0",
-      "bytes": 1434566,
+      "sha256": "219ab086cbc120aa79e7f556604ab9ac0deba8232299d1f6c53ad25a6eb4bf8f",
+      "bytes": 1427415,
       "dimensions_px": [
         3810,
         3472
@@ -149,13 +149,13 @@
         2048,
         1866
       ],
-      "live_docx_image_sha256": "b7308627d2dc446b1ac11315a6c441ba7ed0bf54a72e2f359457bc286eed5e3b",
+      "live_docx_image_sha256": "feddcb6582c3b96525bddae8e265761494b25f0ee2fbb3dc732246c78f04a478",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 5.79,
       "native_export_pixels_per_display_inch": 600.0,
       "live_content_match": {
         "filter": "BOX",
-        "mae_0_255": 1.384006
+        "mae_0_255": 1.373545
       },
       "live_docx_crop_1_over_100000": {
         "l": 37,
@@ -163,7 +163,7 @@
         "r": 37,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "da9b156d96651d8b9c4d11d570fb3cb39f8f4c67e1b3d975f11aee078b0be289"
+      "source_manuscript_docx_sha256": "75b4a8d10a3e8463bf8ca96a2f259dfa843ca4fb9cd658e9f1ee8d588a38b7c4"
     },
     {
       "current_figure": "4",
@@ -870,7 +870,7 @@
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
-      "sha256": "a804ae90a87cd2b38644ba020d360fc101f6138129b72d62567ce9d1002871ec",
+      "sha256": "9798d11d431e8a19d30639d9e1f0668a6ae6bf36bd5284129cef5f6d498d360c",
       "dimensions_px": [
         3810,
         5294
