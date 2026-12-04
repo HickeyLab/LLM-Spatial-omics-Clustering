@@ -1,0 +1,32 @@
+block,key,name,reference,supervised_split,eligible_cells,fields,weighting,astra,ceiling,stellar,xgboost,linear_svm,random_forest,adaboost,seurat
+HuBMAP,B004,B004,Yang shared 23-label reference,Development donor,203220,8,Equal field,63.1769332181,73.2900420106,,,,,,
+HuBMAP,B005,B005,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,270216,8,Equal field,54.635687053,75.07756199,57.28574207065857,66.16080797904311,67.92684935279519,60.764067679460794,33.24073914570363,73.13760785102623
+HuBMAP,B006,B006,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,285973,8,Equal field,59.9926967085,74.6860483373,54.89888924711296,73.24268947782843,65.89068202603863,67.24774476715703,37.8404863130982,68.73895920245769
+HuBMAP,B008,B008,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,259854,8,Equal field,64.7398805196,78.8508075179,69.22864242578456,62.80798435770404,62.97641102407706,60.97844640522945,29.868904054985347,80.11847761513799
+HuBMAP,B009,B009,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,325155,8,Equal field,59.5861617527,79.7148534907,74.22182380266969,67.57985617092909,70.5394820156766,66.12172585000773,38.89725287495878,76.03810573274707
+HuBMAP,B010,B010,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,192989,8,Equal field,67.978544976,74.0175111672,74.26189528154832,68.87232173034299,73.45634217019895,69.29843666620205,43.038667875929185,75.72105069892474
+HuBMAP,B011,B011,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,219229,8,Equal field,63.4544232513,76.743054302,73.14971524222027,72.94145704423146,72.16533875417991,69.88363144984177,40.53367316405181,76.88278360162941
+HuBMAP,B012,B012,Yang shared 23-label reference,Frozen B004 labeled training fields to held-out donor,289669,8,Equal field,64.7039768214,78.2072303126,67.46571052828584,75.36215857976003,69.44350254789865,71.77926038492745,41.40599749534314,77.27937105068283
+External,greenbaum_decidua_first,"Greenbaum decidua, first trimester",All labels,Held-out donor,29997,,equal donor,46.20,56.74,73.46,79.08,72.12,78.75,46.80,73.66
+External,greenbaum_decidua_second,"Greenbaum decidua, second trimester",All labels,Held-out donor,29991,,equal donor,52.50,63.96,79.71,82.67,77.13,82.29,53.63,77.41
+External,bandyopadhyay_normal_marrow,Bandyopadhyay normal marrow,All labels,Held-out donor,30000,,equal donor,53.72,72.33,82.95,83.11,80.46,80.68,46.79,81.19
+External,cosmic_covid_lung,COSMIC fatal COVID-19 lung,All labels,Held-out donor,26105,,equal donor,82.17,83.81,92.27,91.12,90.52,89.75,82.22,89.79
+External,baker_ati_kidney,Baker acute tubular injury kidney,All labels,Held-out donor,30000,,equal donor,44.85,60.52,52.94,67.42,64.31,66.50,53.68,64.74
+External,rendeiro_noncancer_lung,Rendeiro autopsy lung controls,All labels,Held-out donor,9024,,equal donor,71.06,79.74,83.43,80.54,82.84,79.27,56.19,82.67
+External,sariyar_fetal_lung,Sariyar prenatal lung,All labels,Held-out specimen,30000,,equal specimen,72.13,77.75,75.89,67.28,72.79,69.53,60.48,74.04
+External,stellar_paper_barrett,STELLAR Barrett’s esophagus,All labels,Separate tonsil reference,45958,,pooled cells,88.05,90.11,45.48,25.68,22.84,18.58,15.89,30.51
+External,stellar_paper_tonsil,STELLAR tonsil,All labels,Separate Barrett reference,173968,,pooled cells,86.61,88.87,50.43,34.90,33.52,31.62,24.06,32.98
+External,schurch_crc_native,Schürch colorectal cancer,All labels,Held-out patient,258385,,equal patient,48.15,54.02,37.29,65.96,64.28,65.42,49.15,61.03
+External,zhang_merfish_cortex,Zhang mouse motor cortex,All labels,Mouse 1 → mouse 2,117945,,pooled cells,87.47,89.80,96.99,96.96,96.88,96.58,66.21,96.74
+External,immu_breas,IMMUcan breast,Eligible reference,Held-out patient,20662,,equal patient,76.40,78.43,86.72,85.04,84.22,84.70,72.55,87.99
+External,immu_thor,IMMUcan thoracic lung,Eligible reference,Held-out patient,5183,,equal patient,84.11,84.32,79.53,72.34,74.13,68.86,56.45,76.63
+External,immu_hn,IMMUcan head and neck,Eligible reference,Held-out patient,6974,,equal patient,72.65,75.40,79.99,72.22,75.47,73.09,60.73,78.20
+External,immu_gu,IMMUcan renal,Eligible reference,Held-out patient,3654,,equal patient,72.84,79.74,80.25,66.20,68.80,65.88,58.66,76.40
+External,immu_gi,IMMUcan colorectal,Eligible reference,Held-out patient,6195,,equal patient,50.46,68.01,58.41,48.71,54.64,52.30,47.82,68.27
+External,cellsighter,CellSighter melanoma lymph nodes,Eligible reference,Held-out field,22505,,equal field,55.29,64.41,66.30,69.95,62.42,65.77,38.30,71.56
+External,hoch,Hoch–Schulz metastatic melanoma,Eligible reference,Held-out patient,8071,,equal patient,82.58,88.59,90.70,91.22,87.41,85.99,56.75,92.22
+External,pancreas,Damond pancreas,Eligible reference,Held-out patient,18000,,equal patient,64.35,77.65,86.08,87.99,85.79,86.72,72.37,82.73
+External,steenbuck_islet,Steenbuck–Damond islet panel,Eligible reference,5 patient-disjoint folds,29328,,equal patient,73.12,88.29,91.70,92.07,91.87,91.53,77.56,90.50
+External,lee_starling_tonsil,STARLING human tonsil,Eligible reference,Held-out patient,1967,,equal patient,76.42,84.99,84.40,83.46,84.97,83.68,78.06,87.55
+External,sorin_lung,Sorin lung adenocarcinoma,Eligible reference,5 patient-disjoint folds,27489,,equal patient,76.38,77.94,86.24,87.49,80.78,86.81,76.49,82.94
+External,stage3_crc,Lee stage III colorectal cancer,Eligible reference,5 patient-disjoint folds,29952,,equal patient,72.53,79.21,83.41,84.30,80.29,83.84,72.46,84.10

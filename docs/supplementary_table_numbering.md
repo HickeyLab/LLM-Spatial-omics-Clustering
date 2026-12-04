@@ -17,7 +17,7 @@ Table S7 is supplied as two companion files. The [table crosswalk](../configs/su
 | S13a–b | Native-28-label cross-donor annotation and complete prediction delivery | [Donor source bank](../data/frozen/donor47_deepseek_completion_20261116/manifest.json) |
 | S14a–b | Frozen cross-donor clustering and SpatialSort seed sensitivity; ready | [Table_S14a.csv](tables/ieee_donor47_20261116/Table_S14a.csv), [Table_S14b.csv](tables/ieee_donor47_20261116/Table_S14b.csv) |
 | S15a–b | Same-cell native-28-label versus projected-23-label sensitivity | [Donor source bank](../data/frozen/donor47_deepseek_completion_20261116/manifest.json) |
-| S16 | Protocols for the 23 external cohorts in Figure 4C | [Table S16](../figures/current_manuscript/external_benchmark/Table_S16.csv) |
+| S16 | Protocols for the 23 external cohorts in Figure 4B | [Table S16](../figures/current_manuscript/external_benchmark/Table_S16.csv) |
 
 Tables S6a and S8a–d report single-run outcomes with equal weighting of the two B004 test regions. The original 28-label vocabulary includes Noise, and absent-class F1 is zero within each test region before equal region averaging. The [saved table notes](tables/ieee_reviewer47_20261119/source_tables.json) specify the units and denominators.
 

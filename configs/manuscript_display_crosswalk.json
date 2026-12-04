@@ -1,10 +1,10 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
-  "source_date": "2026-12-03",
+  "source_date": "2026-12-04",
   "caption_source_docx_sha256": "c55640d4b1d1f0acea21ce94640ff7a7288b30e506c17e014e14877de113f55b",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
-  "policy": "Figure IDs, panel IDs and captions follow the saved working revised manuscript. Earlier replay links retain stable source IDs and are provided as historical context.",
+  "policy": "The display index records the saved working manuscript artwork and caption sources. A figure-specific caption source overrides the default. Earlier replay links retain stable source IDs and are provided as historical context.",
   "figures": {
     "1": {
       "source_figure_id": "1",
@@ -75,26 +75,29 @@
       "panels": [
         "A",
         "B",
-        "C",
-        "D"
+        "C"
       ],
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "bee39278642ef48ab159acc6b0ab8f503349a9ae4d2ede3bb712930818c75574",
-          "part": "A–C"
+          "sha256": "90612ce9b0252f50ff6d209757ff3b16113696a7dfcbda90fa3918ecffa5c567",
+          "part": "A–B",
+          "alt_text": "CODEX-to-Leiden–GPT-6.2 Astra workflow and a shared-scale heatmap of reference agreement for eight HuBMAP donors and 23 external cohorts. B004 is the development donor. Columns show Astra, the frozen-cluster upper bound and the six supervised methods where matched scores are available."
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "c10a0f8cb28aac1310acca3afc30c66609f6a312c9a972c5ffa251753b14b683",
-          "part": "D"
+          "sha256": "dec54bd88366a5290a90d0e6f44dd0561cffa68b83aecb0657d697f920bc96da",
+          "part": "C",
+          "alt_text": "Reference and Leiden–GPT-6.2 Astra maps use the same 18,868 eligible cells in the B008 colon field. Astra matches 14,886 reference labels (78.90%)."
         }
       ],
-      "caption": "Figure 4. Leiden–GPT reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) GPT-6.2 Astra annotated the frozen K=300 Leiden partitions across eight HuBMAP donors at maximum reasoning using the shared 23-label vocabulary. B004 was the development donor. Reference agreement weights eligible fields equally within each donor (2,046,305 cells across 64 fields). Green shows Astra reference agreement, peach shows the gap to the cluster-majority upper bound, and pale gray shows the remaining disagreement at that bound. Ticks mark the upper bound. Labels give the percentage in each bar segment. (C) Leiden–GPT-6 Astra reference agreement across 23 external cohorts with supervised comparisons (961,353 eligible cells). Astra annotated the frozen Leiden clusters at maximum reasoning through the native OpenAI Responses API, using the archived marker summaries and allowed labels. Mean reference agreement across equally weighted cohorts was 69.13%. The four added cohorts met a 70% reference agreement cutoff using Sol. The cluster-majority upper bound is the highest agreement with one reference label per frozen Leiden cluster. Scores and bounds use matched cells, reference labels and weights within each cohort. The 138 classifier scores use all eligible query cells. Barrett’s esophagus classifiers train on a separate labeled tonsil specimen. Table S16 gives the protocols for all displayed cohorts. (D) The reference and Leiden–GPT-6.2 Astra maps show the same 18,868 eligible cells in a colon field from donor B008 (HuBMAP dataset HBM245.NHMB.685) using the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. Astra matched the reference for 14,886 cells (78.90%). The field was originally selected for visual similarity between the reference and Sol maps. The scale bar shows native image pixels.",
+      "caption": "Figure 4. Leiden–GPT reference agreement across HuBMAP donors and external cohorts. (A) Original workflow from CODEX images to cell-type maps, via cell-level feature extraction, Leiden clustering and GPT-6.2 Astra annotation using all-marker means and fractions. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) Agreement for Leiden–GPT-6.2 Astra and six supervised classifiers across eight HuBMAP donors and 23 external cohorts. Astra annotated frozen Leiden clusters at maximum reasoning using the archived marker summaries and allowed labels. HuBMAP scores use the shared 23-label Yang reference and frozen K=300 Leiden partitions, with equal field weighting within each donor (2,046,305 eligible cells across 64 fields). B004 was the development donor and supplied four labeled training fields for the supervised classifiers. The other seven HuBMAP donors were held out. The external block uses 961,353 eligible query cells and the cohort-specific protocols in Table S16. Mean Astra agreement across equally weighted external cohorts was 69.13%. The four added external cohorts met a 70% agreement cutoff using Sol. Barrett’s esophagus classifiers trained on a separate labeled tonsil specimen. The cluster-majority upper bound gives the highest agreement with one reference label per frozen Leiden cluster. Within each row, the scores and bound use the same eligible cells, reference labels and scoring weights. Dashes indicate that a matched supervised score is unavailable. (C) The reference and Leiden–GPT-6.2 Astra maps show the same 18,868 eligible cells in a colon field from donor B008 (HuBMAP dataset HBM245.NHMB.685) using the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. Astra matched the reference for 14,886 cells (78.90%). The field was originally selected for visual similarity between the reference and Sol maps. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "553f29acad1b245ce2f3708adb526fd62ccffc7252338c532759b4fa11199dfe"
-      }
+        "sha256": "dee8c47e00825037c15aab5d7de61843a1edaf6401d5ccfba9f7d5b330a1c599"
+      },
+      "caption_source_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d",
+      "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv"
     },
     "S1": {
       "source_figure_id": "S6",
@@ -348,6 +351,20 @@
         }
       ],
       "caption": "Figure S15. Repeatability of shared-23 annotation at K=300. Three annotation sets used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible Yang cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%)."
+    },
+    "S16": {
+      "source_figure_id": null,
+      "panels": [],
+      "caption": "Figure S16. Agreement components for Leiden–GPT-6.2 Astra across HuBMAP donors. Astra annotated each donor’s frozen K=300 Leiden partition using the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives equal weight to the eight fields within each donor. Green shows reference agreement, peach shows the gap to the cluster-majority upper bound, and gray shows the disagreement remaining at that bound. Ticks mark the bound and labels give the percentage for each bar segment.",
+      "caption_source_docx_sha256": "d9bc9c31b0d36338081b4a66fcd97f689e652eb7dd2a28423801c45f2340b51d",
+      "images": [
+        {
+          "path": "figures/current_manuscript/PNG/Figure_S16.png",
+          "sha256": "b4a1a9eb1151e1081e83e8fadbe02b67aa3ffd552c625c989e6e912ff02e3e5a",
+          "part": null,
+          "alt_text": "Eight stacked HuBMAP donor bars show Astra agreement with the Yang reference, the gap to the cluster-majority upper bound, and the disagreement remaining at that bound."
+        }
+      ]
     }
   }
 }
