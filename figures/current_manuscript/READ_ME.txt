@@ -1,6 +1,6 @@
 Working revised manuscript figures
 
-The 19 current manuscript figures use 22 artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
+The 18 current manuscript figures use 21 artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
 
 Figure_manifest.json records the caption-file checksum, each PNG checksum, and the match to its placement in the saved manuscript. When verified higher-resolution artwork is available, the package retains those original file bytes. The manifest identifies placements that use the exact embedded PNG. Figure_inventory.csv lists the files and dimensions.
 
