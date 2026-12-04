@@ -18,7 +18,7 @@ The 23 external cohorts use the [archived cohort scores](external_benchmark/Figu
 
 ## Rendering the artwork
 
-The [renderer](render_figure_4.py) reads the aggregate score table and uses the archived Figure 4 artwork from commit `d5f0ab3`. It draws the heatmap and assembles the new figure from the retained workflow illustration and B008 spatial panel. The renderer requires Pillow and Arial fonts. Use `--font-dir` to specify the font directory when needed.
+The [renderer](render_figure_4.py) reads the aggregate score table and uses the archived Figure 4 artwork from commit `d5f0ab3`. It draws the heatmap and assembles the new figure from the retained workflow illustration and B008 spatial panel. The B008 spatial panel uses HuBMAP dataset `HBM245.NHMB.685`. The renderer requires Pillow and Arial fonts. Use `--font-dir` to specify the font directory when needed.
 
 ```sh
 python figures/current_manuscript/render_figure_4.py --output /tmp/cell-masks-figure-4
