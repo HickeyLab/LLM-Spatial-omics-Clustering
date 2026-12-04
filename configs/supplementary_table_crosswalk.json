@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.current_supplementary_table_crosswalk.v2",
-  "updated_date": "2026-11-19",
-  "policy": "Current displayed manuscript companions and the two file-only S7 companions are listed by source path and SHA-256. Earlier table versions remain available in their frozen banks and release snapshots.",
+  "updated_date": "2026-12-04",
+  "policy": "Current supplementary tables and the two file-only S7 companions are listed by source path and SHA-256. Source Data records tables moved out of the manuscript. Earlier versions remain in their frozen banks and release snapshots.",
   "archive_crosswalk": "data/historical/annotation47_pre_scoring_20261110/configs/supplementary_table_crosswalk.json",
   "tables": [
     {
@@ -41,30 +41,6 @@
       "sha256": "cd83f4a38e379d8d5e3ac89fe35e0073bb86779151578d94f2dc6ae5f0eb52aa"
     },
     {
-      "current_label": "S8a",
-      "filename": "Table_S8a.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S8a.csv",
-      "sha256": "dc1aca19e31b8fd08891c9ad436240c2470f7ad1e31e003892f73c3cd2397f19"
-    },
-    {
-      "current_label": "S8b",
-      "filename": "Table_S8b.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S8b.csv",
-      "sha256": "f19b8a326db1849db234f15f07ac815fde0c5b07efb40858a9cb485ee30f25bb"
-    },
-    {
-      "current_label": "S8c",
-      "filename": "Table_S8c.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S8c.csv",
-      "sha256": "dbb1d31090adff0ce493ed6b70d4c0a0c6fffc74358047eed2f9b41abbc7bf36"
-    },
-    {
-      "current_label": "S8d",
-      "filename": "Table_S8d.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S8d.csv",
-      "sha256": "7b51ca193b63cf9b61ffc89e6785ca19cf4c9c3aaa4975134df343344ee27347"
-    },
-    {
       "current_label": "S9",
       "filename": "Table_S9.csv",
       "path": "docs/tables/ieee_reviewer47_20261119/Table_S9.csv",
@@ -83,42 +59,6 @@
       "sha256": "8740ef50325c13ce69de7dab7bc28fc7b445b7db9395ea26c0568ce13f0a5c66"
     },
     {
-      "current_label": "S12a",
-      "filename": "Table_S12a.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S12a.csv",
-      "sha256": "6fbd98fef62cc99b859acd71cb208b89df387c2cc0455419cfff7e06321edf98"
-    },
-    {
-      "current_label": "S12b",
-      "filename": "Table_S12b.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S12b.csv",
-      "sha256": "aa677cf815ca388fab6cb9a872443de9dd0e4bf14907a0faebc8c34e4e7d3feb"
-    },
-    {
-      "current_label": "S12c",
-      "filename": "Table_S12c.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S12c.csv",
-      "sha256": "e8734df5f1b8286f3590a0ece180a8e262344a3806b20373d0307f1172ce8af5"
-    },
-    {
-      "current_label": "S12d",
-      "filename": "Table_S12d.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S12d.csv",
-      "sha256": "e30466f91e37f49567c1a45c9bbf58ce9140d518c8fdeaa5a159e7aad1d4312b"
-    },
-    {
-      "current_label": "S13a",
-      "filename": "Table_S13a.csv",
-      "path": "docs/tables/ieee_donor47_20261116/Table_S13a.csv",
-      "sha256": "eec9ea811486ea45fdacc8603bca694917d1deb7319e8bedc6ebacf255bfac3b"
-    },
-    {
-      "current_label": "S13b",
-      "filename": "Table_S13b.csv",
-      "path": "docs/tables/ieee_donor47_20261116/Table_S13b.csv",
-      "sha256": "423bae8c9b4ab9328aaeb9b70796b2b789b671b922e1e51040b3605cfe3ca614"
-    },
-    {
       "current_label": "S14a",
       "filename": "Table_S14a.csv",
       "path": "docs/tables/ieee_donor47_20261116/Table_S14a.csv",
@@ -129,18 +69,6 @@
       "filename": "Table_S14b.csv",
       "path": "docs/tables/ieee_donor47_20261116/Table_S14b.csv",
       "sha256": "f0685789d8a7a16b0fb64131cb0a26002a5af92036461f273f1bf11743fcd95a"
-    },
-    {
-      "current_label": "S15a",
-      "filename": "Table_S15a.csv",
-      "path": "docs/tables/ieee_donor47_20261116/Table_S15a.csv",
-      "sha256": "cc87af31e2d871ade16159f2945b369d90bdf394f627782b229a08d7b6b733a6"
-    },
-    {
-      "current_label": "S15b",
-      "filename": "Table_S15b.csv",
-      "path": "docs/tables/ieee_donor47_20261116/Table_S15b.csv",
-      "sha256": "abe8f68b2d4c08f599fd93b32cd916900b0704ee28a68a545a324e1cdd007197"
     }
   ],
   "native_table_sources": [
@@ -155,7 +83,6 @@
       "table_label_selector": "S2A"
     }
   ],
-  "current_ieee_table_manifest": "docs/tables/ieee_reviewer47_20261119/manifest.json",
   "new_table_evidence_manifest": "data/frozen/reviewer47_results_20261111/manifest.json",
   "completed_reviewer_evidence_manifest": "data/frozen/astra_prompt_controls_results_20261115/manifest.json",
   "selective_risk_companion": {
@@ -163,5 +90,7 @@
     "path": "data/frozen/reviewer47_results_20261111/calibration/calibration_risk_coverage.csv",
     "sha256": "a2168a9e68dd00d4466e26d80161c7a0bc61e6d567463b3e9d3dfbef0ca37c50"
   },
-  "current_donor_table_manifest": "docs/tables/ieee_donor47_20261116/manifest.json"
+  "current_donor_table_manifest": "docs/tables/ieee_donor47_20261116/manifest.json",
+  "archived_ieee_table_manifest": "docs/tables/ieee_reviewer47_20261119/manifest.json",
+  "source_data_manifest": "data/source_data/manifest.json"
 }

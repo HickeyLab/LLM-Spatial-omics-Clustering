@@ -103,8 +103,7 @@ class ManuscriptAlignmentTests(unittest.TestCase):
         self.assertEqual(len({e['path'] for e in crosswalk}), len(crosswalk))
         labels = {e['filename']: e['current_label'] for e in crosswalk}
         displayed = {'S1', 'S2A', 'S6a', 'S6d', 'S9', 'S10', 'S11'}
-        displayed.update(f'S{number}{part}' for number in (8, 12) for part in 'abcd')
-        displayed.update(f'S{number}{part}' for number in (13, 14, 15) for part in 'ab')
+        displayed.update({'S14a', 'S14b'})
         self.assertEqual(set(labels.values()), displayed | {'S7'})
         for label in displayed:
             self.assertEqual(labels[f'Table_{label}.csv'], label)

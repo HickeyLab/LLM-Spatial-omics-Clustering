@@ -1,0 +1,17 @@
+Clustering method,Model,Agreement (%),Macro-F1
+Leiden,Astra,42.25,0.3881
+Leiden,Opus 5.5,40.14,0.3400
+Leiden,Argon,38.06,0.3614
+Leiden,DeepSeek,39.31,0.3424
+FlowSOM,Astra,36.74,0.3879
+FlowSOM,Opus 5.5,37.52,0.3833
+FlowSOM,Argon,37.54,0.4012
+FlowSOM,DeepSeek,31.14,0.3344
+SpatialSort,Astra,32.98,0.2309
+SpatialSort,Opus 5.5,31.64,0.2282
+SpatialSort,Argon,30.49,0.2267
+SpatialSort,DeepSeek,29.88,0.2025
+PIXIE,Astra,36.91,0.2249
+PIXIE,Opus 5.5,37.98,0.2276
+PIXIE,Argon,38.21,0.2286
+PIXIE,DeepSeek,37.94,0.2235

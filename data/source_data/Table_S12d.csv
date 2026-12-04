@@ -1,0 +1,13 @@
+Clustering method,Score,Brier,Log loss,ECE
+Leiden,Raw shared-label vote agreement,0.1234,2.4138,0.1151
+Leiden,Logistic recalibration,0.1104,0.3514,0.0690
+Leiden,Development constant,0.2465,0.6861,0.0287
+FlowSOM,Raw shared-label vote agreement,0.1520,3.5826,0.1571
+FlowSOM,Logistic recalibration,0.0987,0.2961,0.0198
+FlowSOM,Development constant,0.1892,0.5662,0.1422
+SpatialSort,Raw shared-label vote agreement,0.1733,3.5234,0.1915
+SpatialSort,Logistic recalibration,0.0991,0.3019,0.0447
+SpatialSort,Development constant,0.1515,0.4815,0.0352
+PIXIE,Raw shared-label vote agreement,0.1801,3.1101,0.2125
+PIXIE,Logistic recalibration,0.1253,0.3939,0.0392
+PIXIE,Development constant,0.2177,0.6281,0.1580

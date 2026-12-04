@@ -1,0 +1,17 @@
+Clustering method,Model,Eligible cells with assignments in the shared vocabulary (%)
+Leiden,Astra,86.18
+Leiden,Opus 5.5,84.05
+Leiden,Argon,84.65
+Leiden,DeepSeek,81.58
+FlowSOM,Astra,76.52
+FlowSOM,Opus 5.5,76.19
+FlowSOM,Argon,77.11
+FlowSOM,DeepSeek,55.49
+SpatialSort,Astra,85.81
+SpatialSort,Opus 5.5,78.65
+SpatialSort,Argon,83.56
+SpatialSort,DeepSeek,74.84
+PIXIE,Astra,72.02
+PIXIE,Opus 5.5,70.39
+PIXIE,Argon,71.26
+PIXIE,DeepSeek,93.65
