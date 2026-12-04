@@ -61,7 +61,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "1ffa49e537ae2edeaa80cbdef07598a3257d2857946237b50bc6d5842b163601",
+          "sha256": "b30b784d06a22c55cb589822fece2cfe548827edb356fbc8b57a866c86bd44bb",
           "part": null
         }
       ],
@@ -81,13 +81,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "0d1f1dbd6eafa2e5d90f1e09b2bbfee5cb738e83a449f580f48c16a53744161e",
+          "sha256": "8d34173b5002e18323b1de09b6129e2dad655231e8e49b358358167f6806b642",
           "part": "A–B",
           "alt_text": "CODEX-to-Leiden–GPT-6.2 Astra workflow and a reference-agreement heatmap for eight HuBMAP donors and 23 external cohorts. The B004 development row shows six supervised scores from B005 training fields. The seven-donor averages exclude that row. The Barrett’s esophagus and tonsil supervised scores use the released marker values."
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "fdfa9140394c3e3b3f7548dbdc68864e636ff796d17453f1f4ab93b3e8fa30ad",
+          "sha256": "9ce743754cca5274fc26c5c53bba631fe6f9ddc9bc0bb7bd3806769aef321167",
           "part": "C",
           "alt_text": "Reference and Leiden–GPT-6.2 Astra maps use the same 18,868 eligible cells in the B008 colon field. Astra matches 14,886 reference labels (78.90%)."
         }
@@ -97,7 +97,7 @@
         "path": "figures/current_manuscript/Figure_4_Complete.png",
         "sha256": "68480970b6e7c7e63817950d060fd238cdcac9b61243cac533afcede35f6c631"
       },
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd",
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd",
       "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv"
     },
     "S1": {
@@ -116,7 +116,7 @@
       "caption": "Figure S1. Confusion matrices for Leiden–Opus annotation using marker means and positive fractions. (A) Cell counts. (B) Row fractions (%), calculated within each reference label. Both panels use the shared 23-label vocabulary and pool 62,369 reference-eligible cells from the two B004 test regions. The final column contains assignments outside the shared vocabulary.",
       "native_notebook": "notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd",
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd",
       "source_data": "figures/current_manuscript/figure_s1_source_data.md",
       "renderer": "figures/current_manuscript/render_figure_s1.py"
     },
@@ -135,12 +135,11 @@
           "part": null
         }
       ],
-      "caption": "Figure S2. Matched prompt controls and exploratory analysis of reference-agreement estimates. (A) Agreement with and without correct clustering-method names. (B) Agreement with and without measured expression from the 15 nearest other cells within each field for Leiden–Opus and Leiden–Astra. Panels A and B use the same 62,369 shared-23 eligible B004 test cells as Figure 3 and average the two test fields equally. (C) Brier scores for raw shared-label vote agreement, logistic recalibration, and a development-set constant. Projected matching votes use all four archived model outputs as the denominator. (D) Reference agreement among retained cells versus the percentage of cells excluded for archived Astra–Leiden in each test field. Raw and recalibrated curves coincide at all plotted points in both fields. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
+      "caption": "Figure S2. Matched prompt controls and exploratory analysis of reference-agreement estimates. (A) Agreement with and without correct clustering-method names. (B) Agreement with and without measured expression from the 15 nearest other cells within each field for Leiden–Opus 5.5 and Leiden–Astra. Panels A and B use the same 62,369 shared-23 eligible B004 test cells as Figure 3 and average the two test fields equally. (C) Brier scores for raw shared-label vote agreement, logistic recalibration, and a development-set constant. Projected matching votes use all four archived model outputs as the denominator. (D) Reference agreement among retained cells versus the percentage of cells excluded for archived Astra–Leiden in each test field. Raw and recalibrated curves coincide at all plotted points in both fields. Eligibility is applied before fitting and held-out evaluation. Outside-vocabulary assignments receive zero raw vote support and remain errors. Development and evaluation use disjoint source fields and cluster IDs.",
       "native_notebook": "notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb",
       "renderer": "scripts/render_reviewer47_figures.py",
       "replay": "scripts/replay_completed_reviewer47.py",
-      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd"
+      "scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
     },
     "S3": {
       "source_figure_id": "S1",
@@ -228,7 +227,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "a17c974c4d57a4c812ccb88d0c0e4cfde9434928e3bd063fd10b6faa14c158f7",
+          "sha256": "558eaf6c86f979f52c60f9d0ede7385605b17ec426aad625b77b770cac5c5b83",
           "part": null
         }
       ],
@@ -257,7 +256,7 @@
       "renderer": "scripts/render_reviewer47_figures.py",
       "replay": "scripts/replay_completed_reviewer47.py",
       "scored_inputs": "configs/reviewer47_completed_publication_20261115.json",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd"
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
     },
     "S10": {
       "source_figure_id": null,
@@ -273,7 +272,7 @@
         }
       ],
       "caption": "Figure S10. Changes in reference agreement under the original 28-label and shared 23-label vocabularies. Astra. (A) Agreement under shared-23 scoring minus agreement under original 28-label scoring, using the same original predictions. (B) Agreement from prompting directly with the shared 23-label vocabulary minus agreement after mapping the archived original predictions to that vocabulary. Both sets were scored against shared-23 reference labels. Each tile reports the difference between agreement percentages for one tissue field, in percentage points. Both panels use the same 2,046,305 eligible HuBMAP cells and frozen K=300 Leiden partitions. Site means weight the eight donors equally. Overall means weight the eight fields within each donor and the eight donors equally. Overall reference agreement was 43.61% with original 28-label scoring, 53.15% after mapping, and 57.11% with the shared-23 prompt.",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd"
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
     },
     "S11": {
       "source_figure_id": null,
@@ -304,7 +303,7 @@
       "scored_inputs": "data/frozen/b004_astra_noise_20261120/manifest.json",
       "earlier_renderer": "scripts/render_figure_s15.py",
       "source_data": "figures/current_manuscript/figure_s12_agreement_changes.csv",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd"
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
     },
     "S14": {
       "source_figure_id": null,
@@ -321,7 +320,7 @@
         }
       ],
       "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. Astra. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible HuBMAP cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. Each partition was annotated at maximum reasoning. The plotted K=100 scores average two runs. K values are evenly spaced for display. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. The highest equal-donor reference agreement was 60.91% at K=250. The highest field-averaged macro-F1 was 0.4541 at K=100, and the highest rare-label recall was 62.06% at K=50. The sweep is exploratory.",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd"
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
     },
     "S15": {
       "source_figure_id": null,
@@ -335,13 +334,13 @@
         }
       ],
       "caption": "Figure S15. Repeatability of shared-23 annotation at K=300. Astra. Three annotation sets at maximum reasoning used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible HuBMAP cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%).",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd"
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
     },
     "S16": {
       "source_figure_id": null,
       "panels": [],
       "caption": "Figure S16. Agreement components for Leiden–Astra across HuBMAP donors. Astra annotated each donor’s frozen K=300 Leiden partition using the shared 23-label vocabulary. B004 was the development donor. Reference agreement gives equal weight to the eight fields within each donor. Green shows reference agreement, peach shows the gap to the cluster-majority upper bound, and gray shows the disagreement remaining at that bound. Ticks mark the bound and labels give the percentage for each bar segment.",
-      "caption_source_docx_sha256": "d1c6e9ef69535949bafe575aa306a57cfb2f57bb05abc54d165f58d828a68bfd",
+      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd",
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S16.png",
