@@ -14,8 +14,8 @@ External,cosmic_covid_lung,COSMIC fatal COVID-19 lung,All labels,Held-out donor,
 External,baker_ati_kidney,Baker acute tubular injury kidney,All labels,Held-out donor,30000,,equal donor,44.85,60.52,52.94,67.42,64.31,66.50,53.68,64.74
 External,rendeiro_noncancer_lung,Rendeiro autopsy lung controls,All labels,Held-out donor,9024,,equal donor,71.06,79.74,83.43,80.54,82.84,79.27,56.19,82.67
 External,sariyar_fetal_lung,Sariyar prenatal lung,All labels,Held-out specimen,30000,,equal specimen,72.13,77.75,75.89,67.28,72.79,69.53,60.48,74.04
-External,stellar_paper_barrett,STELLAR Barrett’s esophagus,All labels,Separate tonsil reference,45958,,pooled cells,88.05,90.11,45.48,25.68,22.84,18.58,15.89,30.51
-External,stellar_paper_tonsil,STELLAR tonsil,All labels,Separate Barrett reference,173968,,pooled cells,86.61,88.87,50.43,34.90,33.52,31.62,24.06,32.98
+External,stellar_paper_barrett,STELLAR Barrett’s esophagus,All labels,Separate tonsil reference,45958,,pooled cells,88.05,90.11,60.77,54.85,52.40,45.23,21.61,39.20
+External,stellar_paper_tonsil,STELLAR tonsil,All labels,Separate Barrett reference,173968,,pooled cells,86.61,88.87,70.14,67.51,63.75,64.54,48.19,57.70
 External,schurch_crc_native,Schürch colorectal cancer,All labels,Held-out patient,258385,,equal patient,48.15,54.02,37.29,65.96,64.28,65.42,49.15,61.03
 External,zhang_merfish_cortex,Zhang mouse motor cortex,All labels,Mouse 1 → mouse 2,117945,,pooled cells,87.47,89.80,96.99,96.96,96.88,96.58,66.21,96.74
 External,immu_breas,IMMUcan breast,Eligible reference,Held-out patient,20662,,equal patient,76.40,78.43,86.72,85.04,84.22,84.70,72.55,87.99
