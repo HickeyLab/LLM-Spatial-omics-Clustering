@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T20:07:08.438923+00:00",
+  "created_utc": "2026-12-05T20:09:02.327573+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
@@ -117,7 +117,8 @@
       "native_export_pixels_per_display_inch": 260.26058631921825,
       "source_figure_png_sha256": "5f89b0cec2d239e3814a235e030f93978507fa7c24859941c5a567732cbc1779",
       "renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
-      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94"
+      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "4",
@@ -220,7 +221,8 @@
       "renderer": "figures/current_manuscript/render_figure_s1.py",
       "renderer_sha256": "5a865cd85ec62b7fb96e1836bbdf647607dbaf9fb32c62139c90e20502017ef6",
       "source_data": "figures/current_manuscript/figure_s1_confusion_counts.csv",
-      "source_data_sha256": "e365877101d1f22067d6c0ec9830d3cc954d98c6c08f2ea3c7cdf6d8535ae1f3"
+      "source_data_sha256": "e365877101d1f22067d6c0ec9830d3cc954d98c6c08f2ea3c7cdf6d8535ae1f3",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S2",
@@ -616,7 +618,8 @@
       "native_export_pixels_per_display_inch": 600.0,
       "source_figure_png_sha256": "f9de8594b97ea8b3c3e9b7abf4e89ee143c026ead4738790b31ec9a5f4517338",
       "renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
-      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94"
+      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S11",
