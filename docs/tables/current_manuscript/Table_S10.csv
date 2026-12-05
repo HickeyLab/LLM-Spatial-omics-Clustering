@@ -1,0 +1,17 @@
+Clustering method,Classifier,Input,Agreement (%),Macro-F1
+Leiden,Nearest centroid,Means for all 47 markers,62.78,0.4516
+Leiden,Nearest centroid,Means and positive fractions for all 47 markers,62.08,0.4529
+Leiden,Logistic regression,Means for all 47 markers,70.62,0.5171
+Leiden,Logistic regression,Means and positive fractions for all 47 markers,71.38,0.5172
+FlowSOM,Nearest centroid,Means for all 47 markers,40.62,0.2761
+FlowSOM,Nearest centroid,Means and positive fractions for all 47 markers,40.13,0.2813
+FlowSOM,Logistic regression,Means for all 47 markers,51.03,0.3290
+FlowSOM,Logistic regression,Means and positive fractions for all 47 markers,51.07,0.3275
+SpatialSort,Nearest centroid,Means for all 47 markers,37.38,0.1817
+SpatialSort,Nearest centroid,Means and positive fractions for all 47 markers,37.32,0.1814
+SpatialSort,Logistic regression,Means for all 47 markers,46.74,0.2260
+SpatialSort,Logistic regression,Means and positive fractions for all 47 markers,46.63,0.2234
+PIXIE,Nearest centroid,Means for all 47 markers,55.76,0.2906
+PIXIE,Nearest centroid,Means and positive fractions for all 47 markers,56.02,0.2937
+PIXIE,Logistic regression,Means for all 47 markers,56.66,0.2993
+PIXIE,Logistic regression,Means and positive fractions for all 47 markers,58.86,0.3049
