@@ -88,7 +88,7 @@ def draw_panel(fig, panel, data, title, maximum, ticks, formatter, labels, palet
              fontproperties=regular, ha="center", va="center")
     fig.text((panel_left + 0.06) / WIDTH_IN, (bottom + height / 2) / HEIGHT_IN,
              "Reference label", fontproperties=regular, ha="center", va="center", rotation=90)
-    fig.text(center / WIDTH_IN, 0.075 / HEIGHT_IN, "Model-assigned label",
+    fig.text(center / WIDTH_IN, 0.075 / HEIGHT_IN, "Predicted label",
              fontproperties=regular, ha="center", va="center")
     return ax, scale.ax, heatmap
 
