@@ -1,14 +1,14 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T02:46:38.857335+00:00",
-  "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
+  "created_utc": "2026-12-05T15:40:10.891992+00:00",
+  "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised \u2014 Leiden\u2013GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe",
   "source_saved_export": "Saved working manuscript DOCX after figure legend and caption formatting updates",
   "source_saved_export_time_local": "2026-12-04T21:45:20.764102-05:00 America/New_York",
   "figure_count": 16,
   "png_count": 19,
-  "numbering": "Working revised manuscript display labels. Figure 4 uses an A–B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
+  "numbering": "Working revised manuscript display labels. Figure 4 uses an A\u2013B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
   "strict_all_elements_600dpi_certification": false,
@@ -130,7 +130,7 @@
     },
     {
       "current_figure": "4",
-      "part": "A–B",
+      "part": "A\u2013B",
       "filename": "PNG/Figure_4.png",
       "sha256": "0bf9961a3df4ffa5ad018edf84bc45a5cbaae9331775d1035666edcb1d221893",
       "bytes": 1523937,
@@ -687,8 +687,8 @@
       "current_figure": "S15",
       "part": null,
       "filename": "PNG/Figure_S15.png",
-      "sha256": "34d45951eb55ff1426cc70f912d608cdcb497d247ea8cd920ab0f9c59953e23a",
-      "bytes": 185066,
+      "sha256": "2fd4de929ad9c7ec261923838b93b86b9044a054520ad93aa162b3d230290804",
+      "bytes": 188819,
       "dimensions_px": [
         3260,
         1400
@@ -704,13 +704,13 @@
         2048,
         880
       ],
-      "live_docx_image_sha256": "0cb9bbe403ad4d42e6ae0ceb6a23ef9c20ec73f45d6e6c78365172ec471cee8a",
+      "live_docx_image_sha256": "f3ec84091750dbff01bc16b60b3c9a3af03b5ebe362dc6473bbf8453c2331e21",
       "live_display_width_inches": 6.5,
       "live_display_height_inches": 2.792969160104987,
       "native_export_pixels_per_display_inch": 501.53846153846155,
       "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.0
+        "filter": "BOX",
+        "mae_0_255": 0.470541
       },
       "live_docx_crop_1_over_100000": {
         "l": 0,
@@ -718,7 +718,7 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7"
+      "source_manuscript_docx_sha256": "abeba7a4f5ddf4d0a0e31854d5b2b4a5a95d4eee46bfb916844a5f42ec43bc95"
     }
   ],
   "captions_sha256": "90c8e207aba103bb12f03148e93be69f2805649f1272c6f406e8ca1c24732ff9",
