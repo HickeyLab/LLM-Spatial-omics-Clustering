@@ -49,7 +49,7 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
         self.assertEqual(records['S7']['source_figure_id'], 'S7')
         self.assertEqual(records['S8']['source_figure_id'], 'S8')
         self.assertIn('Sensitivity to the number of nonempty Leiden clusters', records['S12']['caption'])
-        self.assertIn('Repeatability', records['S13']['caption'])
+        self.assertIn('Reference agreement across three annotation runs at K=300', records['S13']['caption'])
         self.assertIn('GARDEN benchmark and Dryad atlas reference labels', records['S11']['caption'])
         self.assertEqual(records['S11']['panels'], [])
         self.assertTrue((ROOT / records['S11']['source_data']).is_file())

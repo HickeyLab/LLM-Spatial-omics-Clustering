@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T19:01:45.979661+00:00",
+  "created_utc": "2026-12-05T19:27:46.890216+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
@@ -10,7 +10,7 @@
   "png_count": 20,
   "numbering": "Working revised manuscript display labels. Supplementary figures run from S1 to S13. Figure 4 uses an A–B image and a panel C image. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
-  "all_current_native_pngs_bound_to_saved_live_content": true,
+  "all_current_native_pngs_bound_to_saved_live_content": false,
   "strict_all_elements_600dpi_certification": false,
   "known_source_limits": [
     {
@@ -531,8 +531,8 @@
       "current_figure": "S7",
       "part": null,
       "filename": "PNG/Figure_S7.png",
-      "sha256": "4e0740101ca5c2e19212ede3fdfe9a3d534b7691a0abf7c3ab2e12977a36447a",
-      "bytes": 296520,
+      "sha256": "3664dbe6dde895cd13093032cd38d1db4e7bbd6ee9c64a89250d6e6c322fcf7d",
+      "bytes": 297264,
       "dimensions_px": [
         3900,
         2837
@@ -543,26 +543,11 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_native_resolution_placement_artwork",
-      "live_docx_image_dimensions_px": [
-        2048,
-        1490
-      ],
-      "live_docx_image_sha256": "27beac34c4510441667364f4d4791031d8d8b7c7948ef16082c6907b5f41b7c0",
+      "source": "native_resolution_terminology_revision",
       "live_display_width_inches": 5.930001093613298,
       "live_display_height_inches": 4.313695319335083,
       "native_export_pixels_per_display_inch": 657.6727286273791,
-      "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.0
-      },
-      "live_docx_crop_1_over_100000": {
-        "l": 0,
-        "t": 7,
-        "r": 0,
-        "b": 7
-      },
-      "source_manuscript_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe"
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S8",
@@ -683,8 +668,8 @@
       "current_figure": "S11",
       "part": null,
       "filename": "PNG/Figure_S11.png",
-      "sha256": "1f2524c1eb1f70a9c84d6c5b6ab2b5ced536eba87424b4a86ea81c5d85490d0e",
-      "bytes": 117433,
+      "sha256": "94d6bc19a963f751f37f488c5ac3d48b863e891835db21995061565c25d00e8c",
+      "bytes": 119705,
       "dimensions_px": [
         3414,
         1440
@@ -695,30 +680,15 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_native_resolution_placement_artwork",
-      "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe",
-      "live_docx_image_sha256": "da218de19906ab8d0ac9f24550008f4ccad7d44a1d8a80e6a2f0b13e8b14a81f",
-      "live_docx_image_dimensions_px": [
-        2048,
-        864
-      ],
+      "source": "native_resolution_terminology_revision",
       "live_display_width_inches": 5.69,
       "live_display_height_inches": 2.3979286964129485,
       "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "BOX",
-        "mae_0_255": 0.26429352936921297
-      },
-      "live_docx_crop_1_over_100000": {
-        "l": 0,
-        "t": 0,
-        "r": 0,
-        "b": 0
-      },
       "source_data": "figures/current_manuscript/figure_s11_reference_agreement.csv",
       "source_data_sha256": "5615edd66da79a4b6a05c35baa02c2d2c321544e85d2e783473b8359aa7276c8",
       "renderer": "figures/current_manuscript/render_figure_s11.py",
-      "renderer_sha256": "e2f0c27aa6ef896d9d2f52871a72eb3bb40864ba13068f7b2ad143819b04582e"
+      "renderer_sha256": "6e75107a9af9e47f71bb6b40fa88234a71def3100a43405a9d37e7d0d71415c5",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S12",
@@ -795,7 +765,7 @@
       "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe"
     }
   ],
-  "captions_sha256": "e22d1264b8f431d738f55b45331130a1a71eaee33fddeec8f417ff1e77a7a5cb",
+  "captions_sha256": "07532351c871808487831c1b2ed131aca255e217d8a41ea6be76c4f9eed642e0",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -813,7 +783,7 @@
       "saved_manuscript_caption_page": 19
     }
   },
-  "caption_source_note": "The affected captions and artwork placements were verified against the saved working manuscript after the map styling update.",
+  "caption_source_note": "The public captions combine the source export with accepted manuscript terminology and verified public map descriptions. The recorded DOCX checksum identifies the source export before the terminology revisions.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,

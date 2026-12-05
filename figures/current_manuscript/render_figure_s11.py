@@ -83,7 +83,7 @@ def render(scores, font_dir):
         draw.line((x, plot_bottom, x, plot_bottom + 19), fill=RULE, width=4)
         draw.text((x, plot_bottom + 51), str(tick), fill=INK, font=regular, anchor="mm")
     draw.line((plot_left, plot_bottom, plot_right, plot_bottom), fill=RULE, width=4)
-    draw.text(((plot_left + plot_right) // 2, plot_bottom + 125), "Reference agreement (%)",
+    draw.text(((plot_left + plot_right) // 2, plot_bottom + 125), "Agreement between reference labels (%)",
               fill=INK, font=regular, anchor="mm")
     draw.text((table_left + 26, 88), "Donor", fill=INK, font=regular, anchor="lm")
     draw.text((count_right, 88), "Cell pairs", fill=INK, font=regular, anchor="rm")
