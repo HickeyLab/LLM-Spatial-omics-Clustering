@@ -17,7 +17,6 @@ BASELINE_REF = "d5f0ab33623fb79b9106555dc406117a17fe6e2e"
 TYPOGRAPHY_SOURCE_REF = "1d79d5206b2886e266efc675176710122a3823de"
 TYPOGRAPHY_SOURCE_A_B_SHA256 = "8d34173b5002e18323b1de09b6129e2dad655231e8e49b358358167f6806b642"
 TYPOGRAPHY_SOURCE_C_SHA256 = "9ce743754cca5274fc26c5c53bba631fe6f9ddc9bc0bb7bd3806769aef321167"
-FIGURE_4_SHA256 = "bee39278642ef48ab159acc6b0ab8f503349a9ae4d2ede3bb712930818c75574"
 CONTINUATION_SHA256 = "c10a0f8cb28aac1310acca3afc30c66609f6a312c9a972c5ffa251753b14b683"
 WIDTH, HEIGHT = 3810, 3472
 DPI = 599.9988, 599.9988
@@ -204,14 +203,6 @@ def relabel_map(baseline, font_dir):
     return result
 
 
-def supplementary_bars(baseline):
-    crop_top = 684
-    bars = baseline.crop((0, crop_top, WIDTH, 1570))
-    draw = ImageDraw.Draw(bars)
-    draw.rectangle((280, 713 - crop_top, 322, 754 - crop_top), fill="white")
-    return bars
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scores", type=Path, default=PACKAGE / "Figure_4_benchmark_scores.csv")
@@ -219,10 +210,9 @@ def main():
     parser.add_argument("--font-dir", type=Path, default=Path("/System/Library/Fonts/Supplemental"))
     args = parser.parse_args()
     hubmap, external = score_rows(args.scores)
-    original = baseline_image("Figure_4.png", FIGURE_4_SHA256)
     workflow_image = baseline_image("Figure_4.png", TYPOGRAPHY_SOURCE_A_B_SHA256, TYPOGRAPHY_SOURCE_REF)
     map_image = baseline_image("Figure_4_Continuation.png", TYPOGRAPHY_SOURCE_C_SHA256, TYPOGRAPHY_SOURCE_REF)
-    if original.size != (WIDTH, HEIGHT) or map_image.size != (WIDTH, MAP_HEIGHT):
+    if workflow_image.size != (WIDTH, HEIGHT) or map_image.size != (WIDTH, MAP_HEIGHT):
         raise ValueError("Unexpected dimensions for existing Figure 4 artwork.")
 
     typography.FONT_DIR = args.font_dir
@@ -239,7 +229,6 @@ def main():
         "Figure_4_Continuation.png": continuation,
         "Figure_4_Complete.png": combined,
         "Figure_4B.png": figure.crop((0, WORKFLOW_BOTTOM, WIDTH, HEIGHT)),
-        "Figure_S16.png": supplementary_bars(original),
     }
     for filename, image in outputs.items():
         image.save(args.output / filename, dpi=DPI, optimize=True)
