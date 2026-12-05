@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-05",
-  "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81",
+  "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "The display index records artwork hashes and captions for the renumbered working manuscript. Earlier replay links preserve stable source identifiers.",
@@ -42,12 +42,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_2.png",
-          "sha256": "8e9ef936936685d369365482f8578498796a2bb111a0b91f901f8dd004900d64",
+          "sha256": "d083dae87f304c81be95245a64814415ed0bc938c468ca766d3f26ab341ae3cd",
           "part": null
         }
       ],
-      "caption": "Figure 2. Benchmarking unsupervised clustering against reference labels. (A) Workflow from CODEX images and cell features to clustering and reference-majority labeling. (B) Shared-23 reference counts across B004. (C) Reference-labeled cell centroids in B004-A-404 (mid-jejunum). (D) The original UMAP embedding colored by reference or global cluster-majority label, with the original inset window. Cell-type colors in panels C and D match the bars in panel B. (E,G) Cell-count-weighted F1 and cluster purity using reference-majority labels assigned separately within each region. Points identify regions. Boxes show medians and interquartile ranges, with 1.5-interquartile-range whiskers. (F,H) Cell-type F1 and recall using one global reference-majority label per cluster, with reference-cell counts at right. Panels B–H represent the 203,220 eligible B004 cells and 23 shared labels. Majority-label ties are resolved alphabetically. The eight regions are within-donor observations. The original 28-label conditional comparisons are reported in Table S9.",
-      "native_notebook": "notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb"
+      "caption": "Figure 2. Benchmarking unsupervised clustering against reference labels. (A) Workflow from CODEX images and cell features to clustering and reference-majority labeling. (B) Shared-23 reference counts across B004. (C) Reference-labeled cell centroids in B004-A-404 (mid-jejunum). Scale bar, 1 mm. (D) The original UMAP embedding colored by reference or global cluster-majority label, with the original inset window. Cell-type colors in panels C and D match the bars in panel B. (E,G) Cell-count-weighted F1 and cluster purity using reference-majority labels assigned separately within each region. Points identify regions. Boxes show medians and interquartile ranges, with 1.5-interquartile-range whiskers. (F,H) Cell-type F1 and recall using one global reference-majority label per cluster, with reference-cell counts at right. Panels B–H represent the 203,220 eligible B004 cells and 23 shared labels. Majority-label ties are resolved alphabetically. The eight regions are within-donor observations. The original 28-label conditional comparisons are reported in Table S9.",
+      "native_notebook": "notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb",
+      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40"
     },
     "3": {
       "source_figure_id": "3",
@@ -61,15 +62,16 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "cc143b7c82598f572316bc7e9bca82aa06ea15e85348de2e328f2317ee59268d",
+          "sha256": "5f89b0cec2d239e3814a235e030f93978507fa7c24859941c5a567732cbc1779",
           "part": null
         }
       ],
-      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1 (0–1), averaged equally across the two original B004 test fields. Model predictions were mapped to the shared label set before evaluation. DeepSeek results in panels B–E are from the same rerun. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1 (0–1), averaged equally across the two original B004 test fields. Model predictions were mapped to the shared label set before evaluation. DeepSeek results in panels B–E are from the same rerun. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. The 1 mm scale bar applies to all five maps. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
       "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
       "deepseek_repeat_scores": "figures/current_manuscript/figure_3bc_deepseek_scores.csv",
-      "leiden_per_label_recall": "figures/current_manuscript/figure_3d_leiden_recall.csv"
+      "leiden_per_label_recall": "figures/current_manuscript/figure_3d_leiden_recall.csv",
+      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40"
     },
     "4": {
       "source_figure_id": null,
@@ -87,7 +89,7 @@
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "de06fdd093c646bb66c748e6ffcf9d621d1ed66669bb858ae4f5bd934fc0a032",
+          "sha256": "d11bfc6a2e427f61322a24a4c0b6746f7840424a20f3d4b86eba1b8883d4da0f",
           "part": "C",
           "alt_text": "Reference and Leiden–GPT-6.2 Astra maps use the same 18,868 cells evaluated in the B008 colon field. Astra matches 14,886 reference labels (78.90%)."
         }
@@ -95,9 +97,9 @@
       "caption": "Figure 4. Leiden–Astra reference agreement across HuBMAP donors and external cohorts. (A) CODEX workflow from cell-level feature extraction through Leiden clustering, Astra annotation, and cell-type mapping. The HuBMAP runs used means and positive fractions for all 47 markers. The OpenAI logo is a trademark of OpenAI. (B) Agreement for Leiden–Astra and six supervised classifiers across eight HuBMAP donors and 23 external cohorts. Astra annotated frozen Leiden clusters at maximum reasoning using marker summaries and allowed labels. HuBMAP scores use reference labels mapped to the shared 23-label vocabulary and frozen K=300 Leiden partitions, with equal field weighting within each donor (2,046,305 cells evaluated across 64 fields). Supervised scores for B004 use four labeled B005 training fields. The seven-donor averages exclude B004 and cover the held-out donors whose classifiers trained on four labeled B004 fields. The external block uses 961,353 eligible query cells and the cohort-specific protocols in Table S8. Mean Astra agreement across equally weighted external cohorts was 69.13%. Four of 14 additional candidates met a 70% reference-agreement cutoff in a screening run. For Barrett’s esophagus and tonsil, classifiers used the released marker values and the other specimen as the labeled reference. Predictions were limited to the nine shared labels and scored on all query cells. The cluster-majority upper bound gives the highest agreement with one reference label per frozen Leiden cluster. Within each row, the scores and bound use the same cells, reference labels and scoring weights. (C) The reference and Leiden–Astra maps show the same 18,868 cells in a colon field from donor B008 using the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. Astra matched the reference for 14,886 cells (78.90%). The field was originally selected for visual similarity between the reference map and an earlier model-assigned map. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "3434eff04ea2865e7c72e247e448acbdc7c59282ca08946c4c400574fea67398"
+        "sha256": "1263841bfa6aa60b701a24fb965e99aff0ff26ba922d53b15cf546c0393533f1"
       },
-      "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81",
+      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
       "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv"
     },
     "S1": {
@@ -166,13 +168,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "4b4eede274b2fbbf43d0bb61bf8f67019b19081cc50af9c9db771f12f4448144",
+          "sha256": "52250c14e4f84d2e3aa380f6dc9047961d2d8c9a1f4d4b1651688d23b0bedaa0",
           "part": null
         }
       ],
       "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented cells use cluster-majority labels calculated separately for each condition from its shared-23 eligible directed 15-unit matches. Light gray shows the other cells, including unmatched and ineligible segmented objects. The large maps show the same crop at a common scale. Boxes on the full-field HuBMAP reference maps indicate the cropped area. The scale bar represents 2,000 source-coordinate units.",
       "native_notebook": "notebooks/final_figures/figure_s02_spatial_celltypes.ipynb",
-      "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81"
+      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40"
     },
     "S5": {
       "source_figure_id": "S3",
@@ -286,11 +288,12 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "337c4f960d3350d1a2bf24c5e37b9aa48b6ade150912ef390e9dce7996cd27c6",
+          "sha256": "f9de8594b97ea8b3c3e9b7abf4e89ee143c026ead4738790b31ec9a5f4517338",
           "part": null
         }
       ],
-      "caption": "Figure S10. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show eight anatomical sites, and columns show donors. Colors show the shared 23 reference labels for 2,046,305 cells. The remaining 111,850 cells are shown in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm."
+      "caption": "Figure S10. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show eight anatomical sites, and columns show donors. Colors show the shared 23 reference labels for 2,046,305 cells. The remaining 111,850 cells are shown in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm.",
+      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40"
     },
     "S11": {
       "source_figure_id": null,
