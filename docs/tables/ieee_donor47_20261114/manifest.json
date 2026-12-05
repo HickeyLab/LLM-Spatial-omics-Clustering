@@ -196,70 +196,6 @@
         }
       }
     },
-    "S14a": {
-      "caption_label": "TABLE S14a",
-      "caption_title": "FROZEN DONOR CLUSTERING",
-      "rows_including_header": 9,
-      "columns": 7,
-      "cell_order_sha256": "6d1d8c36510bb4bcf528043d06bf6d06b1919f447336ed897b530e4685875aa3",
-      "sources": {
-        "clustering_donor_metrics.csv": "81f117a34d6d8356c4f6dc7ce4040f052bdd6df16ab98f7cbffd5d7dab72a5ab",
-        "clustering_pooled_metrics.csv": "c284bd9ed6922b6faff1d8ca17f1c5d6937ded7df6272ff6f2ef8a817af8f435"
-      },
-      "render": {
-        "width_inches": 6.5,
-        "height_inches": 3.988888888888889,
-        "font_points": 10,
-        "font_file_basename": "Times New Roman.ttf",
-        "caption_font_points": 11,
-        "caption_bold": true,
-        "horizontal_rules": 3,
-        "vertical_rules": 0,
-        "interior_body_rules": 0
-      },
-      "files": {
-        "S14a.html": {
-          "sha256": "0acde18bdcef458f78a772f9a860803e1b097671e103a0093c5f8d001406c169",
-          "bytes": 23347
-        },
-        "S14a.standalone.html": {
-          "sha256": "f82f38ede9b5e661f4188fd948e04881c964547712c133f069066bfd42bc5af6",
-          "bytes": 23409
-        },
-        "S14a.tsv": {
-          "sha256": "4b8d6c15a6ff319e5d2220041fd0853390a85a4f974e4597e1a98736546e61a1",
-          "bytes": 417
-        },
-        "S14a.tex": {
-          "sha256": "c067ff33b701f52d998925e5bd42b6ebf8ddad4bfdae5c05a39d74da6b1ec837",
-          "bytes": 1801
-        },
-        "S14a.pdf": {
-          "sha256": "23d2ef790a4ea86575cad90f1e887f6a0389f187b39df9edd616b5c081875290",
-          "bytes": 56294
-        },
-        "S14a.png": {
-          "sha256": "829d2cb5d6325692bcbe1a1530630b63c51883681558a40a5884d3bbbbb28e78",
-          "bytes": 638034
-        },
-        "S14a.svg": {
-          "sha256": "d226f3a905789d2529305ee81a4f62489d8b6cf68ffebab18bd00a0a3c97f077",
-          "bytes": 24724
-        },
-        "S14a.tiff": {
-          "sha256": "1a99e63c127f3286e12d6ee34c007d5e97bbaef0c552fa334b4dc1a031790e1a",
-          "bytes": 638114
-        },
-        "S14a_preview.png": {
-          "sha256": "fb9e849f4477dde2ffe780b99b3cd5dd7e59e77536e58f3cd1bccce64dabd31f",
-          "bytes": 120208
-        },
-        "Table_S14a.csv": {
-          "sha256": "08c9b55dd64edc34a4eb4df048e8fd7fea01785e436a24558e286b84aa8ff78f",
-          "bytes": 433
-        }
-      }
-    },
     "S14b": {
       "caption_label": "TABLE S14b",
       "caption_title": "SPATIALSORT SEED SENSITIVITY",
@@ -452,16 +388,16 @@
   },
   "combined_files": {
     "all_tables.html": {
-      "sha256": "6053dd1425577081a6de3ce828a91ec4ff38cad18c7b5f6c2ebfdc4db1c74c64",
-      "bytes": 246448
+      "sha256": "975c03aa6098949821dea5aee8aeb2b4b8b86fbc1dc6a04f9cde9ff7b3df6c87",
+      "bytes": 223128
     },
     "all_tables_paginated.html": {
-      "sha256": "89fd9f9d1d1df3f749e4533e1b02cb656496809aee646dda5c6ce5cdb2dee4e1",
-      "bytes": 246826
+      "sha256": "27110006acd5c1f374b543ffcf8c3ee7a3b78eb1efae27e5c6035c85b9b96892",
+      "bytes": 223443
     },
     "paste_order.json": {
-      "sha256": "bd731b277e54de110f093f89618b9f347335ae6b4f804dff471fdf95615a95e1",
-      "bytes": 581
+      "sha256": "9deec7cff5a0e6b8329421065e43773e883acb6c41e989882538d8b703dc4eac",
+      "bytes": 557
     }
   }
 }

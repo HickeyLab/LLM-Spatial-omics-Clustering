@@ -12,7 +12,6 @@ Table S7 is supplied as two companion files. The [table crosswalk](../configs/su
 | S9 | Five Opus 5.5 controls and two Astra–Leiden controls scored against the shared 23 labels | [Table_S9.csv](tables/current_manuscript/Table_S9.csv) |
 | S10 | Conventional B004 annotation classifiers | [Table_S10.csv](tables/ieee_reviewer47_20261119/Table_S10.csv) |
 | S11 | K100/K200 post-clustering coarsening | [Table_S11.csv](tables/ieee_reviewer47_20261119/Table_S11.csv) |
-| S14a | Frozen cross-donor clustering | [Table_S14a.csv](tables/ieee_donor47_20261116/Table_S14a.csv) |
 | S16 | Protocols for the 23 external cohorts in Figure 4B | [Table S16](../figures/current_manuscript/external_benchmark/Table_S16.csv) |
 
 Table S6a reports paired reference agreement and gives the two B004 test fields equal weight. The [earlier table notes](tables/ieee_reviewer47_20261119/source_tables.json) describe the archived export.
@@ -23,4 +22,4 @@ S7 contains all six method pairs for weighted F1 and cluster purity, with Holm c
 
 Earlier versions of S2B, S6b and S6c are available in the [IEEE archive](tables/ieee/manifest.json) and [November 11 reviewer table snapshot](tables/ieee_reviewer47_20261111/manifest.json). Earlier studies and their reconstruction entry points are available in the [checksum archive](../data/historical/publication_before_primary47_20261109/index.json).
 
-The [B004 and methods archive](tables/ieee_reviewer47_20261119/README.md) and [B005/B006 archive](tables/ieee_donor47_20261116/manifest.json) retain the earlier editable tables and previews.
+The [B004 and methods archive](tables/ieee_reviewer47_20261119/README.md) and [B005/B006 archive](tables/ieee_donor47_20261116/manifest.json) retain the earlier editable tables and previews, including [the SpatialSort random-seed comparison (S14b)](tables/ieee_donor47_20261116/Table_S14b.csv).

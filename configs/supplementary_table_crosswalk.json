@@ -1,6 +1,6 @@
 {
   "schema": "manuscript.current_supplementary_table_crosswalk.v2",
-  "updated_date": "2026-12-04",
+  "updated_date": "2026-12-05",
   "policy": "Current supplementary tables and the two file-only S7 companions are listed by source path and SHA-256. Source Data records tables moved out of the manuscript. Earlier versions remain in their frozen banks and release snapshots.",
   "archive_crosswalk": "data/historical/annotation47_pre_scoring_20261110/configs/supplementary_table_crosswalk.json",
   "tables": [
@@ -57,12 +57,6 @@
       "filename": "Table_S11.csv",
       "path": "docs/tables/ieee_reviewer47_20261119/Table_S11.csv",
       "sha256": "8740ef50325c13ce69de7dab7bc28fc7b445b7db9395ea26c0568ce13f0a5c66"
-    },
-    {
-      "current_label": "S14a",
-      "filename": "Table_S14a.csv",
-      "path": "docs/tables/ieee_donor47_20261116/Table_S14a.csv",
-      "sha256": "2fc8d91fd27db7913837ad851b05a1bdbfecbff5c6b60d28b3c2a4da8d203bd4"
     }
   ],
   "native_table_sources": [

@@ -87,45 +87,40 @@ def table_specs(scores):
 
 
 def clustering_table_specs(scores):
-    output={}
-    def add(key,title,rows,weights,numeric,note,sources):
-        if any(len(row)!=len(rows[0]) for row in rows) or len(weights)!=len(rows[0]):raise ValueError('Table shape differs')
-        output[key]={'title':title,'rows':rows,'weights':weights,'numeric':numeric,'note':note,'sources':sources}
-    clust=scores.table('clustering_donor_metrics.csv')
-    if 'evaluation' in clust:clust=donor.evaluation(clust,donor.PRIMARY)
-    counts=scores.table('clustering_pooled_metrics.csv')
-    counts=counts[counts.evaluation.eq(donor.PRIMARY)&counts.aggregation.eq('pooled_descriptive')]
-    rows=[['Donor','Clustering method','Cells','Clusters','Purity','ARI','NMI']]
-    for d in donor.DONORS:
-        for method,label in zip(donor.METHODS,donor.METHOD_LABELS):
-            row=unique_row(clust,donor=d,method=method)
-            whole=unique_row(counts,donor=d,method=method)
-            if int(row.n_cells)!=int(whole.n_cells):raise ValueError('Whole-donor clustering count differs')
-            rows.append([d,label,count(row,'n_cells'),count(whole,'occupied_clusters','n_clusters'),
-                number(row.purity),number(row.ari),number(row.nmi)])
-    add('S14a','Frozen donor clustering',rows,[11,19,15,13,14,14,14],[2,3,4,5,6],
-        'Partitions use frozen method-specific inputs, and annotation profiles contain all 47 protein markers. '
-        'Clustering is evaluated against the original 28-label reference, including Noise. Purity, adjusted Rand index and '
-        'normalized mutual information average the eight regions equally. Cell and nonempty-cluster counts cover the whole donor. '
-        'SpatialSort seed 42 is primary, with 50 sweeps and five DMH iterations per sweep in each donor chain.',
-        ['clustering_donor_metrics.csv','clustering_pooled_metrics.csv'])
-    if scores.has('spatialsort_seed_sensitivity.csv'):
-        seed=donor.seed_comparison(scores)
-        rows=[['Donor','Cells','Seed 42 clusters','Seed 43 clusters','Partition ARI']]
-        for d in donor.DONORS:
-            row=unique_row(seed,donor=d)
-            rows.append([d,count(row,'n_cells'),count(row,'seed42_clusters'),count(row,'seed43_clusters'),number(row.partition_ari)])
-        add('S14b','SpatialSort comparison across random seeds',rows,[14,20,22,22,22],[1,2,3,4],
-            'Both seeds use the same donor cells, 47-marker source and computational budget of 50 sweeps with five DMH iterations per sweep. '
-            'Partition ARI compares the two sets of cluster assignments across all common donor cells. Seed 43 is used only to compare '
-            'clustering results across random seeds, without additional annotation calls or reference-guided seed selection.',
-            ['spatialsort_seed_sensitivity.csv'])
-    return output
+    if not scores.has('spatialsort_seed_sensitivity.csv'):
+        return {}
+
+    seed = donor.seed_comparison(scores)
+    rows = [['Donor', 'Cells', 'Seed 42 clusters', 'Seed 43 clusters', 'Partition ARI']]
+    for donor_id in donor.DONORS:
+        row = unique_row(seed, donor=donor_id)
+        rows.append([
+            donor_id,
+            count(row, 'n_cells'),
+            count(row, 'seed42_clusters'),
+            count(row, 'seed43_clusters'),
+            number(row.partition_ari),
+        ])
+    return {
+        'S14b': {
+            'title': 'SpatialSort comparison across random seeds',
+            'rows': rows,
+            'weights': [14, 20, 22, 22, 22],
+            'numeric': [1, 2, 3, 4],
+            'note': (
+                'Both seeds use the same donor cells, 47-marker source and computational budget of 50 sweeps '
+                'with five DMH iterations per sweep. Partition ARI compares the two sets of cluster assignments '
+                'across all common donor cells. Seed 43 is used only to compare clustering results across random '
+                'seeds, without additional annotation calls or reference-guided seed selection.'
+            ),
+            'sources': ['spatialsort_seed_sensitivity.csv'],
+        }
+    }
 
 
 def render(scores,output,selected=None):
     output=Path(output);output.mkdir(parents=True,exist_ok=True)
-    if selected is not None and set(selected).issubset({'S14a','S14b'}):
+    if selected is not None and set(selected).issubset({'S14b'}):
         specs=clustering_table_specs(scores)
     else:
         if scores.scope!='annotation':raise ValueError('Annotation tables cannot use clustering-only admission')
@@ -303,7 +298,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--data',type=Path,default=donor.DATA)
     p.add_argument('--output',type=Path,default=ROOT/'docs/tables/ieee_donor47_20261116')
     p.add_argument('--tables',nargs='+')
-    a=p.parse_args();scope='clustering' if a.tables and set(a.tables).issubset({'S14a','S14b'}) else 'annotation'
+    a=p.parse_args();scope='clustering' if a.tables and set(a.tables).issubset({'S14b'}) else 'annotation'
     print(json.dumps({'tables':list(render(donor.Scores(a.data,scope=scope),a.output,a.tables)['tables'])}))
 
 
