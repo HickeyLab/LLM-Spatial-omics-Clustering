@@ -1,4 +1,4 @@
-Clustering method,Clusters that contained cells,Purity,ARI,NMI
+Clustering method,Clusters that contained cells,Cluster purity,ARI,NMI
 Leiden,100,0.7224,0.2854,0.5369
 Leiden,200,0.7432,0.2356,0.5210
 Leiden,300,0.7535,0.1503,0.5069

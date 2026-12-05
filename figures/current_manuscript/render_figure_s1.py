@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the shared-23 Leiden–Opus 5.5 confusion matrices for Figure S1."""
+"""Render the 23-label Leiden–Opus 5.5 confusion matrices for Figure S1."""
 
 import argparse
 import csv
@@ -62,7 +62,7 @@ def draw_panel(fig, panel, data, title, maximum, ticks, formatter, labels, palet
     ax.set_yticks(range(len(labels)), labels, fontproperties=regular)
     ax.set_xticks(
         range(data.shape[1]),
-        [*labels, "Outside shared vocabulary"],
+        [*labels, "Outside vocabulary"],
         fontproperties=regular,
         rotation=90,
         ha="right",

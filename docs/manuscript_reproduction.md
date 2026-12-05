@@ -28,7 +28,7 @@ python3.12 -B scripts/replay_completed_reviewer47.py \
 
 Use a fresh output path. The replay checks the immutable manifests, re-parses the saved visible answers and recomputes scores for the 69 base conditions and two Astra extensions. It writes the completed counts and verification to `verification.json` and the November 11 replay to `original_snapshot/`. The [complete score table](../data/frozen/astra_prompt_controls_results_20261115/set_metrics.csv) and [seven matched contrasts](../data/frozen/astra_prompt_controls_results_20261115/control_contrasts.csv) record the expected values. The replay uses saved inputs and requires no local H5AD or API key.
 
-The replay above scores the original 28-label benchmark. [Current Table S5](tables/current_manuscript/Table_S5.csv) reports the same seven archived prompt controls after projection to the shared 23 labels, with equal weight for the two B004 test fields and 62,369 cells evaluated under those labels.
+The replay above scores the original benchmark under the 28-label vocabulary. [Current Table S5](tables/current_manuscript/Table_S5.csv) reports the same seven archived prompt controls after mapping to the 23-label vocabulary, with equal weight for the two B004 test fields and 62,369 cells evaluated under those labels. The changed-prediction column counts clusters whose assignments differ after mapping, treating assignments outside the vocabulary as one group.
 
 To refit the 16 frozen-development logistic calibrators and compare calibration and risk-coverage hashes, use the [November 11 replay](revision/reviewer47_publication_replay.md) with `--recompute-calibration`. Those summaries use the 32 primary B004 sets, which were complete in that snapshot.
 
@@ -57,7 +57,7 @@ python3.12 scripts/render_publication_figures.py --figures 2 3 4 S4 S5 S6 S7 S10
 python3.12 scripts/verify_publication_figures.py --figures 2 3 4 S4 S5 S6 S7 S10 S11
 ```
 
-The renderer checks input hashes before producing 600 dpi PNG/TIFF and editable SVG/native PDF exports. In the legacy exports, panels 2E–H and S7A use the original 28-label vocabulary, including Noise, and S6D uses the original non-Noise labels. The Figure 2 scoring bundle contains the numerical replay for the current file-only Table S9. [Figure 2 scoring bundle](../data/frozen/figure2_native28_20261119/README.md)
+The renderer checks input hashes before producing 600 dpi PNG/TIFF and editable SVG/native PDF exports. In the legacy exports, panels 2E–H and S7A use the 28-label vocabulary, including Noise, and S6D uses the original non-Noise labels. The Figure 2 scoring bundle contains the numerical replay for the current file-only Table S9. [Figure 2 scoring bundle](../data/frozen/figure2_native28_20261119/README.md)
 
 To synchronize verified changed exports into manuscript artwork and notebook previews, use:
 
