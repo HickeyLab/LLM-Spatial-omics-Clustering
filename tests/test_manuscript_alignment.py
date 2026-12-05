@@ -102,12 +102,12 @@ class ManuscriptAlignmentTests(unittest.TestCase):
         crosswalk = json.loads((ROOT / 'configs/supplementary_table_crosswalk.json').read_text())['tables']
         self.assertEqual(len({e['path'] for e in crosswalk}), len(crosswalk))
         labels = {e['filename']: e['current_label'] for e in crosswalk}
-        displayed = {'S1', 'S2A', 'S6a', 'S6d', 'S9', 'S10', 'S11'}
-        self.assertEqual(set(labels.values()), displayed | {'S7'})
+        displayed = {f'S{i}' for i in range(1, 9)}
+        self.assertEqual(set(labels.values()), displayed | {'S9'})
         for label in displayed:
             self.assertEqual(labels[f'Table_{label}.csv'], label)
-        self.assertEqual(labels['conditional_comparisons.csv'], 'S7')
-        self.assertEqual(labels['paired_regional_observations.csv'], 'S7')
+        self.assertEqual(labels['conditional_comparisons.csv'], 'S9')
+        self.assertEqual(labels['paired_regional_observations.csv'], 'S9')
         self.assertNotIn('S3a_regional_metrics.csv', labels)
         self.assertNotIn('Table_S4h_calibration.csv', labels)
         self.assertNotIn('Table_S7b.csv', labels)
@@ -126,7 +126,7 @@ class ManuscriptAlignmentTests(unittest.TestCase):
         self.assertEqual(membership['CDX2'][2:4], ['Included','Included'])
         self.assertEqual(membership['Total selected inputs'][2:4], ['47','47'])
         sources=json.loads((ROOT/'configs/supplementary_table_crosswalk.json').read_text())['native_table_sources']
-        self.assertEqual({v['current_label'] for v in sources}, {'S1','S2A'})
+        self.assertEqual({v['current_label'] for v in sources}, {'S1','S2'})
         for source in sources:
             tables=json.loads((ROOT/source['path']).read_text())['tables']
             self.assertIn(source['table_label_selector'], {v['label'] for v in tables})

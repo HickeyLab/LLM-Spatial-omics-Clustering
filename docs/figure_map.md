@@ -1,6 +1,6 @@
 # Working revised manuscript figure map
 
-The saved working revision contains 16 figures in 19 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
+The saved working revision contains four main figures and twelve supplementary figures, S1–S12, in 19 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
 
@@ -24,9 +24,9 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S6. Reference cell types and clustering performance | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S6.png) | [figure_s04_reference_and_clustering_diagnostics.ipynb](../notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb) |
 | S7. Reference-agreement decomposition | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S7.png) | [figure_s07_agreement_decomposition.ipynb](../notebooks/final_figures/figure_s07_agreement_decomposition.ipynb) |
 | S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [figure_s08_marker_representation_controls.ipynb](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb) |
-| S10. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
-| S11. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
-| S14. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S14.png) | — |
-| S15. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S15.png) | — |
+| S9. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | — |
+| S10. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
+| S11. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
+| S12. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | — |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.

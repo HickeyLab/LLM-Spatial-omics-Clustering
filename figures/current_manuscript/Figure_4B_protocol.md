@@ -1,6 +1,6 @@
 # Figure 4B HuBMAP benchmark
 
-Figures 4B and S16 show GPT-6 Astra reference agreement across eight HuBMAP donors using 300 frozen Leiden clusters per donor and the HuBMAP reference mapped to the shared 23-label vocabulary. B004 was the development donor. The 42 request groups used archived marker means, positive fractions, prompts, allowed labels, and cluster assignments. The run used maximum reasoning through the native OpenAI Batch API and returned one accepted label for each of the 2,400 clusters. The [combined benchmark record](Figure_4_benchmark.md) describes the supervised comparisons.
+Figure 4B shows GPT-6 Astra reference agreement across eight HuBMAP donors using 300 frozen Leiden clusters per donor and the HuBMAP reference mapped to the shared 23-label vocabulary. B004 was the development donor. The 42 request groups used archived marker means, positive fractions, prompts, allowed labels, and cluster assignments. The run used maximum reasoning through the native OpenAI Batch API and returned one accepted label for each of the 2,400 clusters. The [combined benchmark record](Figure_4_benchmark.md) describes the supervised comparisons.
 
 The Astra run allowed up to 128,000 output tokens per request. All 42 responses passed validation, and the longest used 36,707 output tokens.
 
