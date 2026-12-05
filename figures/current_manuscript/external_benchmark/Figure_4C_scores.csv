@@ -1,4 +1,4 @@
-Cohort key,Cohort,Eligible cells,Weighting,Leiden–GPT-6 Astra,Cluster-majority upper bound,STELLAR,XGBoost,Linear SVM,Random forest,AdaBoost,Seurat
+Cohort key,Cohort,Cells evaluated,Weighting,Leiden–GPT-6 Astra,Cluster-majority upper bound,STELLAR,XGBoost,Linear SVM,Random forest,AdaBoost,Seurat
 greenbaum_decidua_first,"Greenbaum decidua, first trimester",29997,equal donor,46.20,56.74,73.46,79.08,72.12,78.75,46.80,73.66
 greenbaum_decidua_second,"Greenbaum decidua, second trimester",29991,equal donor,52.50,63.96,79.71,82.67,77.13,82.29,53.63,77.41
 bandyopadhyay_normal_marrow,Bandyopadhyay normal marrow,30000,equal donor,53.72,72.33,82.95,83.11,80.46,80.68,46.79,81.19

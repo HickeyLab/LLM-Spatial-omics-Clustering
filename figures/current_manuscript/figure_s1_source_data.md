@@ -1,10 +1,10 @@
 # Figure S1 source data
 
-The two confusion matrices use the archived Leiden–Opus 5.5 assignments based on marker means and positive fractions. They pool 62,369 reference-eligible cells from the transverse colon and mid-jejunum test regions of B004. Both matrices use the shared 23-label vocabulary. Rows are reference labels, and columns are model-assigned labels. The final column groups assignments outside the shared vocabulary. Shared labels are ordered by decreasing pooled label-specific F1, with alphabetical ties.
+The two confusion matrices use the archived Leiden–Opus 5.5 assignments based on marker means and positive fractions. Both matrices pool the 62,369 cells evaluated under the shared 23-label vocabulary in the transverse colon and mid-jejunum test regions of B004. Rows are reference labels, and columns are model-assigned labels. The final column groups assignments outside the shared vocabulary. Shared labels are ordered by decreasing pooled label-specific F1, with alphabetical ties.
 
 - [Panel A counts](figure_s1_confusion_counts.csv) gives the number of cells for each reference-label and model-assigned-label combination.
 - [Panel B row fractions](figure_s1_confusion_row_fractions.csv) divides each count by its row total. The CSV uses fractions on a 0–1 scale, and the figure shows percentages.
-- [Cluster-level agreement decomposition](figure_s1_agreement_components.csv) gives the former panel B data for all 300 Leiden clusters and 203,220 reference-eligible cells across all eight B004 regions. Rows are ordered by decreasing reference-majority fraction, with cluster ID breaking ties.
+- [Cluster-level agreement decomposition](figure_s1_agreement_components.csv) gives the former panel B data for all 300 Leiden clusters and 203,220 cells evaluated under the shared 23-label vocabulary across all eight B004 regions. Rows are ordered by decreasing reference-majority fraction, with cluster ID breaking ties.
 
 For each cluster, `reference_matches` counts cells whose assignment matched their reference label. `reference_majority_cells` counts cells with the most frequent reference label, with alphabetical ties. `gap_cells` is the reference-majority count minus the match count. `minority_reference_cells` is the eligible count minus the reference-majority count. The four fraction columns divide these counts by `eligible_cells`. Agreement, gap and minority fraction sum to 1.
 
