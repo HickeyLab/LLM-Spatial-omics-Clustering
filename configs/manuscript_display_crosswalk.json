@@ -61,11 +61,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "0db2b75fbe0f94109fef1e20a195635e284e80aabe289b5b8ad92c53040de8ae",
+          "sha256": "cc143b7c82598f572316bc7e9bca82aa06ea15e85348de2e328f2317ee59268d",
           "part": null
         }
       ],
-      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1, averaged equally across the two original B004 test fields. Model predictions were mapped to the shared label set before evaluation. DeepSeek results in panels B–E are from the same rerun. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation, created with BioRender.com. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1 (0–1), averaged equally across the two original B004 test fields. Model predictions were mapped to the shared label set before evaluation. DeepSeek results in panels B–E are from the same rerun. Absent-class F1 is zero. (D) Per-label recall for the Leiden predictions, pooling 62,369 cells across the two test fields. Labels are ordered by mean recall across the four models. (E) Shared-23 reference labels and the four models' Leiden assignments in B004-A-404 (mid-jejunum), the field shown in Figure 2C. Gray denotes assignments outside the shared vocabulary. Each model supplied one accepted prediction per cluster and input condition.",
       "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
       "deepseek_repeat_scores": "figures/current_manuscript/figure_3bc_deepseek_scores.csv",

@@ -8,6 +8,8 @@ Artwork uses regular 5.5 pt Arial for text including condition, model, method, a
 
 Figure_manifest.json records the caption-file checksum, each PNG checksum, and the match to its placement in the saved manuscript. When verified higher-resolution artwork is available, the package retains those original file bytes. The manifest identifies placements that use the exact embedded PNG. Figure_inventory.csv lists the files and dimensions.
 
+To reproduce the Figure 3C unit scale, extract PNG/Figure_3.png from commit cac950e under figures/current_manuscript and pass it to render_figure_3c_f1.py with an output path. The renderer preserves the other panels.
+
 Figure_4_benchmark_scores.csv contains the values for the HuBMAP and external heatmap blocks. Figure_4_benchmark.md links the score sources and describes the matched supervised comparisons.
 
 Figure S13 uses the donor counts and agreement percentages in figure_s13_reference_agreement.csv. The renderer takes that CSV and the output PNG path as arguments.
