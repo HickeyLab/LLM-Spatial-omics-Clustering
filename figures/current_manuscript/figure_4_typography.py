@@ -93,9 +93,9 @@ def workflow_labels():
 
 
 def map_labels():
-    labels=[Label((284,34,314,68),'C',align='left',title=True),Label((697,125,894,162),'Reference',title=True),Label((2153,125,2406,162),'Leiden–Astra',title=True),Label((3073,148,3245,199),'Cell type',align='left'),Label((422,1679,608,1730),'2,000 px',align='left',fixed=(430,1707))]
+    labels=[Label((284,34,314,68),'C',align='left',title=True),Label((697,125,894,162),'Reference'),Label((2153,125,2406,162),'Leiden–Astra'),Label((3073,148,3245,199),'Cell type',align='left'),Label((422,1679,608,1730),'2,000 px',align='left',fixed=(430,1707))]
     cell_types=['Enterocyte','Stroma','Smooth muscle','Plasma','M2 Macrophage','CD8+ T','Nerve','CD66+ Enterocyte','TA','CD4+ T cell','Endothelial','Goblet','MUC1+ Enterocyte','DC','B','Cycling TA','M1 Macrophage','Paneth','Neuroendocrine','Neutrophil','ICC','CD57+ Enterocyte','NK']
     for i,t in enumerate(cell_types):
         y=215+61*i
-        labels.append(Label((3134,y,3510,y+38),t,align='left',fixed=(3140,y+17)))
+        labels.append(Label((3127,y-10,3550,y+50),t,align='left',fixed=(3140,y+17),padding=0))
     return labels

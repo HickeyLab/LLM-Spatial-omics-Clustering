@@ -3,7 +3,9 @@
   "font_family": "Arial",
   "minimum_font_pt": 5.5,
   "body_font_pt": 5.5,
-  "panel_heading_font_pt": 8.0,
+  "panel_heading_font_pt": 5.5,
+  "panel_title_font_pt": 8.0,
+  "panel_title_weight": "bold",
   "panel_letter_font_pt": 8.0,
   "panel_letter_weight": "bold",
   "panel_letter_format": "{letter}",
@@ -33,5 +35,5 @@
   "descriptive_panel_titles_in_artwork": false,
   "layout_gap_mm": 3.0,
   "layout_bottom_margin_mm": 2.5,
-  "panel_heading_weight": "bold"
+  "panel_heading_weight": "normal"
 }
