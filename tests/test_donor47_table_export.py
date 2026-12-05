@@ -42,7 +42,7 @@ class TableExportTests(unittest.TestCase):
             self.assertIn(tex_escape(spec['note']),tex)
     def test_current_tables_match_manuscript_scope_and_delivery_reporting(self):
         source=json.loads((TABLES/'source_tables.json').read_text())['tables']
-        self.assertEqual(list(source),['S13a','S13b','S14a','S14b','S15a','S15b'])
+        self.assertEqual(list(source),['S13a','S13b','S14b','S15a','S15b'])
         for key in ['S13a','S13b']:
             self.assertEqual(source[key]['rows'][0],['Clustering method','Model','Agreement (%)','Macro-F1'])
             self.assertEqual(len(source[key]['rows']),17)
@@ -70,30 +70,33 @@ class TableExportTests(unittest.TestCase):
         self.assertEqual(positions,sorted(positions))
         self.assertEqual(paginated.count('page-break-before:always'),len(order['order'])-1)
     def test_clustering_html_has_10pt_bold_centered_caption_and_10pt_cells(self):
-        for key in ['S14a','S14b']:
-            content=(TABLES/(key+'.html')).read_text()
-            caption=re.search(r'<p style="([^"]+)">TABLE '+key,content).group(1)
-            for field in ['font-size:10pt','font-weight:bold','text-align:center']:
-                self.assertIn(field,caption)
-            self.assertIn('font-size:10pt;font-weight:normal',content)
-            self.assertNotIn('border-left:',content);self.assertNotIn('border-right:',content)
+        content = (TABLES / 'S14b.html').read_text()
+        caption = re.search(r'<p style="([^"]+)">TABLE S14b', content).group(1)
+        for field in ['font-size:10pt', 'font-weight:bold', 'text-align:center']:
+            self.assertIn(field, caption)
+        self.assertIn('font-size:10pt;font-weight:normal', content)
+        self.assertNotIn('border-left:', content)
+        self.assertNotIn('border-right:', content)
+
     def test_exported_clustering_cells_are_identical_to_source_table(self):
-        source=json.loads((TABLES/'source_tables.json').read_text())
-        for key in ['S14a','S14b']:
-            with (TABLES/('Table_'+key+'.csv')).open() as f:rows=list(csv.reader(f))
-            self.assertEqual(rows,source['tables'][key]['rows'])
-        self.assertIn('frozen method-specific inputs',source['tables']['S14a']['note'])
-        self.assertIn('all 47 protein markers',source['tables']['S14a']['note'])
+        source = json.loads((TABLES / 'source_tables.json').read_text())
+        with (TABLES / 'Table_S14b.csv').open() as handle:
+            rows = list(csv.reader(handle))
+        self.assertEqual(rows, source['tables']['S14b']['rows'])
+        self.assertIn('Partition ARI compares the two sets of cluster assignments', source['tables']['S14b']['note'])
+
     def test_PDF_caption_matches_HTML_and_body_stays_regular(self):
         import fitz
-        for key in ['S14a','S14b']:
-            with fitz.open(TABLES/(key+'.pdf')) as doc:
-                spans=[s for b in doc[0].get_text('dict')['blocks'] if 'lines' in b
-                    for line in b['lines'] for s in line['spans'] if s['text'].strip()]
-            caption=next(s for s in spans if s['text']=='TABLE '+key)
-            self.assertAlmostEqual(caption['size'],10);self.assertIn('Bold',caption['font'])
-            cell=next(s for s in spans if s['text']=='B005')
-            self.assertAlmostEqual(cell['size'],10);self.assertNotIn('Bold',cell['font'])
+
+        with fitz.open(TABLES / 'S14b.pdf') as document:
+            spans = [span for block in document[0].get_text('dict')['blocks'] if 'lines' in block
+                     for line in block['lines'] for span in line['spans'] if span['text'].strip()]
+        caption = next(span for span in spans if span['text'] == 'TABLE S14b')
+        self.assertAlmostEqual(caption['size'], 10)
+        self.assertIn('Bold', caption['font'])
+        cell = next(span for span in spans if span['text'] == 'B005')
+        self.assertAlmostEqual(cell['size'], 10)
+        self.assertNotIn('Bold', cell['font'])
 
 
 if __name__=='__main__':unittest.main()

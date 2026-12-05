@@ -235,7 +235,7 @@ Across all 220,082 B004 cells, Leiden–GPT-6 Astra achieved 53.88% agreement ag
 
 ### 3.6 Cross-donor evaluation shows variation in clustering and annotation
 
-Cross-donor evaluation included all 589,468 B005 and B006 cells and retained the original 28-label vocabulary, including Noise. When metrics were averaged equally across each donor's eight regions, Leiden had the highest purity, at 73.92% in B005 and 73.09% in B006. FlowSOM had the highest ARI, at 0.355 and 0.353, respectively (Figure S12A,B and Table S14a). Purity and ARI therefore ranked the methods differently.
+Cross-donor evaluation included all 589,468 B005 and B006 cells and retained the original 28-label vocabulary, including Noise. When metrics were averaged equally across each donor's eight regions, Leiden had the highest purity, at 73.92% in B005 and 73.09% in B006. FlowSOM had the highest ARI, at 0.355 and 0.353, respectively (Figure S12A,B). Purity and ARI therefore ranked the methods differently.
 
 After 50 sampling sweeps with five DMH iterations per sweep, the ARI between cluster assignments from SpatialSort seeds 42 and 43 was 0.692 in B005 and 0.580 in B006, calculated across cells common to both runs and pooled across all regions (Figure S12C and Table S14b).
 
@@ -458,7 +458,7 @@ Figure S11. Marker-expression profiles of model-annotated CD8+ T groups. (A) Pro
 
 ![Figure S12](../figures/publication/Figure_S12.png)
 
-Figure S12. Fixed cross-donor clustering results and SpatialSort comparisons across random seeds. (A,B) Purity and adjusted Rand index (ARI), respectively, against the original 28-label vocabulary, including Noise. Each donor's eight regions receive equal weight. Table S14a reports whole-donor cell counts and nonempty-cluster counts. (C) Global common-cell partition ARI between SpatialSort seeds 42 and 43 within each donor, using 50 actual sweeps and a double Metropolis–Hastings (DMH) iteration count of 5. Seed 42 supplies the primary partition. Seed 43 is used only to compare clustering results across random seeds, without separate annotation calls. This comparison does not establish convergence.
+Figure S12. Fixed cross-donor clustering results and SpatialSort comparisons across random seeds. (A,B) Purity and adjusted Rand index (ARI), respectively, against the original 28-label vocabulary, including Noise. Each donor's eight regions receive equal weight. (C) Global common-cell partition ARI between SpatialSort seeds 42 and 43 within each donor, using 50 actual sweeps and a double Metropolis–Hastings (DMH) iteration count of 5. Seed 42 supplies the primary partition. Seed 43 is used only to compare clustering results across random seeds, without separate annotation calls. This comparison does not establish convergence.
 
 ![Figure S13](../figures/publication/Figure_S13.png)
 
@@ -837,23 +837,6 @@ B006 DONOR ANNOTATION
 | PIXIE | DeepSeek | 18.38 | 0.0989 |
 
 Agreement and macro-F1 average the donor's eight regions equally. Cell- and cluster-level prediction coverage was 100% in all conditions. The original 28-label vocabulary includes Noise (code 21). Missing or invalid predictions remain errors in the fixed planned denominator and are distinct from valid Noise predictions. One annotation was planned per cluster and condition, with accepted outputs scored where available. No uncertainty from repeated generations is estimated.
-
-### TABLE S14a
-
-FROZEN DONOR CLUSTERING
-
-| Donor | Clustering method | Cells | Clusters | Purity | ARI | NMI |
-| --- | --- | --- | --- | --- | --- | --- |
-| B005 | Leiden | 288,188 | 300 | 0.7392 | 0.2261 | 0.5209 |
-| B005 | FlowSOM | 288,188 | 299 | 0.6896 | 0.3555 | 0.5292 |
-| B005 | SpatialSort | 288,188 | 298 | 0.5773 | 0.2329 | 0.4277 |
-| B005 | PIXIE | 288,188 | 300 | 0.5999 | 0.2673 | 0.4094 |
-| B006 | Leiden | 301,280 | 300 | 0.7309 | 0.2436 | 0.5362 |
-| B006 | FlowSOM | 301,280 | 300 | 0.6153 | 0.3529 | 0.4750 |
-| B006 | SpatialSort | 301,280 | 270 | 0.5600 | 0.1703 | 0.4330 |
-| B006 | PIXIE | 301,280 | 300 | 0.5116 | 0.2371 | 0.4106 |
-
-Partitions use frozen method-specific inputs, and annotation profiles contain all 47 protein markers. Clustering is evaluated against the original 28-label vocabulary, including Noise. Purity, adjusted Rand index and normalized mutual information average the eight regions equally. Cell and nonempty-cluster counts cover the whole donor. SpatialSort seed 42 is primary, with 50 sweeps and five DMH iterations per sweep in each donor chain.
 
 ### TABLE S14b
 

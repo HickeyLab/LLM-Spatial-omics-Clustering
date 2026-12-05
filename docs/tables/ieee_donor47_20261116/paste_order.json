@@ -3,7 +3,6 @@
   "order": [
     "S13a",
     "S13b",
-    "S14a",
     "S14b",
     "S15a",
     "S15b"
@@ -12,7 +11,6 @@
   "page_break_html": "all_tables_paginated.html",
   "page_break_before": [
     "S13b",
-    "S14a",
     "S14b",
     "S15a",
     "S15b"

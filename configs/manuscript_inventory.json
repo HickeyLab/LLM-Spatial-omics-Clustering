@@ -318,7 +318,7 @@
           "sha256": "a3f2b66605bbfd0a23e093e7b9a74a14ba64ac48a0fd7ea84f66c505852d6b01"
         }
       ],
-      "caption": "Figure S12. Frozen donor partitions and SpatialSort seed sensitivity. (A,B) Purity and adjusted Rand index against the native 28-label reference, including Noise, averaged equally across each donor's eight regions. Whole-donor cell and occupied-cluster counts are reported in Table S14a. (C) Global common-cell partition ARI between SpatialSort seeds 42 and 43 in each donor, using 50 actual sweeps and DMH=5. Seed 42 supplies the primary partition; seed 43 is used only for clustering sensitivity, without separate annotation calls. This seed comparison does not establish convergence.",
+      "caption": "Figure S12. Frozen donor partitions and SpatialSort seed sensitivity. (A,B) Purity and adjusted Rand index against the native 28-label reference, including Noise, averaged equally across each donor's eight regions. (C) Global common-cell partition ARI between SpatialSort seeds 42 and 43 in each donor, using 50 actual sweeps and DMH=5. Seed 42 supplies the primary partition; seed 43 is used only for clustering sensitivity, without separate annotation calls. This seed comparison does not establish convergence.",
       "scientific_status": "donor47_clustering_ready",
       "artifact_type": "scored_scientific_figure",
       "execution_enabled": false,
@@ -361,7 +361,7 @@
     "S11": "K100/K200 post-clustering coarsening sensitivity",
     "S12a-d": "Cross-model agreement calibration on held-out cluster IDs",
     "S13a-b": "Native 28-label cross-donor annotation with complete delivery",
-    "S14a-b": "Cross-donor frozen clustering and SpatialSort seed sensitivity",
+    "S14b": "SpatialSort comparison across random seeds",
     "S15a-b": "Same-cell native28/shared23 evaluation vocabulary sensitivity"
   },
   "legacy_to_current_table_numbers": {
