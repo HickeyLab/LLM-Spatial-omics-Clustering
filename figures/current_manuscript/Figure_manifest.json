@@ -98,8 +98,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "0db2b75fbe0f94109fef1e20a195635e284e80aabe289b5b8ad92c53040de8ae",
-      "bytes": 708984,
+      "sha256": "cc143b7c82598f572316bc7e9bca82aa06ea15e85348de2e328f2317ee59268d",
+      "bytes": 714315,
       "dimensions_px": [
         1598,
         1487
@@ -107,12 +107,12 @@
       "mode": "RGB",
       "dpi_metadata": null,
       "native_file_copied_byte_exactly": true,
-      "source": "saved_manuscript_attachment",
+      "source": "figure_3c_unit_scale_renderer",
       "live_docx_image_dimensions_px": [
         1598,
         1487
       ],
-      "live_docx_image_sha256": "8652372e07803579d88c591fc341479b6e0346b534cdf30b33c3650d3c55b172",
+      "live_docx_image_sha256": "cc143b7c82598f572316bc7e9bca82aa06ea15e85348de2e328f2317ee59268d",
       "live_display_width_inches": 6.14,
       "live_display_height_inches": 5.713503937007874,
       "native_export_pixels_per_display_inch": 260.26058631921825,
@@ -126,7 +126,8 @@
         "r": 0,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "4b784bd6de6f8a8df56c1842ea9794f3c393cbd090baa6febc418b5659dea5a2"
+      "source_manuscript_docx_sha256": "2fcb4cb12879113f3375c1011caef6b793fac6590474294c24176692f131bfa3",
+      "source_figure_png_sha256": "0db2b75fbe0f94109fef1e20a195635e284e80aabe289b5b8ad92c53040de8ae"
     },
     {
       "current_figure": "4",
@@ -734,7 +735,7 @@
       "source_manuscript_docx_sha256": "abeba7a4f5ddf4d0a0e31854d5b2b4a5a95d4eee46bfb916844a5f42ec43bc95"
     }
   ],
-  "captions_sha256": "151aa40b9f09390c37c92a81624c4801cf0a0b8ea1ccbd65ee1c06694e11e524",
+  "captions_sha256": "bb0e42ad55f4508b22bde8dda36980674930940c81a91f4ee9badf753cf69db6",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -752,7 +753,7 @@
       "saved_manuscript_caption_page": 20
     }
   },
-  "caption_source_note": "The caption text and display labels come from the renumbered working manuscript. The artwork placement records and PDF pagination use the earlier verified exports.",
+  "caption_source_note": "The captions were checked against the saved manuscript after the Figure 3C update. Artwork placement records and PDF pagination use the verified exports.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,
@@ -779,5 +780,5 @@
       }
     }
   },
-  "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81"
+  "caption_source_docx_sha256": "2fcb4cb12879113f3375c1011caef6b793fac6590474294c24176692f131bfa3"
 }
