@@ -1,6 +1,6 @@
 # External cohorts in Figure 4B
 
-[Table S16](Table_S16.csv) records the protocols for the 23 external cohorts shown in Figure 4B. The external block shows Leiden–GPT-6.2 Astra reference agreement, the Leiden cluster-majority upper bound, and six supervised reference-agreement scores for each cohort. The benchmark covers 961,353 query cells evaluated under the Table S16 protocols and 138 supervised comparisons. The [external scores](Figure_4C_scores.csv) are percentages rounded to two decimal places and feed the [combined score table](../Figure_4_benchmark_scores.csv).
+[Table S8](Table_S8.csv) records the protocols for the 23 external cohorts shown in Figure 4B. The external block shows Leiden–GPT-6.2 Astra reference agreement, the Leiden cluster-majority upper bound, and six supervised reference-agreement scores for each cohort. The benchmark covers 961,353 query cells evaluated under the Table S8 protocols and 138 supervised comparisons. The [external scores](Figure_4C_scores.csv) are percentages rounded to two decimal places and feed the [combined score table](../Figure_4_benchmark_scores.csv).
 
 ### Barrett’s esophagus and tonsil
 

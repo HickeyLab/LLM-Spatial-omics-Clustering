@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.current_supplementary_table_crosswalk.v2",
   "updated_date": "2026-12-05",
-  "policy": "Current supplementary tables and the two file-only S7 companions are listed by source path and SHA-256. Source Data records tables moved out of the manuscript. Earlier versions remain in their frozen banks and release snapshots.",
+  "policy": "Tables S1–S8 and the two file-only Table S9 companions are listed by path and SHA-256. Source Data lists files moved out of the manuscript. Frozen inputs and release snapshots preserve their source labels.",
   "archive_crosswalk": "data/historical/annotation47_pre_scoring_20261110/configs/supplementary_table_crosswalk.json",
   "tables": [
     {
@@ -11,52 +11,58 @@
       "sha256": "29a3158af9bc47af7cb9003bcc9d0271f6285832584e029d614df7b3106392a5"
     },
     {
-      "current_label": "S2A",
-      "filename": "Table_S2A.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S2A.csv",
+      "current_label": "S2",
+      "filename": "Table_S2.csv",
+      "path": "docs/tables/current_manuscript/Table_S2.csv",
       "sha256": "8e65503d48bd630ae43be3724a8506a0f945d73d0030fdec3faba7cd8dd960ae"
     },
     {
-      "current_label": "S6a",
-      "filename": "Table_S6a.csv",
-      "path": "docs/tables/current_manuscript/Table_S6a.csv",
+      "current_label": "S3",
+      "filename": "Table_S3.csv",
+      "path": "docs/tables/current_manuscript/Table_S3.csv",
       "sha256": "8f828384f77fc94c2a6d4d03cc7c9084331487eec2a144f47b12679d24f58c45"
     },
     {
-      "current_label": "S6d",
-      "filename": "Table_S6d.csv",
-      "path": "docs/tables/ieee_reviewer47_20261119/Table_S6d.csv",
+      "current_label": "S4",
+      "filename": "Table_S4.csv",
+      "path": "docs/tables/current_manuscript/Table_S4.csv",
       "sha256": "9f0e60650dc63c7d99727fe76953b45fa2e0deb505aee5ac53cf181cb6605b1f"
     },
     {
+      "current_label": "S5",
+      "filename": "Table_S5.csv",
+      "path": "docs/tables/current_manuscript/Table_S5.csv",
+      "sha256": "c4494a74ccc3f592b5e53f9c6b6297fa2654c1c42a9ab1df987f1acfbdb9a9ca"
+    },
+    {
+      "current_label": "S6",
+      "filename": "Table_S6.csv",
+      "path": "docs/tables/current_manuscript/Table_S6.csv",
+      "sha256": "bda5d95c908ea546db4be578f1bef27dcb07242109c07e6a54431673b73fcf45"
+    },
+    {
       "current_label": "S7",
+      "filename": "Table_S7.csv",
+      "path": "docs/tables/current_manuscript/Table_S7.csv",
+      "sha256": "4c449813db3d2240b6ab1d484d216011d2a9169d8d47cd16b9095f1f3bf51bd1"
+    },
+    {
+      "current_label": "S8",
+      "filename": "Table_S8.csv",
+      "path": "figures/current_manuscript/external_benchmark/Table_S8.csv",
+      "sha256": "a8d51559ac76a4006f61f7aae015ebbad29a3f36019bfb40df19164b39dd0c8e"
+    },
+    {
+      "current_label": "S9",
       "filename": "conditional_comparisons.csv",
       "path": "data/frozen/figure2_native28_20261119/conditional_comparisons.csv",
       "sha256": "7dffcc584508ba040c2a552a9284e3102899747a50cabdce0dbe035a3b5e400f"
     },
     {
-      "current_label": "S7",
+      "current_label": "S9",
       "filename": "paired_regional_observations.csv",
       "path": "data/frozen/figure2_native28_20261119/paired_regional_observations.csv",
       "sha256": "cd83f4a38e379d8d5e3ac89fe35e0073bb86779151578d94f2dc6ae5f0eb52aa"
-    },
-    {
-      "current_label": "S9",
-      "filename": "Table_S9.csv",
-      "path": "docs/tables/current_manuscript/Table_S9.csv",
-      "sha256": "c4494a74ccc3f592b5e53f9c6b6297fa2654c1c42a9ab1df987f1acfbdb9a9ca"
-    },
-    {
-      "current_label": "S10",
-      "filename": "Table_S10.csv",
-      "path": "docs/tables/current_manuscript/Table_S10.csv",
-      "sha256": "bda5d95c908ea546db4be578f1bef27dcb07242109c07e6a54431673b73fcf45"
-    },
-    {
-      "current_label": "S11",
-      "filename": "Table_S11.csv",
-      "path": "docs/tables/current_manuscript/Table_S11.csv",
-      "sha256": "4c449813db3d2240b6ab1d484d216011d2a9169d8d47cd16b9095f1f3bf51bd1"
     }
   ],
   "native_table_sources": [
@@ -66,7 +72,7 @@
       "table_label_selector": "S1"
     },
     {
-      "current_label": "S2A",
+      "current_label": "S2",
       "path": "data/frozen/clustering47_primary_20261108/current_tables.json",
       "table_label_selector": "S2A"
     }
@@ -74,7 +80,7 @@
   "new_table_evidence_manifest": "data/frozen/reviewer47_results_20261111/manifest.json",
   "completed_reviewer_evidence_manifest": "data/frozen/astra_prompt_controls_results_20261115/manifest.json",
   "selective_risk_companion": {
-    "current_label": "S12a-d",
+    "current_label": "Source Data 2a–d",
     "path": "data/frozen/reviewer47_results_20261111/calibration/calibration_risk_coverage.csv",
     "sha256": "a2168a9e68dd00d4466e26d80161c7a0bc61e6d567463b3e9d3dfbef0ca37c50"
   },

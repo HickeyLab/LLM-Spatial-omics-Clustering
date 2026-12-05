@@ -14,7 +14,9 @@
         "Macro-F1"
       ],
       "notes": "Means are transformed and standardized cluster-level marker-expression means. Positive fractions are the per-marker proportions of cells with positive processed expression. Reference agreement and fixed-23-label macro-F1 give equal weight to the two B004 test fields. All conditions use the same 62,369 eligible cells and one accepted annotation per cluster.",
-      "sha256": "3ee3ada0b7b2f95a2ab9140317f0c74d0e9c0d6623e510de35fc42f16ec89926"
+      "sha256": "3ee3ada0b7b2f95a2ab9140317f0c74d0e9c0d6623e510de35fc42f16ec89926",
+      "display_label": "1a",
+      "status": "current"
     },
     {
       "former_label": "S8b",
@@ -28,7 +30,9 @@
         "Macro-F1"
       ],
       "notes": "Means are transformed and standardized cluster-level marker-expression means. Positive fractions are the per-marker proportions of cells with positive processed expression. Reference agreement and fixed-23-label macro-F1 give equal weight to the two B004 test fields. All conditions use the same 62,369 eligible cells and one accepted annotation per cluster.",
-      "sha256": "180607c98b5482a7915ccd19c4be6fa9f4492951608c6fcb259db6189107c723"
+      "sha256": "180607c98b5482a7915ccd19c4be6fa9f4492951608c6fcb259db6189107c723",
+      "display_label": "1b",
+      "status": "current"
     },
     {
       "former_label": "S8c",
@@ -42,7 +46,9 @@
         "Macro-F1"
       ],
       "notes": "Means are transformed and standardized cluster-level marker-expression means. Positive fractions are the per-marker proportions of cells with positive processed expression. Reference agreement and fixed-23-label macro-F1 give equal weight to the two B004 test fields. All conditions use the same 62,369 eligible cells and one accepted annotation per cluster.",
-      "sha256": "eff3efeeae80d2ec0a36b1f15e0eef7d5ea97d41b99d98aebc12d11710ada257"
+      "sha256": "eff3efeeae80d2ec0a36b1f15e0eef7d5ea97d41b99d98aebc12d11710ada257",
+      "display_label": "1c",
+      "status": "current"
     },
     {
       "former_label": "S8d",
@@ -56,7 +62,9 @@
         "Macro-F1"
       ],
       "notes": "Means are transformed and standardized cluster-level marker-expression means. Positive fractions are the per-marker proportions of cells with positive processed expression. Reference agreement and fixed-23-label macro-F1 give equal weight to the two B004 test fields. All conditions use the same 62,369 eligible cells and one accepted annotation per cluster.",
-      "sha256": "35d68e7c91007d4f01dc70bf0fdd7abd6ab1b8254a8526558203152656d94428"
+      "sha256": "35d68e7c91007d4f01dc70bf0fdd7abd6ab1b8254a8526558203152656d94428",
+      "display_label": "1d",
+      "status": "current"
     },
     {
       "former_label": "S12a",
@@ -71,7 +79,9 @@
         "ECE"
       ],
       "notes": "The shared-23 evaluation uses the frozen disjoint field and cluster split and gives the two test fields equal weight. Raw agreement divides matching projected votes by four. Assignments outside the shared vocabulary receive zero raw support and remain errors. Lower Brier score, log loss, and expected calibration error (ECE) indicate better performance.",
-      "sha256": "7d76a18302cd26b2e9a75e643cd5d33c9c0cc3041045ea6441acf07c21d25953"
+      "sha256": "7d76a18302cd26b2e9a75e643cd5d33c9c0cc3041045ea6441acf07c21d25953",
+      "display_label": "2a",
+      "status": "current"
     },
     {
       "former_label": "S12b",
@@ -86,7 +96,9 @@
         "ECE"
       ],
       "notes": "The shared-23 evaluation uses the frozen disjoint field and cluster split and gives the two test fields equal weight. Raw agreement divides matching projected votes by four. Assignments outside the shared vocabulary receive zero raw support and remain errors. Lower Brier score, log loss, and expected calibration error (ECE) indicate better performance.",
-      "sha256": "05570e1efc77eed18a2f1494ca51041eecc3d5f85da2c8acbf7cced22c26104b"
+      "sha256": "05570e1efc77eed18a2f1494ca51041eecc3d5f85da2c8acbf7cced22c26104b",
+      "display_label": "2b",
+      "status": "current"
     },
     {
       "former_label": "S12c",
@@ -101,7 +113,9 @@
         "ECE"
       ],
       "notes": "The shared-23 evaluation uses the frozen disjoint field and cluster split and gives the two test fields equal weight. Raw agreement divides matching projected votes by four. Assignments outside the shared vocabulary receive zero raw support and remain errors. Lower Brier score, log loss, and expected calibration error (ECE) indicate better performance.",
-      "sha256": "7ec6253a1fb2befb83afce36af132f9c23bcae1df9b1e7b239f8f021ebe945de"
+      "sha256": "7ec6253a1fb2befb83afce36af132f9c23bcae1df9b1e7b239f8f021ebe945de",
+      "display_label": "2c",
+      "status": "current"
     },
     {
       "former_label": "S12d",
@@ -116,7 +130,9 @@
         "ECE"
       ],
       "notes": "The shared-23 evaluation uses the frozen disjoint field and cluster split and gives the two test fields equal weight. Raw agreement divides matching projected votes by four. Assignments outside the shared vocabulary receive zero raw support and remain errors. Lower Brier score, log loss, and expected calibration error (ECE) indicate better performance.",
-      "sha256": "f7dcd027085c90f460abc9b073b5c347fc4df11da244e6f717360586a3f8aa84"
+      "sha256": "f7dcd027085c90f460abc9b073b5c347fc4df11da244e6f717360586a3f8aa84",
+      "display_label": "2d",
+      "status": "current"
     },
     {
       "former_label": "S13a",
@@ -130,7 +146,8 @@
         "Macro-F1"
       ],
       "notes": "Reference agreement and fixed-23-label macro-F1 give equal weight to the eight B005 fields across 270,216 eligible cells. Delivery was complete. Assignments outside the shared vocabulary count as disagreements. Each cluster had one accepted annotation per condition.",
-      "sha256": "17be4c932ade9a74f55c9f67a7a6df0ac05e1d7f80d3b2667fc823239ff09239"
+      "sha256": "17be4c932ade9a74f55c9f67a7a6df0ac05e1d7f80d3b2667fc823239ff09239",
+      "status": "archived"
     },
     {
       "former_label": "S13b",
@@ -144,7 +161,8 @@
         "Macro-F1"
       ],
       "notes": "Reference agreement and fixed-23-label macro-F1 give equal weight to the eight B006 fields across 285,973 eligible cells. Delivery was complete. Assignments outside the shared vocabulary count as disagreements. Each cluster had one accepted annotation per condition.",
-      "sha256": "8b446c251771eca930e53d84a17a7dd1897010b87af183fc76c3f50678749409"
+      "sha256": "8b446c251771eca930e53d84a17a7dd1897010b87af183fc76c3f50678749409",
+      "status": "archived"
     },
     {
       "former_label": "S15a",
@@ -157,7 +175,8 @@
         "Eligible cells with assignments in the shared vocabulary (%)"
       ],
       "notes": "Coverage is the proportion of the 270,216 eligible B005 cells whose archived assignment maps to one of the 23 shared labels. The eight fields receive equal weight. All planned annotations were delivered.",
-      "sha256": "655c4478145a055b714f37bb6cfb97d66f6e8ef5091b02987922a031c8388c99"
+      "sha256": "655c4478145a055b714f37bb6cfb97d66f6e8ef5091b02987922a031c8388c99",
+      "status": "archived"
     },
     {
       "former_label": "S15b",
@@ -170,7 +189,8 @@
         "Eligible cells with assignments in the shared vocabulary (%)"
       ],
       "notes": "Coverage is the proportion of the 285,973 eligible B006 cells whose archived assignment maps to one of the 23 shared labels. The eight fields receive equal weight. All planned annotations were delivered.",
-      "sha256": "7e845616e62343656d04bea82a99fa4f34bc6e42f5352c801ed1eee306815183"
+      "sha256": "7e845616e62343656d04bea82a99fa4f34bc6e42f5352c801ed1eee306815183",
+      "status": "archived"
     },
     {
       "former_label": "S18",
@@ -186,7 +206,8 @@
         "Macro-F1"
       ],
       "notes": "The archives were scored on 270,216 eligible B005 cells and 285,973 eligible B006 cells. The LLMs received means and positive fractions for 47 markers. Supervised classifiers were trained on B004 reference labels and applied to both evaluation donors without retraining. Agreement and macro-F1 equally weight fields within each donor and then the two donor means. Dashes indicate that the supervised classifier results are reported at the two-donor level.",
-      "sha256": "cd7301ffea4d5c27202637812da3b582097ba72de63c14b23499b124c2b4a5df"
+      "sha256": "cd7301ffea4d5c27202637812da3b582097ba72de63c14b23499b124c2b4a5df",
+      "status": "archived"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
   "created_utc": "2026-12-05T15:40:10.891992+00:00",
-  "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised \u2014 Leiden\u2013GPT benchmark working copy",
+  "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe",
   "source_saved_export": "Saved working manuscript DOCX after figure legend and caption formatting updates",
   "source_saved_export_time_local": "2026-12-04T21:45:20.764102-05:00 America/New_York",
   "figure_count": 16,
   "png_count": 19,
-  "numbering": "Working revised manuscript display labels. Figure 4 uses an A\u2013B image and a panel C image on the same page. Figure S5 uses separate A, B and C images.",
+  "numbering": "Working revised manuscript display labels. Supplementary figures run from S1 to S12. Figure 4 uses an A–B image and a panel C image. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
   "strict_all_elements_600dpi_certification": false,
@@ -130,7 +130,7 @@
     },
     {
       "current_figure": "4",
-      "part": "A\u2013B",
+      "part": "A–B",
       "filename": "PNG/Figure_4.png",
       "sha256": "0bf9961a3df4ffa5ad018edf84bc45a5cbaae9331775d1035666edcb1d221893",
       "bytes": 1523937,
@@ -586,9 +586,9 @@
       "source_manuscript_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7"
     },
     {
-      "current_figure": "S10",
+      "current_figure": "S9",
       "part": null,
-      "filename": "PNG/Figure_S10.png",
+      "filename": "PNG/Figure_S9.png",
       "sha256": "eb895add1ce81d969cd520e8bebde9e985066dc986f5de6110d962f152132fbf",
       "bytes": 516444,
       "dimensions_px": [
@@ -623,9 +623,9 @@
       "source_manuscript_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe"
     },
     {
-      "current_figure": "S11",
+      "current_figure": "S10",
       "part": null,
-      "filename": "PNG/Figure_S11.png",
+      "filename": "PNG/Figure_S10.png",
       "sha256": "337c4f960d3350d1a2bf24c5e37b9aa48b6ade150912ef390e9dce7996cd27c6",
       "bytes": 14114772,
       "dimensions_px": [
@@ -660,9 +660,9 @@
       "source_manuscript_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7"
     },
     {
-      "current_figure": "S14",
+      "current_figure": "S11",
       "part": null,
-      "filename": "PNG/Figure_S14.png",
+      "filename": "PNG/Figure_S11.png",
       "sha256": "9ac0459727300e1b4586ad2a5d48335e8bf1264efebc99291352e28985cf5210",
       "bytes": 465571,
       "dimensions_px": [
@@ -697,9 +697,9 @@
       "source_manuscript_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7"
     },
     {
-      "current_figure": "S15",
+      "current_figure": "S12",
       "part": null,
-      "filename": "PNG/Figure_S15.png",
+      "filename": "PNG/Figure_S12.png",
       "sha256": "2fd4de929ad9c7ec261923838b93b86b9044a054520ad93aa162b3d230290804",
       "bytes": 188819,
       "dimensions_px": [
@@ -734,7 +734,7 @@
       "source_manuscript_docx_sha256": "abeba7a4f5ddf4d0a0e31854d5b2b4a5a95d4eee46bfb916844a5f42ec43bc95"
     }
   ],
-  "captions_sha256": "9e0fbe580d53f16f8da4f2e2c8b3ba4b996cea94566421a49b2897beb4589f03",
+  "captions_sha256": "151aa40b9f09390c37c92a81624c4801cf0a0b8ea1ccbd65ee1c06694e11e524",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -752,7 +752,7 @@
       "saved_manuscript_caption_page": 20
     }
   },
-  "caption_source_note": "The display index records the base exports and subsequent cell-scoring wording updates.",
+  "caption_source_note": "The caption text and display labels come from the renumbered working manuscript. The artwork placement records and PDF pagination use the earlier verified exports.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,
@@ -778,5 +778,6 @@
         "caption_page": 32
       }
     }
-  }
+  },
+  "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81"
 }

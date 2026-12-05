@@ -1,8 +1,8 @@
 Working revised manuscript figures
 
-The 16 current manuscript figures use 19 artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
+The four main figures and twelve supplementary figures (S1–S12) use 19 artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
 
-In the saved manuscript PDF, Figure 2 and its caption share page 15. Figures S1 and S2 and their captions share page 32 at their existing sizes. The current page assignments are recorded in Figure_manifest.json.
+The previously verified manuscript PDF and its page assignments are recorded in Figure_manifest.json.
 
 Artwork uses regular 5.5 pt Arial for text including condition, model, method, and group labels. Panel letters and designated bold panel titles use 8 pt Arial Bold. Sizes are measured at the recorded manuscript placement width. Figure S5 uses a common placement width and aligned panel-letter and method-grid origins for parts A–C.
 
