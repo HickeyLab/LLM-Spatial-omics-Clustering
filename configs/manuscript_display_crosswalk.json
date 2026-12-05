@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-05",
-  "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
+  "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "The display index records artwork hashes and captions for the renumbered working manuscript. Earlier replay links preserve stable source identifiers.",
@@ -66,12 +66,12 @@
           "part": null
         }
       ],
-      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1 (0–1), averaged equally across the two original B004 test regions. Model predictions were mapped to the 23-label vocabulary before evaluation. DeepSeek results in panels B–E are from the same rerun. Absent-class F1 is zero. (D) Recall for each reference label using the Leiden predictions, pooling 62,369 evaluated cells across the two test regions. Labels are ordered by mean recall across the four models. (E) Reference labels and the four models' predicted labels for Leiden clusters in B004-A-404 (mid-jejunum), the region shown in Figure 2C. The predicted labels are shown after mapping to the 23-label vocabulary. The 1 mm scale bar applies to all five maps. Gray denotes predictions outside the 23-label vocabulary.",
+      "caption": "Figure 3. Annotation benchmark using 47-marker cluster profiles. (A) Workflow from cell features through clustering, marker summaries, annotation and reference-label evaluation. The benchmark uses means and positive fractions for all 47 markers, as shown in the workflow. (B) Reference agreement and (C) fixed-23-label macro-F1 (0–1), averaged equally across the two original B004 test regions. Scores include cells whose reference and predicted labels both mapped to the 23-label vocabulary. DeepSeek results in panels B–E are from the same rerun. Absent-class F1 is zero. (D) Recall for each reference label using the Leiden predictions, pooling retained cells across the two test regions. Labels are ordered by mean recall across the four models. (E) Reference labels and the four models' predicted labels for Leiden clusters in B004-A-404 (mid-jejunum), the region shown in Figure 2C. The predicted labels are shown after mapping to the 23-label vocabulary. The 1 mm scale bar applies to all five maps.",
       "native_notebook": "notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
       "deepseek_repeat_scores": "figures/current_manuscript/figure_3bc_deepseek_scores.csv",
       "leiden_per_label_recall": "figures/current_manuscript/figure_3d_leiden_recall.csv",
-      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
+      "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8",
       "retained_cell_per_label_recall": "figures/current_manuscript/figure_3d_retained_recall.csv",
       "retained_cell_scores_by_region": "figures/current_manuscript/figure_3_retained_scores_by_region.csv",
       "renderer": "figures/current_manuscript/render_figure_3_scale_and_legend.py",
@@ -116,16 +116,17 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "b80986103cc01ea29a2a367574ed9b5c5f1ccce8c47dbb47b5921849bcdc04c5",
+          "sha256": "8e752fec037f6c6b8070bcf9356fc01d8f29fa00c39f1763b3a40a873756e8ba",
           "part": null
         }
       ],
-      "caption": "Figure S1. Confusion matrices for Leiden–Opus annotation using marker means and positive fractions. (A) Cell counts. (B) Row fractions (%), calculated within each reference label. Both panels use the 23-label vocabulary and pool 62,369 evaluated cells from the two B004 test regions. The final column contains predictions outside the 23-label vocabulary.",
+      "caption": "Figure S1. Confusion matrices for Leiden–Opus annotation using marker means and positive fractions. (A) Cell counts. (B) Row fractions (%), calculated within each reference label. Both panels use the 23-label vocabulary and pool 62,369 evaluated cells from the two B004 test regions.",
       "native_notebook": "notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81",
+      "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8",
       "source_data": "figures/current_manuscript/figure_s1_source_data.md",
-      "renderer": "figures/current_manuscript/render_figure_s1.py"
+      "renderer": "figures/current_manuscript/render_figure_s1_other_predictions.py",
+      "earlier_renderer": "figures/current_manuscript/render_figure_s1.py"
     },
     "S2": {
       "source_figure_id": "S9",
@@ -138,9 +139,9 @@
           "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 82.27% in transverse colon and 80.67% in mid-jejunum."
         }
       ],
-      "caption": "Figure S2. Reference agreement among retained cells in the two B004 test regions. For Leiden–Astra, each cutoff requires a minimum number of matching labels across four model outputs mapped to the 23-label vocabulary. The plot shows reference agreement among retained cells versus the percentage of evaluated cells excluded at each cutoff. At each plotted cutoff, the fraction of models assigning the same label and the probability of reference agreement identified the same retained cells. Eligibility is applied before fitting and held-out evaluation. Predictions outside the 23-label vocabulary receive zero vote support and remain errors. Development and evaluation use disjoint source regions and cluster IDs.",
+      "caption": "Figure S2. Reference agreement among retained cells in the two B004 test regions. For Leiden–Astra, each cutoff requires a minimum number of matching labels across four model outputs mapped to the 23-label vocabulary. The plot shows reference agreement among retained cells versus the percentage of evaluated cells excluded at each cutoff. At each plotted cutoff, the fraction of models assigning the same label and the probability of reference agreement identified the same retained cells. Eligibility is applied before fitting and held-out evaluation. Development and evaluation use disjoint source regions and cluster IDs.",
       "native_notebook": "notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb",
-      "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81",
+      "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8",
       "source_data": "figures/current_manuscript/figure_s2_coverage.csv",
       "earlier_renderer": "scripts/render_reviewer47_figures.py",
       "earlier_replay": "scripts/replay_completed_reviewer47.py",
@@ -236,10 +237,11 @@
           "part": null
         }
       ],
-      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover 16 method–model combinations using marker means and positive fractions. Green shows reference agreement under the 23-label vocabulary and peach shows the gap to the cluster-majority upper bound. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. Components are computed within each original B004 test region and averaged equally across the two regions. Scores use the same 62,369 evaluated cells and model assignments as Figure 3B.",
+      "caption": "Figure S7. Reference-agreement decomposition across clustering methods and models. Results cover 16 method–model combinations using marker means and positive fractions. Green shows reference agreement under the 23-label vocabulary and peach shows the gap to the cluster-majority upper bound. Ticks mark the upper bound. Pale gray shows the minimum disagreement when each cluster is assigned one reference label. Components are computed within each original B004 test region and averaged equally across the two regions. Scores use 62,369 evaluated cells and the same model predictions as Figure 3B.",
       "native_notebook": "notebooks/final_figures/figure_s07_agreement_decomposition.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
-      "agreement_components": "figures/current_manuscript/figure_s7_agreement_components.csv"
+      "agreement_components": "figures/current_manuscript/figure_s7_agreement_components.csv",
+      "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8"
     },
     "S8": {
       "source_figure_id": "S8",
@@ -256,12 +258,12 @@
           "part": null
         }
       ],
-      "caption": "Figure S8. LLM input-representation controls using B004 clustering results. Panels show (A) Argon, (B) Opus, (C) Astra, and (D) DeepSeek. The 64 complete annotation conditions compare selected marker names, selected marker means, means for all 47 markers, and means and positive fractions for all 47 markers. The two original B004 test regions contribute equally. We mapped the predictions from saved responses to the 23-label vocabulary and evaluated the same 62,369 cells in all conditions. Assignments outside the 23-label vocabulary counted as disagreements.",
+      "caption": "Figure S8. LLM input-representation controls using B004 clustering results. Panels show (A) Argon, (B) Opus, (C) Astra, and (D) DeepSeek. The 64 complete annotation conditions compare selected marker names, selected marker means, means for all 47 markers, and means and positive fractions for all 47 markers. The two original B004 test regions contribute equally. Scores use cells whose reference and predicted labels both mapped to the 23-label vocabulary.",
       "native_notebook": "notebooks/final_figures/figure_s08_marker_representation_controls.ipynb",
       "renderer": "figures/current_manuscript/render_figure_s8_retained_scores.py",
       "replay": "scripts/replay_completed_reviewer47.py",
       "scored_inputs": "configs/reviewer47_completed_publication_20261115.json",
-      "caption_source_docx_sha256": "42596607e4b61d2f46c081d388a2bbed5d591707d7406cb0f60f85e06e475b81",
+      "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8",
       "earlier_renderer": "scripts/render_reviewer47_figures.py",
       "retained_cell_scores": "figures/current_manuscript/figure_s8_retained_scores.csv"
     },
@@ -295,12 +297,14 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "89c632d1d090646aa80b6468716cecbf5f26144a318899a5f231a20c7f933bf2",
+          "sha256": "dbe68a23e2007a50a0aa3541d7a0cc963a1f1593cac460ce88df56b94e56ecfa",
           "part": null
         }
       ],
-      "caption": "Figure S10. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show the anatomical locations of the eight tissue regions, and columns show donors. Colors show the reference labels in the 23-label vocabulary for 2,046,305 cells. Cells outside the 23-label vocabulary (111,850) are shown in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm.",
-      "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40"
+      "caption": "Figure S10. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show the anatomical locations of the eight tissue regions, and columns show donors. Colors show the reference labels in the 23-label vocabulary for 2,046,305 cells. The remaining 111,850 cells appear in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm.",
+      "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8",
+      "earlier_renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
+      "renderer": "figures/current_manuscript/render_figure_s10_legend.py"
     },
     "S11": {
       "source_figure_id": null,
