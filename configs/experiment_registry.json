@@ -105,7 +105,7 @@
         },
         "B005_B006_transfer": {
           "status": "completed",
-          "results_included": true,
+          "results_included": false,
           "request_items": 128,
           "cluster_predictions": 9468,
           "results": "data/frozen/donor47_deepseek_completion_20261116/manifest.json",

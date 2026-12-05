@@ -1,6 +1,6 @@
 # Current B004 and methods supplementary tables
 
-These 15 tables match the November 19 saved manuscript. The [table index](../../supplementary_table_numbering.md) also links the file-only Table S7 and the six B005/B006 tables.
+These 15 tables match the November 19 saved manuscript. The [table index](../../supplementary_table_numbering.md) also links the file-only Table S7.
 
 | Tables | Contents |
 | --- | --- |
