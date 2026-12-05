@@ -1,6 +1,6 @@
 # Working revised manuscript figure map
 
-The saved working revision contains four main figures and twelve supplementary figures, S1–S12, in 19 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
+The saved working revision contains four main figures and thirteen supplementary figures, S1–S13, in 20 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Earlier replay links point to repository snapshots whose scoring and presentation can differ from the working revision.
 
@@ -10,7 +10,7 @@ The [B004 Noise-label sensitivity data](../figures/current_manuscript/figure_s12
 
 Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on Morph FP8. The rerun used the original prompts and model settings for 1,128 clusters across four methods. Figures 3B–C and S7 give the two original B004 test fields equal weight. Figure 3D pools the 62,369 cells eligible for shared-23 scoring across both fields. Figure 3E shows the predictions in B004-A-404. [Figure 3B–C scores](../figures/current_manuscript/figure_3bc_deepseek_scores.csv) · [Figure 3D recall](../figures/current_manuscript/figure_3d_leiden_recall.csv) · [Figure S7 components](../figures/current_manuscript/figure_s7_agreement_components.csv)
 
-| Manuscript figure | Panels | Current artwork | Earlier replay |
+| Manuscript figure | Panels | Current artwork | Replay or renderer |
 | --- | --- | --- | --- |
 | 1. Spillover compensation | A–F | [PNG](../figures/current_manuscript/PNG/Figure_1.png) | [figure_01_spillover_compensation.ipynb](../notebooks/final_figures/figure_01_spillover_compensation.ipynb) |
 | 2. Unsupervised clustering benchmark | A–H | [PNG](../figures/current_manuscript/PNG/Figure_2.png) | [figure_02_clustering_method_benchmark.ipynb](../notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb) |
@@ -28,5 +28,6 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S10. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
 | S11. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
 | S12. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | — |
+| S13. Paired reference label agreement | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) · [Source data](../figures/current_manuscript/figure_s13_reference_agreement.csv) | [Renderer](../figures/current_manuscript/render_figure_s13.py) |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.

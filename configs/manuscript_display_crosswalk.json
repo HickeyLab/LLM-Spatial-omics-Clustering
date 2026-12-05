@@ -331,6 +331,25 @@
         "title_weight": "bold",
         "model_descriptor_weight": "regular"
       }
+    },
+    "S13": {
+      "source_figure_id": null,
+      "panels": [],
+      "images": [
+        {
+          "path": "figures/current_manuscript/PNG/Figure_S13.png",
+          "sha256": "1f2524c1eb1f70a9c84d6c5b6ab2b5ced536eba87424b4a86ea81c5d85490d0e",
+          "part": null,
+          "alt_text": "Dot plot and table of agreement between the GARDEN benchmark and Dryad atlas reference labels across eight HuBMAP donors. Donor agreement ranges from 60.1% to 65.5%, the equal-donor mean is 62.97%, and the table totals 507,333 matched cell pairs."
+        }
+      ],
+      "caption": "Figure S13. Agreement between the GARDEN benchmark and Dryad atlas reference labels by donor. The comparison includes 507,333 matched cell pairs for which both labels mapped to the shared 23-label vocabulary. Scores give equal weight to regions within each donor and equal weight to donors in the overall mean.",
+      "source_data": "figures/current_manuscript/figure_s13_reference_agreement.csv",
+      "renderer": "figures/current_manuscript/render_figure_s13.py",
+      "caption_source_docx_sha256": "2fcb4cb12879113f3375c1011caef6b793fac6590474294c24176692f131bfa3",
+      "caption_format": {
+        "title_weight": "bold"
+      }
     }
   }
 }
