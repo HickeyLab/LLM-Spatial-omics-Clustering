@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T21:57:47.667876+00:00",
+  "created_utc": "2026-12-05T22:08:14.727109+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
@@ -245,8 +245,8 @@
       "current_figure": "S1",
       "part": null,
       "filename": "PNG/Figure_S1.png",
-      "sha256": "b80986103cc01ea29a2a367574ed9b5c5f1ccce8c47dbb47b5921849bcdc04c5",
-      "bytes": 315164,
+      "sha256": "8e752fec037f6c6b8070bcf9356fc01d8f29fa00c39f1763b3a40a873756e8ba",
+      "bytes": 312792,
       "dimensions_px": [
         3420,
         2052
@@ -257,15 +257,33 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "native_resolution_predicted_label_axis_revision",
+      "source": "native_resolution_scoring_terminology_revision",
       "live_display_width_inches": 5.7,
       "live_display_height_inches": 3.42,
       "native_export_pixels_per_display_inch": 600.0,
-      "renderer": "figures/current_manuscript/render_figure_s1.py",
-      "renderer_sha256": "c5503b8f403cad6302fc7c4769260402469bdecead814e95b8b69d04d5ca3dce",
+      "renderer": "figures/current_manuscript/render_figure_s1_other_predictions.py",
+      "renderer_sha256": "b42d0f39d4693f6bf2fa4d3361475f4fd3a9cfd4dd9c9b936ca589d833964d34",
       "source_data": "figures/current_manuscript/figure_s1_confusion_counts.csv",
       "source_data_sha256": "e365877101d1f22067d6c0ec9830d3cc954d98c6c08f2ea3c7cdf6d8535ae1f3",
-      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
+      "live_placement_verification": "Verified in the saved Google Docs export with unchanged display bounds and crop and pixel-identical uploaded artwork.",
+      "live_docx_image_dimensions_px": [
+        2048,
+        1229
+      ],
+      "live_docx_image_sha256": "d3befcab923130346cd1ef9fd9bc8be38d438734b15e21a6a0fcbfaa26ff3602",
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 8,
+        "r": 0,
+        "b": 8
+      },
+      "source_figure_png_commit": "fb17b095c4c14d445fc9415294ddc03849425965",
+      "source_figure_png_sha256": "b80986103cc01ea29a2a367574ed9b5c5f1ccce8c47dbb47b5921849bcdc04c5",
+      "live_content_match": {
+        "filter": "LANCZOS",
+        "mae_0_255": 0.0
+      },
+      "source_manuscript_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8"
     },
     {
       "current_figure": "S2",
@@ -666,8 +684,8 @@
       "current_figure": "S10",
       "part": null,
       "filename": "PNG/Figure_S10.png",
-      "sha256": "89c632d1d090646aa80b6468716cecbf5f26144a318899a5f231a20c7f933bf2",
-      "bytes": 14202169,
+      "sha256": "dbe68a23e2007a50a0aa3541d7a0cc963a1f1593cac460ce88df56b94e56ecfa",
+      "bytes": 14148887,
       "dimensions_px": [
         3900,
         4196
@@ -678,14 +696,31 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "native_resolution_vocabulary_legend_revision",
+      "source": "native_resolution_scoring_terminology_revision",
       "live_display_width_inches": 6.5,
       "live_display_height_inches": 6.991596675415573,
       "native_export_pixels_per_display_inch": 600.0,
-      "source_figure_png_sha256": "f9de8594b97ea8b3c3e9b7abf4e89ee143c026ead4738790b31ec9a5f4517338",
-      "renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
-      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94",
-      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
+      "source_figure_png_sha256": "89c632d1d090646aa80b6468716cecbf5f26144a318899a5f231a20c7f933bf2",
+      "renderer": "figures/current_manuscript/render_figure_s10_legend.py",
+      "renderer_sha256": "0f8e2777d253c3a2e6ef1ba019bef91c0f277bad7c14bf3e1dc83b80d8688d8e",
+      "live_placement_verification": "Verified in the saved Google Docs export with unchanged display bounds and crop and pixel-identical uploaded artwork.",
+      "live_docx_image_dimensions_px": [
+        1904,
+        2048
+      ],
+      "live_docx_image_sha256": "81e5312b33e76073c218a63f41fd7d7155231cc9184469ae7479570836dab60d",
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_figure_png_commit": "fb17b095c4c14d445fc9415294ddc03849425965",
+      "live_content_match": {
+        "filter": "LANCZOS",
+        "mae_0_255": 0.0
+      },
+      "source_manuscript_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8"
     },
     {
       "current_figure": "S11",
@@ -788,7 +823,7 @@
       "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe"
     }
   ],
-  "captions_sha256": "e221715c79f16e9d2caab3c9bc34ac391493d72dc6b4e3a989d2310a5e0986e4",
+  "captions_sha256": "d37a61372a50c738580e35d298f78c572cdb26a6961c6e77ec0fd11cedba4902",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -806,7 +841,7 @@
       "saved_manuscript_caption_page": 19
     }
   },
-  "caption_source_note": "The 17 captions match the saved working manuscript text export. The recorded DOCX checksum identifies an earlier source export.",
+  "caption_source_note": "The 17 captions match the saved working manuscript. Per-figure records identify the source of each wording update.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,
@@ -833,5 +868,5 @@
       }
     }
   },
-  "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40"
+  "caption_source_docx_sha256": "a957b9a2b7d25761046b5843eaf917ecbeeded81a49a7ba0d73486b6b10ee4a8"
 }

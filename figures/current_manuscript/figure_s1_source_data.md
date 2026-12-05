@@ -1,6 +1,6 @@
 # Figure S1 source data
 
-The two confusion matrices use the archived Leiden–Opus 5.5 predictions based on marker means and positive fractions. Both matrices pool the 62,369 cells evaluated under the 23-label vocabulary in the transverse colon and mid-jejunum test regions of B004. Rows are reference labels, and columns are predicted labels. The final column groups predictions outside the 23-label vocabulary. The 23 reference labels are ordered by decreasing pooled label-specific F1, with alphabetical ties.
+The two confusion matrices use the archived Leiden–Opus 5.5 predictions based on marker means and positive fractions. Both matrices pool the 62,369 cells evaluated under the 23-label vocabulary in the transverse colon and mid-jejunum test regions of B004. Rows are reference labels, and columns are predicted labels. The final column groups the remaining predictions. The 23 reference labels are ordered by decreasing pooled label-specific F1, with alphabetical ties.
 
 - [Panel A counts](figure_s1_confusion_counts.csv) gives the number of cells for each combination of reference and predicted labels.
 - [Panel B row fractions](figure_s1_confusion_row_fractions.csv) divides each count by its row total. The CSV uses fractions on a 0–1 scale, and the figure shows percentages.

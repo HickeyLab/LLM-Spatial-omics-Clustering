@@ -62,7 +62,7 @@ def draw_panel(fig, panel, data, title, maximum, ticks, formatter, labels, palet
     ax.set_yticks(range(len(labels)), labels, fontproperties=regular)
     ax.set_xticks(
         range(data.shape[1]),
-        [*labels, "Outside vocabulary"],
+        [*labels, "Other predictions"],
         fontproperties=regular,
         rotation=90,
         ha="right",
