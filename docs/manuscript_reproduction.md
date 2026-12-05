@@ -73,8 +73,6 @@ Figures 1, S3, S4 and S5 use the compensation and matching inputs pinned to [Duk
 
 The Figure S6A profiles can be regenerated from the checksum-matched reference H5AD using `scripts/revision/prepare_reference47_profiles.py`. Its arguments specify the H5AD, exact reference-cell keys, protocol and a fresh output directory. The source uses the stored values for the 45 H5AD X channels and the CD123/CDX2 observation channels. The frozen profile CSV is sufficient for ordinary figure replay.
 
-<a name="completed-cross-donor-scoring"></a>
-
 ## Archived entry points
 
 The [publication archive](../data/historical/publication_before_primary47_20261109/index.json) preserves figures, controls, repeatability and table snapshots from earlier revisions. The one-, three- and five-repetition preparation configurations are preserved with the [pre-scoring record](../data/historical/annotation47_pre_scoring_20261110/manifest.json). The completed single-repetition outputs define the current annotation results.
