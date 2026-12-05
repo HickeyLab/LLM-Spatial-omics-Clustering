@@ -6,9 +6,9 @@
   "source_manuscript_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe",
   "source_saved_export": "Saved working manuscript DOCX after figure legend and caption formatting updates",
   "source_saved_export_time_local": "2026-12-04T21:45:20.764102-05:00 America/New_York",
-  "figure_count": 16,
-  "png_count": 19,
-  "numbering": "Working revised manuscript display labels. Supplementary figures run from S1 to S12. Figure 4 uses an A–B image and a panel C image. Figure S5 uses separate A, B and C images.",
+  "figure_count": 17,
+  "png_count": 20,
+  "numbering": "Working revised manuscript display labels. Supplementary figures run from S1 to S13. Figure 4 uses an A–B image and a panel C image. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": true,
   "strict_all_elements_600dpi_certification": false,
@@ -733,9 +733,50 @@
         "b": 0
       },
       "source_manuscript_docx_sha256": "abeba7a4f5ddf4d0a0e31854d5b2b4a5a95d4eee46bfb916844a5f42ec43bc95"
+    },
+    {
+      "current_figure": "S13",
+      "part": null,
+      "filename": "PNG/Figure_S13.png",
+      "sha256": "1f2524c1eb1f70a9c84d6c5b6ab2b5ced536eba87424b4a86ea81c5d85490d0e",
+      "bytes": 117433,
+      "dimensions_px": [
+        3414,
+        1440
+      ],
+      "mode": "RGB",
+      "dpi_metadata": [
+        599.9988,
+        599.9988
+      ],
+      "native_file_copied_byte_exactly": true,
+      "source": "verified_native_resolution_placement_artwork",
+      "source_manuscript_docx_sha256": "2fcb4cb12879113f3375c1011caef6b793fac6590474294c24176692f131bfa3",
+      "live_docx_image_sha256": "da218de19906ab8d0ac9f24550008f4ccad7d44a1d8a80e6a2f0b13e8b14a81f",
+      "live_docx_image_dimensions_px": [
+        2048,
+        864
+      ],
+      "live_display_width_inches": 5.69,
+      "live_display_height_inches": 2.3979286964129485,
+      "native_export_pixels_per_display_inch": 600.0,
+      "live_content_match": {
+        "filter": "BOX",
+        "mae_0_255": 0.26429352936921297
+      },
+      "live_docx_crop_1_over_100000": {
+        "l": 0,
+        "t": 0,
+        "r": 0,
+        "b": 0
+      },
+      "source_data": "figures/current_manuscript/figure_s13_reference_agreement.csv",
+      "source_data_sha256": "5615edd66da79a4b6a05c35baa02c2d2c321544e85d2e783473b8359aa7276c8",
+      "renderer": "figures/current_manuscript/render_figure_s13.py",
+      "renderer_sha256": "103a8e90a81ff1f5c8aa584bd45374fcaac287984c154b4ed9121517da022b2a"
     }
   ],
-  "captions_sha256": "bb0e42ad55f4508b22bde8dda36980674930940c81a91f4ee9badf753cf69db6",
+  "captions_sha256": "48ee32d081c1c614225e3a8368edeac6f5d0218129be4304613f2e18e0b33a5d",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
