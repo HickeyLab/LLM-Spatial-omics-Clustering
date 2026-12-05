@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T20:13:33.879587+00:00",
+  "created_utc": "2026-12-05T20:15:00.489865+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
@@ -221,7 +221,8 @@
       "renderer": "figures/current_manuscript/render_figure_s1.py",
       "renderer_sha256": "c5503b8f403cad6302fc7c4769260402469bdecead814e95b8b69d04d5ca3dce",
       "source_data": "figures/current_manuscript/figure_s1_confusion_counts.csv",
-      "source_data_sha256": "e365877101d1f22067d6c0ec9830d3cc954d98c6c08f2ea3c7cdf6d8535ae1f3"
+      "source_data_sha256": "e365877101d1f22067d6c0ec9830d3cc954d98c6c08f2ea3c7cdf6d8535ae1f3",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S2",
