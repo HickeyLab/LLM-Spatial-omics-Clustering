@@ -123,7 +123,7 @@ def main(source, output, font_dir, receipt):
         assert all(exported.getpixel(tuple(row["marker_center_px"])) == (23, 105, 130) for row in placements)
     if receipt is not None:
         payload = {
-            "figure": "S13",
+            "figure": "S11",
             "output_file": output.name,
             "output_sha256": digest(output),
             "data_file": source.name,

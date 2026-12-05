@@ -23,8 +23,8 @@ do not change scores, the scoring vocabulary, input profiles or spatial
 coordinates.
 
 The earlier reference-informed selection panels and most-frequent-label
-spatial maps are archived analyses. The current four-model most-frequent-label
-summary is used for Figure S11 profiles, with ties in Astra, Opus, Argon and
+spatial maps are archived analyses. The four-model most-frequent-label
+summary was used for the archived Figure S11 profiles, with ties in Astra, Opus, Argon and
 DeepSeek order without reference labels. Internal `modal_consensus` keys
 remain for compatibility.
 

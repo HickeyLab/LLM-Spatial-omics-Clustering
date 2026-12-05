@@ -26,8 +26,8 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [figure_s08_marker_representation_controls.ipynb](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb) |
 | S9. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | — |
 | S10. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
-| S11. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | — |
-| S12. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | — |
-| S13. Paired reference label agreement | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) · [Source data](../figures/current_manuscript/figure_s13_reference_agreement.csv) | [Renderer](../figures/current_manuscript/render_figure_s13.py) |
+| S11. Paired reference label agreement | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) · [Source data](../figures/current_manuscript/figure_s11_reference_agreement.csv) | [Renderer](../figures/current_manuscript/render_figure_s11.py) |
+| S12. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | — |
+| S13. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | — |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.

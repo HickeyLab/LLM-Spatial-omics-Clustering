@@ -12,6 +12,6 @@ To reproduce the Figure 3C unit scale, extract PNG/Figure_3.png from commit cac9
 
 Figure_4_benchmark_scores.csv contains the values for the HuBMAP and external heatmap blocks. Figure_4_benchmark.md links the score sources and describes the matched supervised comparisons.
 
-Figure S13 uses the donor counts and agreement percentages in figure_s13_reference_agreement.csv. The renderer takes that CSV and the output PNG path as arguments.
+Figure S11 uses the donor counts and agreement percentages in figure_s11_reference_agreement.csv. The renderer takes that CSV and the output PNG path as arguments.
 
 The display index and figure map are at ../../configs/manuscript_display_crosswalk.json and ../../docs/figure_map.md. Earlier native exports and replay instructions describe previous snapshots.
