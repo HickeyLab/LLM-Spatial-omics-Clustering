@@ -4,13 +4,13 @@ The [combined score table](Figure_4_benchmark_scores.csv) contains every value p
 
 ## HuBMAP donors
 
-The eight donors use the Yang reference mapped to the shared 23-label vocabulary. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 cells evaluated. The [HuBMAP donor scores](Figure_4B_scores.csv) report agreement, the gap to the upper bound, and disagreement remaining at the bound.
+The eight donors use the Yang reference mapped to the 23-label vocabulary. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 cells evaluated. The [HuBMAP donor scores](Figure_4B_scores.csv) report agreement, the gap to the upper bound, and disagreement remaining at the bound.
 
-B004 was the development donor. For the seven-donor transfer comparison, the four classical classifiers and Seurat used 47 markers and the 83,191 cells whose reference labels mapped to the shared 23-label vocabulary in the four frozen B004 training fields. STELLAR used all 90,296 native-vocabulary cells in the same training fields. Its native per-cell argmax was projected onto the shared vocabulary for scoring. The [supervised run record](hubmap_benchmark/README.md) gives the estimators and source inputs.
+B004 was the development donor. For the seven-donor transfer comparison, the four classical classifiers and Seurat used 47 markers and the 83,191 cells whose reference labels mapped to the 23-label vocabulary in the four frozen B004 training fields. STELLAR used all 90,296 cells in the 28-label vocabulary in the same training fields. Its native per-cell argmax was projected onto the 23-label vocabulary for scoring. The [supervised run record](hubmap_benchmark/README.md) gives the estimators and source inputs.
 
 All six supervised methods were scored on all seven held-out donors, giving 42 comparisons. Each method used the same 1,843,085 query cells evaluated across 56 fields and the same equal-field weights as Astra.
 
-The B004 row shows descriptive Astra agreement, its cluster-majority upper bound, and a reciprocal supervised comparison. The six classifiers trained on four labeled B005 fields and scored the same 203,220 B004 cells evaluated across eight fields. The classical classifiers and Seurat used the 98,176 B005 training cells whose reference labels mapped to the shared vocabulary. STELLAR used 103,328 native-vocabulary training cells from the same B005 fields and mapped its predictions to the shared vocabulary. The seven-donor averages exclude the reciprocal row.
+The B004 row shows descriptive Astra agreement, its cluster-majority upper bound, and a reciprocal supervised comparison. The six classifiers trained on four labeled B005 fields and scored the same 203,220 B004 cells evaluated across eight fields. The classical classifiers and Seurat used the 98,176 B005 training cells whose reference labels mapped to the 23-label vocabulary. STELLAR used 103,328 training cells in the 28-label vocabulary from the same B005 fields and mapped its predictions to the 23-label vocabulary. The seven-donor averages exclude the reciprocal row.
 
 ## External cohorts
 

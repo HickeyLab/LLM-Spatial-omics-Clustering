@@ -23,3 +23,5 @@ python3 "$package/map_style/render_main_maps.py" "$inputs" "$output/main" --font
 python3 "$package/map_style/render_s4.py" "$inputs/Figure_S4.png" "$output/Figure_S4.png" --font "$font"
 python3 "$package/map_style/render_s10.py" "$inputs/Figure_S10.png" "$output/s10"
 ```
+
+The vocabulary legend edits for Figures 3E and S10 use the published figures from commit `6ec04f8`. Run `python3 figures/current_manuscript/map_style/render_vocabulary_labels.py OUTPUT_DIRECTORY` from the repository root with Pillow and Arial Regular. The renderer checks the source checksums and the bounds of both text replacements.

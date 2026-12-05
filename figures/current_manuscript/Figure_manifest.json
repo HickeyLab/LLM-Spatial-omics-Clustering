@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T19:36:18.760194+00:00",
+  "created_utc": "2026-12-05T20:09:02.327573+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
@@ -102,8 +102,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "5f89b0cec2d239e3814a235e030f93978507fa7c24859941c5a567732cbc1779",
-      "bytes": 719225,
+      "sha256": "a8e6c18208f73d10c581d883e7ab39e336be4584c1fb1111101d6c7aa1b8594c",
+      "bytes": 720228,
       "dimensions_px": [
         1598,
         1487
@@ -111,30 +111,14 @@
       "mode": "RGB",
       "dpi_metadata": null,
       "native_file_copied_byte_exactly": true,
-      "source": "verified_map_style_renderer",
-      "live_docx_image_dimensions_px": [
-        1598,
-        1487
-      ],
-      "live_docx_image_sha256": "62ee8d780546eb5d86276a445f8b06208c7c77b9317bd474c0b6da5188e11ba9",
+      "source": "native_resolution_vocabulary_legend_revision",
       "live_display_width_inches": 6.14,
       "live_display_height_inches": 5.713503937007874,
       "native_export_pixels_per_display_inch": 260.26058631921825,
-      "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.0
-      },
-      "live_docx_crop_1_over_100000": {
-        "l": 0,
-        "t": 0,
-        "r": 0,
-        "b": 0
-      },
-      "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
-      "source_figure_png_sha256": "cc143b7c82598f572316bc7e9bca82aa06ea15e85348de2e328f2317ee59268d",
-      "renderer": "figures/current_manuscript/map_style/render_main_maps.py",
-      "renderer_sha256": "e48c04230cac12d267d7ed2b9869c817a722ca9a17290a0d7885f86db820958a",
-      "live_pdf_artwork_page": 16
+      "source_figure_png_sha256": "5f89b0cec2d239e3814a235e030f93978507fa7c24859941c5a567732cbc1779",
+      "renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
+      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "4",
@@ -218,8 +202,8 @@
       "current_figure": "S1",
       "part": null,
       "filename": "PNG/Figure_S1.png",
-      "sha256": "5584f502862cc4f54bb94f6e1b0a965c1649c71608372ff0017b3b954a906941",
-      "bytes": 316718,
+      "sha256": "116cd52f9030ed8107dcefc16565695df2f70b6b6c879138aa847b632ef31f8d",
+      "bytes": 318030,
       "dimensions_px": [
         3420,
         2052
@@ -230,26 +214,15 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_native_resolution_placement_artwork",
-      "live_docx_image_dimensions_px": [
-        2048,
-        1229
-      ],
-      "live_docx_image_sha256": "6e51af8f183c06ee2b5d78ec86a2e313faf5524f2f0e226827d35c1cdc56da14",
+      "source": "native_resolution_vocabulary_legend_revision",
       "live_display_width_inches": 5.7,
       "live_display_height_inches": 3.42,
       "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.0
-      },
-      "live_docx_crop_1_over_100000": {
-        "l": 0,
-        "t": 0,
-        "r": 0,
-        "b": 0
-      },
-      "source_manuscript_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7"
+      "renderer": "figures/current_manuscript/render_figure_s1.py",
+      "renderer_sha256": "5a865cd85ec62b7fb96e1836bbdf647607dbaf9fb32c62139c90e20502017ef6",
+      "source_data": "figures/current_manuscript/figure_s1_confusion_counts.csv",
+      "source_data_sha256": "e365877101d1f22067d6c0ec9830d3cc954d98c6c08f2ea3c7cdf6d8535ae1f3",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S2",
@@ -627,8 +600,8 @@
       "current_figure": "S10",
       "part": null,
       "filename": "PNG/Figure_S10.png",
-      "sha256": "f9de8594b97ea8b3c3e9b7abf4e89ee143c026ead4738790b31ec9a5f4517338",
-      "bytes": 14163380,
+      "sha256": "89c632d1d090646aa80b6468716cecbf5f26144a318899a5f231a20c7f933bf2",
+      "bytes": 14202169,
       "dimensions_px": [
         3900,
         4196
@@ -639,30 +612,14 @@
         599.9988
       ],
       "native_file_copied_byte_exactly": true,
-      "source": "verified_map_style_renderer",
-      "live_docx_image_dimensions_px": [
-        1904,
-        2048
-      ],
-      "live_docx_image_sha256": "f93ce611e08acab7c98d096b87bcc125097c0fab6035cf385c6cc0898ee2f5d2",
+      "source": "native_resolution_vocabulary_legend_revision",
       "live_display_width_inches": 6.5,
       "live_display_height_inches": 6.991596675415573,
       "native_export_pixels_per_display_inch": 600.0,
-      "live_content_match": {
-        "filter": "LANCZOS",
-        "mae_0_255": 0.0
-      },
-      "live_docx_crop_1_over_100000": {
-        "l": 0,
-        "t": 0,
-        "r": 0,
-        "b": 0
-      },
-      "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
-      "source_figure_png_sha256": "337c4f960d3350d1a2bf24c5e37b9aa48b6ade150912ef390e9dce7996cd27c6",
-      "renderer": "figures/current_manuscript/map_style/render_s10.py",
-      "renderer_sha256": "156fc1de2b33cdf3cde611bb71804acda53c2c67c888f6e426c47a13188b7953",
-      "live_pdf_artwork_page": 38
+      "source_figure_png_sha256": "f9de8594b97ea8b3c3e9b7abf4e89ee143c026ead4738790b31ec9a5f4517338",
+      "renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
+      "renderer_sha256": "fe4bbbe7a96ab4b14a27462ea0efbc703aa91ef65a1752e39a83a953a2ff5f94",
+      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
     },
     {
       "current_figure": "S11",
@@ -765,7 +722,7 @@
       "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe"
     }
   ],
-  "captions_sha256": "ccd306779aff69dcb6b65ce056aaa6f211a79164cd4fa8465706dc7514f4a34b",
+  "captions_sha256": "d3b9c27c7b5e78bdfd82c705a2490e4efa36771e6da400e1b433eae3f7bb62b7",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -783,7 +740,7 @@
       "saved_manuscript_caption_page": 19
     }
   },
-  "caption_source_note": "The public captions combine the source export with accepted manuscript terminology and verified public map descriptions. The recorded DOCX checksum identifies the source export before the terminology revisions.",
+  "caption_source_note": "The 17 captions match the saved working manuscript text export. The recorded DOCX checksum identifies an earlier source export.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,

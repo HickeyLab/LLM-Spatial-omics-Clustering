@@ -1,6 +1,6 @@
 # Figure S5 source data
 
-Panels B and C show F1 changes after spillover compensation for six segmentation methods clustered with Leiden. The paired data cover shared objects in B004 under the shared 23-label vocabulary. Both conditions require the same regional CellID, coordinates, archived reference ID and label, and an accepted match within 10 source-coordinate units. Changes are after minus before compensation, in F1 units.
+Panels B and C show F1 changes after spillover compensation for six segmentation methods clustered with Leiden. The paired data cover shared objects in B004 under the 23-label vocabulary. Both conditions require the same regional CellID, coordinates, archived reference ID and label, and an accepted match within 10 source-coordinate units. Changes are after minus before compensation, in F1 units.
 
 - [Regional F1 changes](figure_s5_regional_f1_changes.csv) contains the regional points for panel B.
 - [Mean changes and intervals](figure_s5_f1_change_intervals.csv) contains the equally weighted regional means and descriptive 95% paired-region bootstrap intervals for panel B.

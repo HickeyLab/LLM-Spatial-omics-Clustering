@@ -8,7 +8,7 @@ The [Figure 4B benchmark record](../figures/current_manuscript/Figure_4_benchmar
 
 The [B004 Noise-label sensitivity data](../figures/current_manuscript/figure_s12_agreement_changes.csv) give the gains, losses to Noise and losses to other labels for each held-out field. The [earlier replay](../scripts/render_figure_s15.py) uses the frozen annotation sets.
 
-Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on Morph FP8. The rerun used the original prompts and model settings for 1,128 clusters across four methods. Figures 3B–C and S7 give the two original B004 test fields equal weight. Figure 3C shows fixed-23-label macro-F1 on a 0–1 scale. Figure 3D pools the 62,369 cells eligible for shared-23 scoring across both fields. Figure 3E shows the predictions in B004-A-404. [Figure 3B–C scores](../figures/current_manuscript/figure_3bc_deepseek_scores.csv) · [Figure 3D recall](../figures/current_manuscript/figure_3d_leiden_recall.csv) · [Figure S7 components](../figures/current_manuscript/figure_s7_agreement_components.csv)
+Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on Morph FP8. The rerun used the original prompts and model settings for 1,128 clusters across four methods. Figures 3B–C and S7 give the two original B004 test fields equal weight. Figure 3C shows fixed-23-label macro-F1 on a 0–1 scale. Figure 3D pools the 62,369 cells evaluated under the 23-label vocabulary across both fields. Figure 3E shows the predictions in B004-A-404. [Figure 3B–C scores](../figures/current_manuscript/figure_3bc_deepseek_scores.csv) · [Figure 3D recall](../figures/current_manuscript/figure_3d_leiden_recall.csv) · [Figure S7 components](../figures/current_manuscript/figure_s7_agreement_components.csv)
 
 | Manuscript figure | Panels | Current artwork | Replay or renderer |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S6. Reference cell types and clustering performance | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S6.png) | [figure_s04_reference_and_clustering_diagnostics.ipynb](../notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb) |
 | S7. Reference-agreement decomposition | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S7.png) | [figure_s07_agreement_decomposition.ipynb](../notebooks/final_figures/figure_s07_agreement_decomposition.ipynb) |
 | S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [figure_s08_marker_representation_controls.ipynb](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb) |
-| S9. Original and harmonized vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | — |
+| S9. 28-label and 23-label vocabulary comparison | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | — |
 | S10. Reference maps across 64 fields | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | — |
 | S11. Paired reference label agreement | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) · [Source data](../figures/current_manuscript/figure_s11_reference_agreement.csv) | [Renderer](../figures/current_manuscript/render_figure_s11.py) |
 | S12. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | — |
