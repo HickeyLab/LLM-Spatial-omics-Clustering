@@ -107,9 +107,9 @@ def column_center(index):
     return GRID_LEFT + (index + 0.5) * (GRID_RIGHT - GRID_LEFT) / len(METHODS)
 
 
-def block(draw, top, title, rows, font, title_font):
+def block(draw, top, title, rows, font):
     draw.rectangle((265, top, GRID_RIGHT, top + 58), fill="#e9efeb")
-    draw.text((291, top + 29), title, font=title_font, fill=INK, anchor="lm")
+    draw.text((291, top + 29), title, font=font, fill=INK, anchor="lm")
     top += 61
     bottom = top + ROW_HEIGHT * len(rows)
     for index, row in enumerate(rows):
@@ -163,7 +163,6 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
     draw = ImageDraw.Draw(canvas)
     regular_path, bold_path = font_dir / "Arial.ttf", font_dir / "Arial Bold.ttf"
     font = ImageFont.truetype(regular_path, 46)
-    title_font = ImageFont.truetype(bold_path, 67)
     flag = ImageFont.truetype(bold_path, 67)
     legend_font = ImageFont.truetype(regular_path, 46)
     draw.text((285, 733), "B", font=flag, fill="black", anchor="lm")
@@ -173,8 +172,8 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
                 raise ValueError(f"Benchmark column label is too wide: {line}.")
             y = 724 + (2 * line_index + 1 - len(lines)) * 25
             draw.text((column_center(index), y), line, font=font, fill=INK, anchor="mm")
-    bottom = block(draw, 780, "HuBMAP donors", hubmap, font, title_font)
-    bottom = block(draw, bottom + 29, "External cohorts", external, font, title_font)
+    bottom = block(draw, 780, "HuBMAP donors", hubmap, font)
+    bottom = block(draw, bottom + 29, "External cohorts", external, font)
     show_missing = any(not row[key] for row in hubmap for key, _ in METHODS)
     legend(draw, bottom + 21, legend_font, show_missing)
     if canvas.crop((0, 0, WIDTH, WORKFLOW_BOTTOM)).tobytes() != top_band.tobytes():

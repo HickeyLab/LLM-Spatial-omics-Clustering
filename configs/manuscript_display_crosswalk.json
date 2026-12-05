@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-04",
-  "caption_source_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7",
+  "caption_source_docx_sha256": "4b784bd6de6f8a8df56c1842ea9794f3c393cbd090baa6febc418b5659dea5a2",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "The display index records the saved working manuscript artwork and caption sources. A figure-specific caption source overrides the default. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -42,7 +42,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_2.png",
-          "sha256": "1c64cda39ab36ef2cdfb465f7a2444df76b07e38a64419e8cb0b9760d6a70f16",
+          "sha256": "8e9ef936936685d369365482f8578498796a2bb111a0b91f901f8dd004900d64",
           "part": null
         }
       ],
@@ -61,7 +61,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "c85ee0e61c510fb47a94445b3a5baad6689675b25c481e34b8e5687441758a60",
+          "sha256": "0db2b75fbe0f94109fef1e20a195635e284e80aabe289b5b8ad92c53040de8ae",
           "part": null
         }
       ],
@@ -81,13 +81,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "f31ec8eb4b65edcf9b6ea36af9f50b21128bef3903b839f4f5d4f860c18ec1f8",
+          "sha256": "0bf9961a3df4ffa5ad018edf84bc45a5cbaae9331775d1035666edcb1d221893",
           "part": "A–B",
           "alt_text": "CODEX-to-Leiden–GPT-6.2 Astra workflow and a reference-agreement heatmap for eight HuBMAP donors and 23 external cohorts. The B004 development row shows six supervised scores from B005 training fields. The seven-donor averages exclude that row. The Barrett’s esophagus and tonsil supervised scores use the released marker values."
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "9e891b66f32759d883383c7763fcda22a20dba08a8aa10c9780f3e08c5904547",
+          "sha256": "de06fdd093c646bb66c748e6ffcf9d621d1ed66669bb858ae4f5bd934fc0a032",
           "part": "C",
           "alt_text": "Reference and Leiden–GPT-6.2 Astra maps use the same 18,868 eligible cells in the B008 colon field. Astra matches 14,886 reference labels (78.90%)."
         }
@@ -95,7 +95,7 @@
       "caption": "Figure 4. Leiden–Astra reference agreement across HuBMAP donors and external cohorts. (A) CODEX workflow from cell-level feature extraction through Leiden clustering, Astra annotation, and cell-type mapping. The HuBMAP runs used means and positive fractions for all 47 markers. Created with BioRender.com. The OpenAI logo is a trademark of OpenAI. (B) Agreement for Leiden–Astra and six supervised classifiers across eight HuBMAP donors and 23 external cohorts. Astra annotated frozen Leiden clusters at maximum reasoning using the archived marker summaries and allowed labels. HuBMAP scores use reference labels mapped to the shared 23-label vocabulary and frozen K=300 Leiden partitions, with equal field weighting within each donor (2,046,305 eligible cells across 64 fields). Supervised scores for B004 use four labeled B005 training fields. The seven-donor averages exclude B004 and cover the held-out donors whose classifiers trained on four labeled B004 fields. The external block uses 961,353 eligible query cells and the cohort-specific protocols in Table S16. Mean Astra agreement across equally weighted external cohorts was 69.13%. Four of 14 additional candidates met a 70% reference-agreement cutoff in an archived screening run. For Barrett’s esophagus and tonsil, classifiers used the released marker values and the other specimen as the labeled reference. Predictions were limited to the nine shared labels and scored on all query cells. The cluster-majority upper bound gives the highest agreement with one reference label per frozen Leiden cluster. Within each row, the scores and bound use the same eligible cells, reference labels and scoring weights. (C) The reference and Leiden–Astra maps show the same 18,868 eligible cells in a colon field from donor B008 using the frozen donor-level K=300 partition. The maps use common centroid coordinates and colors for the shared 23-label vocabulary. Astra matched the reference for 14,886 cells (78.90%). The field was originally selected for visual similarity between the reference map and an archived model-assigned map. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "47fad5596e25b70c83feb98f3d06fc7648d48820df66f55c4694652847fb7610"
+        "sha256": "3434eff04ea2865e7c72e247e448acbdc7c59282ca08946c4c400574fea67398"
       },
       "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd",
       "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv"
@@ -126,7 +126,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S2.png",
-          "sha256": "827b372b4a4ec00c4e35d217cd1cf22d7f07beb303706704c1d7c39ce92a45d7",
+          "sha256": "fc909983404c84fcd0b5a776882196ea825bc27e81446abdb47ff507239a642f",
           "part": null,
           "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 82.27% in transverse colon and 80.67% in mid-jejunum."
         }
@@ -212,7 +212,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "f0827c5df35826a26f60dfd11085be55b267a9deb5e73632a51e999688c11d7f",
+          "sha256": "963ccf408ac4a81dbd2e967c7353d56bb23b3b5e7fc38a49a045faa31aeb7238",
           "part": null
         }
       ],
@@ -225,7 +225,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "baba1874337182d19333d5951496b077ce1eb7b37c73dc1ad918c0bbe8ecf569",
+          "sha256": "0bfce252edb12b23db6acdd758fff4382da35df400d46a6b522499b5d683bd36",
           "part": null
         }
       ],
@@ -270,10 +270,11 @@
         }
       ],
       "caption": "Figure S10. Changes in reference agreement under the original 28-label and shared 23-label vocabularies. Astra. (A) Agreement under shared-23 scoring minus agreement under original 28-label scoring, using the same original predictions. (B) Agreement from prompting directly with the shared 23-label vocabulary minus agreement after mapping the archived original predictions to that vocabulary. Both sets were scored against shared-23 reference labels. Each tile reports the difference between agreement percentages for one tissue field, in percentage points. Both panels use the same 2,046,305 eligible HuBMAP cells and frozen K=300 Leiden partitions. Site means weight the eight donors equally. Overall means weight the eight fields within each donor and the eight donors equally. Overall reference agreement was 43.61% with original 28-label scoring, 53.15% after mapping, and 57.11% with the shared-23 prompt.",
-      "caption_source_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7",
+      "caption_source_docx_sha256": "4b784bd6de6f8a8df56c1842ea9794f3c393cbd090baa6febc418b5659dea5a2",
       "caption_format": {
         "title_weight": "bold",
-        "panel_description_weight": "regular"
+        "panel_description_weight": "regular",
+        "model_descriptor_weight": "regular"
       }
     },
     "S11": {
@@ -306,10 +307,11 @@
         }
       ],
       "caption": "Figure S14. Sensitivity to the number of nonempty Leiden clusters across eight HuBMAP donors. Astra. (A) Cell-level reference agreement by donor and the equal-donor mean. B004 was the development donor. Each condition was scored on the same 2,046,305 eligible HuBMAP cells from 64 fields using the shared 23-label vocabulary. Counts below 300 were produced by count-weighted Ward merging within the frozen donor-level Leiden hierarchy. Each partition was annotated at maximum reasoning. The plotted K=100 scores average two runs. K values are evenly spaced for display. (B) Field-averaged macro-F1 and the mean pooled recall across the five reference labels each representing less than 1% of eligible cells. The highest equal-donor reference agreement was 60.91% at K=250. The highest field-averaged macro-F1 was 0.4541 at K=100, and the highest rare-label recall was 62.06% at K=50. The sweep is exploratory.",
-      "caption_source_docx_sha256": "6ce009779009de553116287b7583884252357d0d40e3f7bf7a2e6f95a0a73be7",
+      "caption_source_docx_sha256": "4b784bd6de6f8a8df56c1842ea9794f3c393cbd090baa6febc418b5659dea5a2",
       "caption_format": {
         "title_weight": "bold",
-        "panel_description_weight": "regular"
+        "panel_description_weight": "regular",
+        "model_descriptor_weight": "regular"
       }
     },
     "S15": {
