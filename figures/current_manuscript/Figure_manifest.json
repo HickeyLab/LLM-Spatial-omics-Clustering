@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v1",
-  "created_utc": "2026-12-05T21:45:46.180428+00:00",
+  "created_utc": "2026-12-05T21:57:47.667876+00:00",
   "source_manuscript_title": "20260731_LLMSpatialOmicsClustering_manuscript_revised — Leiden–GPT benchmark working copy",
   "source_manuscript_version": "Working revised manuscript",
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
@@ -102,8 +102,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "c021aae8bee5f14d338863676cfb08001955d448a3aad2363c731086de0ada1e",
-      "bytes": 716842,
+      "sha256": "9d7caafffb79d38aaa8e0a729ed00e0cf92c2507320c5fa64de16fafbe1d6fad",
+      "bytes": 713896,
       "dimensions_px": [
         1598,
         1487
@@ -111,15 +111,15 @@
       "mode": "RGB",
       "dpi_metadata": null,
       "native_file_copied_byte_exactly": true,
-      "source": "native_resolution_retained_cell_score_revision",
+      "source": "native_resolution_display_revision",
       "live_display_width_inches": 6.14,
       "live_display_height_inches": 5.713503937007874,
       "native_export_pixels_per_display_inch": 260.26058631921825,
-      "source_figure_png_sha256": "a8e6c18208f73d10c581d883e7ab39e336be4584c1fb1111101d6c7aa1b8594c",
-      "renderer": "figures/current_manuscript/render_figure_3_retained_scores.py",
-      "renderer_sha256": "7cfabf2dfb0c760a9660b89da7963d7586e722055c88ae46a52e5a11453144b8",
+      "source_figure_png_sha256": "c021aae8bee5f14d338863676cfb08001955d448a3aad2363c731086de0ada1e",
+      "renderer": "figures/current_manuscript/render_figure_3_scale_and_legend.py",
+      "renderer_sha256": "45f003b38489b2d54deb7592561f2bb9efcff2f18befc16905d4498065e57925",
       "live_placement_verification": "Verified in the saved Google Docs export with unchanged display bounds and pixel-identical uploaded artwork.",
-      "source_figure_png_commit": "bd1465b4bda5277f2fd78ea53b57b1c0288a60bf",
+      "source_figure_png_commit": "fdede48325dafbedc62d9698afdd725f96912f17",
       "score_data_sha256": {
         "figures/current_manuscript/figure_3_retained_scores.csv": "ddfa7c9ce1a84e30dfad9b4ec1bfdabbf97ee49d257982572fc4b5ae80dbbb2a",
         "figures/current_manuscript/figure_3d_retained_recall.csv": "4176715398420a792c14cd5c3983c5ab15bef1b4b3ef40c304d19f7987acb99a",
@@ -129,7 +129,7 @@
         1598,
         1487
       ],
-      "live_docx_image_sha256": "6df0f5e081641f3bade7cc49f61a10dfb4ec9fbb7c8e93189c69367d90116fbd",
+      "live_docx_image_sha256": "45a6288432d41f6fdcc23add9178bd473a28e46370e49844cb2faec07f96c76c",
       "live_docx_crop_1_over_100000": {
         "b": 0,
         "l": 0,
@@ -140,7 +140,7 @@
         "filter": "identity",
         "mae_0_255": 0.0
       },
-      "source_manuscript_docx_sha256": "edb56af67c493fbc3a436d85a784544bd577401e16009ad21a81f6698d4c99c5",
+      "source_manuscript_docx_sha256": "5e70e28d6862e7c802277c9289b8e2b2d696f4cb3b16d38fe5729448ce3b722e",
       "retained_cell_scoring": {
         "panels": [
           "B",
@@ -154,6 +154,13 @@
           "PDPN+ Stromal"
         ],
         "agreement_region_weights": "equal"
+      },
+      "display_settings": {
+        "panel_3c_macro_f1_color_scale": [
+          0,
+          0.75
+        ],
+        "panel_3e_omitted_legend_entry": "Outside vocabulary"
       }
     },
     {
