@@ -62,7 +62,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_3.png",
-          "sha256": "c021aae8bee5f14d338863676cfb08001955d448a3aad2363c731086de0ada1e",
+          "sha256": "9d7caafffb79d38aaa8e0a729ed00e0cf92c2507320c5fa64de16fafbe1d6fad",
           "part": null
         }
       ],
@@ -74,8 +74,9 @@
       "caption_source_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
       "retained_cell_per_label_recall": "figures/current_manuscript/figure_3d_retained_recall.csv",
       "retained_cell_scores_by_region": "figures/current_manuscript/figure_3_retained_scores_by_region.csv",
-      "renderer": "figures/current_manuscript/render_figure_3_retained_scores.py",
-      "retained_cell_scores": "figures/current_manuscript/figure_3_retained_scores.csv"
+      "renderer": "figures/current_manuscript/render_figure_3_scale_and_legend.py",
+      "retained_cell_scores": "figures/current_manuscript/figure_3_retained_scores.csv",
+      "earlier_renderer": "figures/current_manuscript/render_figure_3_retained_scores.py"
     },
     "4": {
       "source_figure_id": null,
