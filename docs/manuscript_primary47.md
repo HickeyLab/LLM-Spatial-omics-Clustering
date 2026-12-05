@@ -1,6 +1,6 @@
 # Evaluation of Clustering Methods and Large Language Models for Spatial Proteomic Cell-Type Annotation
 
-[Current reproducibility files](manuscript_reproduction.md) · [Supplementary tables](supplementary_table_numbering.md) · [Figure index](figure_map.md)
+November 2026 snapshot. [Replay](manuscript_reproduction.md) · [Tables](supplementary_table_numbering.md) · [Figures](figure_map.md)
 
 Zachary Deutsch¹, Nick Surguladze², Yang Miao¹, John W. Hickey¹*
 
@@ -317,7 +317,7 @@ Not applicable. No identifiable participant information is included in this manu
 
 Raw CODEX images and related datasets are available through the Human BioMolecular Atlas Program (HuBMAP) Data Portal under HuBMAP Collection HBM692.JRZB.356 ([https://doi.org/10.35079/HBM692.JRZB.356](https://doi.org/10.35079/HBM692.JRZB.356)). Annotated single-cell CODEX data are available through Dryad ([https://doi.org/10.5061/dryad.pk0p2ngrf](https://doi.org/10.5061/dryad.pk0p2ngrf)). The before/after spillover-compensation datasets underlying Figures 1, S3 and S4 are available in Duke Research Data Repository record 565 ([https://doi.org/10.7924/r4r565](https://doi.org/10.7924/r4r565)). The main expert-annotated B004 CODEX dataset underlying the clustering and annotation analyses in Figures 2–4 is available in record 505 ([https://doi.org/10.7924/r4r505](https://doi.org/10.7924/r4r505)).
 
-Code and results for the revised manuscript are available in this repository. The [B004 control outputs](../configs/reviewer47_completed_publication_20261115.json) include the exact request, validation and [offline scoring records](manuscript_reproduction.md#reviewer-controls-and-recalibration-replay). The [completed B005/B006 analysis bundle](../data/frozen/donor47_deepseek_completion_20261116/README.md) includes the frozen cluster assignments, annotation inputs, accepted predictions and scoring tables underlying Figure 5 and Figures S12–S13. The [figure index](figure_map.md) links the saved manuscript artwork and the figure sources.
+Code and results for the revised manuscript are available in this repository. The [B004 control outputs](../configs/reviewer47_completed_publication_20261115.json) include the exact request, validation and [offline scoring records](manuscript_reproduction.md#reviewer-controls-and-recalibration-replay). The [archived transfer bundle](../data/frozen/donor47_deepseek_completion_20261116/README.md) includes the frozen cluster assignments, annotation inputs, accepted predictions and scoring tables underlying Figure 5 and Figures S12–S13. The [figure index](figure_map.md) links the saved manuscript artwork and the figure sources.
 
 ## Funding Information
 
