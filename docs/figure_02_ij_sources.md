@@ -1,6 +1,6 @@
-# Figure S11 marker profiles and archived spatial examples
+# Archived Figure S11 marker profiles and spatial examples
 
-Current Figure S11A retains the former Figure 2I marker profiles for CD8+ T
+Archived Figure S11A retains the former Figure 2I marker profiles for CD8+ T
 groups assigned by each cluster's most frequent prediction across four LLMs.
 The tie order is GPT, Claude, Gemini and DeepSeek, without reference labels.
 Reference-Noise cells are included. Dot size encodes the fraction of stored
