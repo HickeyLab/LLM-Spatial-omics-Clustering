@@ -30,7 +30,7 @@ Figure 4 uses the Leiden–Astra pipeline selected for detailed presentation fro
 
 The [B004 presentation amendment](docs/revision/b004_astra_presentation_amendment_20261111.md) records this selection.
 
-### Cross-donor evaluation
+### Archived transfer
 
 B005 and B006 contain **288,188 and 301,280 cells**, respectively, with eight regions each. Frozen Leiden, FlowSOM, SpatialSort and PIXIE partitions retain every donor cell. FlowSOM used three all-cell passes; primary SpatialSort used seed 42 at 50 actual sweeps with `dmh_iter=5`. Native Leiden-parent and PIXIE image inputs retain Hoechst1 as well as 47 proteins; all annotation profiles use 47 proteins only. The [donor score bank](data/frozen/donor47_deepseek_completion_20261116/manifest.json) provides the terminal response bank and offline results. The [archived donor clustering figure](figures/publication/Figure_S12.png) reports equal-region clustering metrics. The [SpatialSort random-seed comparison](docs/tables/ieee_donor47_20261116/Table_S14b.csv) reports global common-cell partition ARI.
 

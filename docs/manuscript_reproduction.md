@@ -75,7 +75,7 @@ The Figure S6A profiles can be regenerated from the checksum-matched reference H
 
 ## Completed cross-donor scoring
 
-The [completed B005/B006 score bank](../data/frozen/donor47_deepseek_completion_20261116/README.md) includes the exact frozen references, assignments, profiles, accepted labels, scorer and expected outputs. It delivers all 128 requests and all 9,468 cluster predictions. Run from the repository root with Python 3.12:
+The [archived transfer score bank](../data/frozen/donor47_deepseek_completion_20261116/README.md) includes the exact frozen references, assignments, profiles, accepted labels, scorer and expected outputs. It delivers all 128 requests and all 9,468 cluster predictions. Run from the repository root with Python 3.12:
 
 ```bash
 DONOR_BANK=data/frozen/donor47_deepseek_completion_20261116
