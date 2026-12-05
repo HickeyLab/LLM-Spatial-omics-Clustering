@@ -1,7 +1,7 @@
 {
   "schema": "manuscript.display_crosswalk.v1",
   "source_date": "2026-12-04",
-  "caption_source_docx_sha256": "4b784bd6de6f8a8df56c1842ea9794f3c393cbd090baa6febc418b5659dea5a2",
+  "caption_source_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe",
   "current_artwork_manifest": "figures/current_manuscript/Figure_manifest.json",
   "native_figure_inventory": "configs/manuscript_inventory.json",
   "policy": "The display index records the saved working manuscript artwork and caption sources. A figure-specific caption source overrides the default. Earlier replay links retain stable source IDs and are provided as historical context.",
@@ -225,7 +225,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "0bfce252edb12b23db6acdd758fff4382da35df400d46a6b522499b5d683bd36",
+          "sha256": "4e0740101ca5c2e19212ede3fdfe9a3d534b7691a0abf7c3ab2e12977a36447a",
           "part": null
         }
       ],
@@ -265,7 +265,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "6171a217883ede9fad25714509ad7a2eb20fd11580b248250519bf9c5cd103d5",
+          "sha256": "eb895add1ce81d969cd520e8bebde9e985066dc986f5de6110d962f152132fbf",
           "part": null
         }
       ],
@@ -326,7 +326,11 @@
         }
       ],
       "caption": "Figure S15. Repeatability of shared-23 annotation at K=300. Astra. Three annotation sets at maximum reasoning used the same frozen Leiden partitions across eight HuBMAP donors and scored the same 2,046,305 eligible HuBMAP cells from 64 fields. Reference agreement is averaged equally across fields within each donor and across donors for the reported mean. The three runs yielded 57.11%, 57.95%, and 56.72% equal-donor reference agreement. All three assigned the same label to 2,064 of 2,400 clusters (86.0%).",
-      "caption_source_docx_sha256": "7ba2583e16a7d6d8195ed2eaa153cd81b26b662847921a8bc60fe776063528dd"
+      "caption_source_docx_sha256": "73c7e1b93119a613ec96696d9aeb61ea4527ea540770cec24ebc5590a2f77bfe",
+      "caption_format": {
+        "title_weight": "bold",
+        "model_descriptor_weight": "regular"
+      }
     }
   }
 }
