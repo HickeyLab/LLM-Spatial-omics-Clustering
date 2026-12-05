@@ -147,7 +147,9 @@ class ActiveStudyTests(unittest.TestCase):
         donor = new_entries[8]["components"]["B005_B006_transfer"]
         self.assertEqual(donor["status"], "completed")
         self.assertEqual(donor["cluster_predictions"], 9468)
-        self.assertTrue(donor["results_included"])
+        self.assertFalse(donor["results_included"])
+        self.assertTrue(new_entries[8]["active_manuscript_result"])
+        self.assertEqual(new_entries[8]["components"]["B004_conventional_baselines"]["status"], "completed")
         self.assertEqual(new_entries[8]["status"], "reported_partial")
         for experiment_id in (10, 11, 13):
             self.assertEqual(new_entries[experiment_id]["status"], "reported_completed")

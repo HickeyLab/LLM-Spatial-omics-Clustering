@@ -1,6 +1,6 @@
 # Current supplementary tables
 
-Table S7 supplies the original 28-label comparisons in two companion files. The [table crosswalk](../configs/supplementary_table_crosswalk.json) records the reviewer and donor replay sources. Tables moved out of the manuscript are available separately as [Source Data](../data/source_data/README.md).
+Table S7 supplies the original 28-label comparisons in two companion files. The [table crosswalk](../configs/supplementary_table_crosswalk.json) records table sources. Tables moved out of the manuscript are available separately as [Source Data](../data/source_data/README.md).
 
 | Display label | Content | Current source |
 | --- | --- | --- |
@@ -18,8 +18,8 @@ Tables S6a, S10, and S11 use the same 62,369 cells evaluated under the shared 23
 
 Table S9 uses marker means and positive fractions for the blinded baselines. Reference agreement gives equal weight to the two B004 test fields across 62,369 cells eligible under the shared 23-label vocabulary. Changed projected assignments compare paired shared labels across all planned clusters, grouping assignments outside the vocabulary together for this count. [Earlier 28-label results](tables/ieee_reviewer47_20261119/Table_S9.csv)
 
-S7 contains all six method pairs for weighted F1 and cluster purity, with Holm correction across those 12 comparisons. For the shared 23-label results in Figure 2E/G and Results Section 3.2, see the [conditional comparisons](tables/current_manuscript/Figure_2_shared23_conditional_comparisons.csv) and [96 paired regional observations](tables/current_manuscript/Figure_2_shared23_paired_regional_observations.csv). The supplementary methods describe the regional sign-exchangeability assumptions and within-donor scope. [November snapshot](manuscript_primary47.md)
+S7 contains all six method pairs for weighted F1 and cluster purity, with Holm correction across those 12 comparisons. For the shared 23-label results in Figure 2E/G and Results Section 3.2, see the [conditional comparisons](tables/current_manuscript/Figure_2_shared23_conditional_comparisons.csv) and [96 paired regional observations](tables/current_manuscript/Figure_2_shared23_paired_regional_observations.csv). The supplementary methods describe the regional sign-exchangeability assumptions and within-donor scope.
 
 Earlier versions of S2B, S6b and S6c are available in the [IEEE archive](tables/ieee/manifest.json) and [November 11 reviewer table snapshot](tables/ieee_reviewer47_20261111/manifest.json). Earlier studies and their reconstruction entry points are available in the [checksum archive](../data/historical/publication_before_primary47_20261109/index.json).
 
-The [B004 and methods archive](tables/ieee_reviewer47_20261119/README.md) and [transfer archive](tables/ieee_donor47_20261116/manifest.json) retain the earlier editable tables and previews, including [the SpatialSort random-seed comparison (S14b)](tables/ieee_donor47_20261116/Table_S14b.csv).
+The [B004 and methods archive](tables/ieee_reviewer47_20261119/README.md) retains the earlier editable tables and previews.

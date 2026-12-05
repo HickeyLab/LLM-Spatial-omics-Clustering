@@ -78,7 +78,7 @@
     "path": "data/frozen/reviewer47_results_20261111/calibration/calibration_risk_coverage.csv",
     "sha256": "a2168a9e68dd00d4466e26d80161c7a0bc61e6d567463b3e9d3dfbef0ca37c50"
   },
-  "current_donor_table_manifest": "docs/tables/ieee_donor47_20261116/manifest.json",
+  "archived_donor_table_manifest": "docs/tables/ieee_donor47_20261116/manifest.json",
   "archived_ieee_table_manifest": "docs/tables/ieee_reviewer47_20261119/manifest.json",
   "source_data_manifest": "data/source_data/manifest.json"
 }
