@@ -4,6 +4,6 @@ Figures 4B and S16 show GPT-6 Astra reference agreement across eight HuBMAP dono
 
 The Astra run allowed up to 128,000 output tokens per request. All 42 responses passed validation, and the longest used 36,707 output tokens.
 
-The Astra predictions were scored on 2,046,305 eligible cells across 64 fields. Reference agreement is the fraction of eligible cells with matching labels within each field. Each field has equal weight within a donor, and each donor has equal weight in the overall mean. The cluster-majority upper bound is the highest agreement achievable under those weights with one reference label per frozen cluster.
+Across 64 fields, we scored Astra predictions for 2,046,305 cells whose reference labels mapped to the shared 23-label vocabulary. Within each field, reference agreement is the fraction of those cells whose predicted label matches the mapped reference label. Each field has equal weight within a donor, and each donor has equal weight in the overall mean. The cluster-majority upper bound is the highest agreement achievable under those weights with one reference label per frozen cluster.
 
 Astra reached 62.28% equal-donor reference agreement, with an equally weighted cluster-majority upper bound of 76.32%. The [donor scores](Figure_4B_scores.csv) give the agreement and upper bound for each donor.

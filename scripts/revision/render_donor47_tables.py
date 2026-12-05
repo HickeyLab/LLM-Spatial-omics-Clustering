@@ -77,8 +77,8 @@ def table_specs(scores):
                     number(s.agreement-n.agreement,signed=True),number(n.macro_f1),number(s.macro_f1),
                     number(s.in_vocabulary_prediction_coverage,percent=True)])
         add(key,d+' evaluation using 28 and 23 labels',rows,[14,12,13,13,10,11,11,16],[2,3,4,5,6,7],
-            'Both vocabularies use exactly the same reference-eligible cells. The 23-label projection merges or renames the specified classes. '
-            'Reference ITLN+ Epithelial, Noise and PDPN+ Stromal cells are excluded from the eligibility set. '
+            'Both vocabularies use the same cells. The 23-label projection merges or renames the specified classes. '
+            'The evaluation excludes cells whose reference label is ITLN+ Epithelial, Noise or PDPN+ Stromal. '
             'Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. '
             'Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. '
             'This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.',

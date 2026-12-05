@@ -28,7 +28,7 @@ python3.12 -B scripts/replay_completed_reviewer47.py \
 
 Use a fresh output path. The replay checks the immutable manifests, re-parses the saved visible answers and recomputes scores for the 69 base conditions and two Astra extensions. It writes the completed counts and verification to `verification.json` and the November 11 replay to `original_snapshot/`. The [complete score table](../data/frozen/astra_prompt_controls_results_20261115/set_metrics.csv) and [seven matched contrasts](../data/frozen/astra_prompt_controls_results_20261115/control_contrasts.csv) record the expected values. The replay uses saved inputs and requires no local H5AD or API key.
 
-The replay above scores the original 28-label benchmark. [Current Table S9](tables/current_manuscript/Table_S9.csv) reports the same seven archived prompt controls after projection to the shared 23 labels, with equal weight for the two B004 test fields and 62,369 eligible cells.
+The replay above scores the original 28-label benchmark. [Current Table S9](tables/current_manuscript/Table_S9.csv) reports the same seven archived prompt controls after projection to the shared 23 labels, with equal weight for the two B004 test fields and 62,369 cells evaluated under those labels.
 
 To refit the 16 frozen-development logistic calibrators and compare calibration and risk-coverage hashes, use the [November 11 replay](revision/reviewer47_publication_replay.md) with `--recompute-calibration`. Those summaries use the 32 primary B004 sets, which were complete in that snapshot.
 

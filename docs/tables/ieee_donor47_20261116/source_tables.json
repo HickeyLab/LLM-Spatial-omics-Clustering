@@ -430,7 +430,7 @@
         ]
       ],
       "caption": "Table S15a. B005 evaluation using 28 and 23 labels.",
-      "note": "Both vocabularies use exactly the same reference-eligible cells. The 23-label projection merges or renames the specified classes. Reference ITLN+ Epithelial, Noise and PDPN+ Stromal cells are excluded from the eligibility set. Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.",
+      "note": "Both vocabularies use the same cells. The 23-label projection merges or renames the specified classes. The evaluation excludes cells whose reference label is ITLN+ Epithelial, Noise or PDPN+ Stromal. Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.",
       "cell_order_sha256": "80059892dd398b7dedc19171d2ad9fc7037ae1d19c75435ad28e2b0c59032b22",
       "sources": {
         "annotation_donor_metrics.csv": "863dffeddc93d02fe35d8c6a2b253162fd8269d2231aa83edd52df1f3da758b8"
@@ -610,7 +610,7 @@
         ]
       ],
       "caption": "Table S15b. B006 evaluation using 28 and 23 labels.",
-      "note": "Both vocabularies use exactly the same reference-eligible cells. The 23-label projection merges or renames the specified classes. Reference ITLN+ Epithelial, Noise and PDPN+ Stromal cells are excluded from the eligibility set. Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.",
+      "note": "Both vocabularies use the same cells. The 23-label projection merges or renames the specified classes. The evaluation excludes cells whose reference label is ITLN+ Epithelial, Noise or PDPN+ Stromal. Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.",
       "cell_order_sha256": "984ff92a854fd78d932d42cba01b2cad99a0de82b64701bfcc7cda4cf2c89e27",
       "sources": {
         "annotation_donor_metrics.csv": "863dffeddc93d02fe35d8c6a2b253162fd8269d2231aa83edd52df1f3da758b8"

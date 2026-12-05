@@ -31,6 +31,6 @@ PIXIE & Argon & 17.29 & 28.61 & +11.32 & 0.1072 & 0.1542 & 71.26 \\
 PIXIE & DeepSeek & 19.16 & 24.62 & +5.46 & 0.0986 & 0.1192 & 93.65 \\
 \bottomrule
 \end{tabularx}
-\par\smallskip\noindent Both vocabularies use exactly the same reference-eligible cells. The 23-label projection merges or renames the specified classes. Reference ITLN+ Epithelial, Noise and PDPN+ Stromal cells are excluded from the eligibility set. Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.\par
+\par\smallskip\noindent Both vocabularies use the same cells. The 23-label projection merges or renames the specified classes. The evaluation excludes cells whose reference label is ITLN+ Epithelial, Noise or PDPN+ Stromal. Projected predictions outside the 23-label vocabulary remain errors and never remove cells from evaluation. Projected-vocabulary coverage is separate from prediction coverage. Macro-F1 uses the stated fixed vocabulary of 28 or 23 labels. This evaluation using 28 and 23 labels changes the number of classes without generating new predictions.\par
 \endgroup
 \end{table*}
