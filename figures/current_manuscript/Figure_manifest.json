@@ -64,8 +64,8 @@
       "current_figure": "2",
       "part": null,
       "filename": "PNG/Figure_2.png",
-      "sha256": "d083dae87f304c81be95245a64814415ed0bc938c468ca766d3f26ab341ae3cd",
-      "bytes": 707854,
+      "sha256": "803cd114387fcce1346492ad70dbdb910d6ec7355714fde22021eb2dedd4bd38",
+      "bytes": 709779,
       "dimensions_px": [
         1455,
         1800
@@ -73,7 +73,7 @@
       "mode": "RGB",
       "dpi_metadata": null,
       "native_file_copied_byte_exactly": true,
-      "source": "verified_map_style_renderer",
+      "source": "verified_figure_2d_connector_renderer",
       "live_docx_image_dimensions_px": [
         1455,
         1800
@@ -93,10 +93,12 @@
         "b": 0
       },
       "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
-      "source_figure_png_sha256": "8e9ef936936685d369365482f8578498796a2bb111a0b91f901f8dd004900d64",
-      "renderer": "figures/current_manuscript/map_style/render_main_maps.py",
-      "renderer_sha256": "e48c04230cac12d267d7ed2b9869c817a722ca9a17290a0d7885f86db820958a",
-      "live_pdf_artwork_page": 14
+      "source_figure_png_sha256": "d083dae87f304c81be95245a64814415ed0bc938c468ca766d3f26ab341ae3cd",
+      "renderer": "figures/current_manuscript/render_figure_2d_connectors.py",
+      "renderer_sha256": "b2bc7f8ded1704a3746333a5511763ee7e9b262311ef7688508062629d9063df",
+      "live_pdf_artwork_page": 14,
+      "source_figure_png_commit": "d1f7b5eaa8aa29d5185e3fecad8b412cd56b652a",
+      "live_placement_verification": "The saved working manuscript export verifies the source artwork listed in source_figure_png_sha256."
     },
     {
       "current_figure": "3",
