@@ -10,6 +10,8 @@ __pycache__/
 
 # Environments and local configuration
 .venv/
+.venv-replay/
+.venv-annotation/
 venv/
 .env
 .env.*

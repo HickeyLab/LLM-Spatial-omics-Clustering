@@ -1,13 +1,13 @@
 # Python environments
 
-Run commands from the repository root with Python 3.12. Create a fresh virtual environment for each workflow so its dependencies match the selected workflow.
+Run commands from the repository root with Python 3.12. Use `.venv-replay` for the B004 reviewer replay and `.venv-annotation` for the public annotation workflow. Create a separate environment for each other workflow you use.
 
 ```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
+python3.12 -m venv .venv-replay
+source .venv-replay/bin/activate
 ```
 
-Run the install command in the row for your workflow.
+The commands above start the replay environment. Follow the guide and install command for your workflow.
 
 | Workflow | Install command | Guide |
 | --- | --- | --- |
