@@ -2,27 +2,36 @@
 
 This repository accompanies the Hickey Lab study of cell type annotation in spatial proteomics. The study compares unsupervised clustering methods, tests how large language models label clusters from marker profiles, and evaluates the resulting labels against expert references. The manuscript evidence includes the B004 benchmark, HuBMAP donor transfer, and 23 external cohorts.
 
-**[Reproduce the study](#reproduce-the-study)** · **[Annotate your dataset](docs/annotation.md)** · **[Explore figures and tables](#current-manuscript-figures)** · **[Find data](data/README.md)**
+- **[Replay the B004 benchmark](#replay-the-b004-benchmark)** to reproduce scores from saved 28-label results and write `verification.json`.
+- **[Annotate your clusters](docs/annotation.md)** to preview a run locally from a cluster-profile CSV or clustered AnnData, then submit it to populate `annotations.csv` with labels and statuses.
+
+[Figure map](docs/figure_map.md) · [Source Data](data/source_data/README.md) · [Data access](data/README.md)
 
 <picture>
   <source media="(max-width: 520px)" srcset="docs/assets/study-workflow-mobile.svg">
   <img src="docs/assets/study-workflow.svg" alt="Group cells, summarize markers, and assign cell types.">
 </picture>
 
-## Reproduce the study
+<a name="reproduce-the-study"></a>
+
+## Replay the B004 benchmark
 
 Start with the **offline B004 reviewer replay**. It reads saved model responses and regenerates benchmark scores using the original 28-label vocabulary. Use Python 3.12 from the repository root. The replay needs neither an API key nor a raw H5AD file.
 
 ```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
+git clone --depth 1 https://github.com/HickeyLab/LLM-Spatial-omics-Clustering.git
+cd LLM-Spatial-omics-Clustering
+python3.12 -m venv .venv-replay
+source .venv-replay/bin/activate
 python -m pip install -r requirements-reviewer47.txt
 python -B scripts/replay_completed_reviewer47.py --output outputs/manuscript_replay/reviewer47_completed_replay
 ```
 
 Use a fresh output directory. The new `verification.json` should record **71 completed sets**, **284 accepted logical requests**, and **20,076 cluster predictions**. The [reproduction guide](docs/manuscript_reproduction.md) explains how this replay relates to the current 23-label evidence. The [environment guide](docs/environments.md) maps each workflow to its dependencies.
 
-## Annotate your dataset
+<a name="annotate-your-dataset"></a>
+
+## Annotate your clusters
 
 Use the [annotation quickstart](docs/annotation.md) to label existing clusters from a marker-profile CSV or clustered AnnData. Install the command from a versioned checkout, then prepare and inspect a run locally. Submit it to the OpenAI Responses API when ready. The [paired synthetic example](examples/annotation/) shows how both formats produce the same cluster profiles.
 

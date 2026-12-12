@@ -20,9 +20,13 @@ Use a fresh output directory for each replay. The canonical accepted bank contai
 
 The [completed B004 package](revision/reviewer47_completed_publication_20261115.md) contains 71 completed sets, 284 accepted logical requests and 20,076 cluster predictions. It includes the 32-set primary benchmark, the recovered 75-cluster DeepSeek–Leiden selected-means item and eight native OpenAI Batch requests for the two Leiden–Astra controls.
 
+Use the [README quickstart](../README.md#replay-the-b004-benchmark) to clone the repository. Run these commands from the checkout root.
+
 ```bash
-python3.12 -m pip install -r requirements-reviewer47.txt
-python3.12 -B scripts/replay_completed_reviewer47.py \
+python3.12 -m venv .venv-replay
+source .venv-replay/bin/activate
+python -m pip install -r requirements-reviewer47.txt
+python -B scripts/replay_completed_reviewer47.py \
   --output outputs/manuscript_replay/reviewer47_completed_replay
 ```
 

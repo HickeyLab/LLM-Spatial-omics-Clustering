@@ -4,14 +4,16 @@ Cell Masks assigns a label to each existing cluster from its marker profile and 
 
 ## Install from GitHub
 
-Use Python 3.12 in a new virtual environment. This example uses the first annotation release. Record its commit with your analysis.
+Use Python 3.12 in a dedicated annotation environment. This example checks out the first annotation release into its own folder and creates the environment beside it. Record the commit with your analysis.
 
 ```bash
-git clone --branch annotation-v0.1.0 --depth 1 https://github.com/HickeyLab/LLM-Spatial-omics-Clustering.git
-cd LLM-Spatial-omics-Clustering
+git clone --branch annotation-v0.1.0 --depth 1 \
+  https://github.com/HickeyLab/LLM-Spatial-omics-Clustering.git \
+  LLM-Spatial-omics-Clustering-annotation
+cd LLM-Spatial-omics-Clustering-annotation
 git rev-parse HEAD
-python3.12 -m venv .venv
-. .venv/bin/activate
+python3.12 -m venv ../.venv-annotation
+source ../.venv-annotation/bin/activate
 python -m pip install '.[anndata]'
 cell-masks --help
 ```
