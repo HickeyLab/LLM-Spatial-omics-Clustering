@@ -1,15 +1,15 @@
 # Reproduce the retained manuscript
 
-The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_display_crosswalk.json) and [table index](supplementary_table_numbering.md) define the current manuscript figures and tables. The [B004 primary annotation bank](../data/frozen/annotation47_results_20261111/manifest.json) and [primary clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) pin the primary results and inputs. Figure S6A uses the [47-channel reference-profile manifest](../data/frozen/reference47_profiles_20261110/manifest.json), covering all 27 non-Noise reference types and all 47 stored channels. Reproduction works offline after installing Python dependencies. It makes no model calls or clustering updates. Optional recalibration fits use the frozen development data.
+The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_display_crosswalk.json) and [table index](supplementary_table_numbering.md) define the current manuscript figures and tables. The [B004 primary annotation bank](../data/frozen/annotation47_results_20261111/manifest.json) and [primary clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) pin the primary results and inputs. Figure S6A uses the [47-channel reference-profile manifest](../data/frozen/reference47_profiles_20261110/manifest.json), covering all 27 non-Noise reference types and all 47 stored channels. The scoring replays below run offline after dependency installation. They use saved model outputs and frozen clustering assignments. Optional recalibration fits use the frozen development data. Use the [environment guide](environments.md) to select the right dependency file.
 
 ## Current scoring replay
 
-Install Python 3.12 and `requirements-publication-figures.txt`. The scoring replay itself uses NumPy and pandas. Copy the frozen inputs to an ignored output directory so immutable source files remain intact:
+Use Python 3.12 with `requirements-publication-figures.txt`. The scoring replay itself uses NumPy and pandas. Copy the frozen inputs to an ignored output directory so immutable source files remain intact:
 
 ```bash
-mkdir -p outputs
-cp -R data/frozen/annotation47_results_20261111 outputs/annotation47_replay
-python3.12 scripts/revision/score_annotation47_completed.py --replay --output outputs/annotation47_replay
+mkdir -p outputs/manuscript_replay
+cp -R data/frozen/annotation47_results_20261111 outputs/manuscript_replay/annotation47_replay
+python3.12 scripts/revision/score_annotation47_completed.py --replay --output outputs/manuscript_replay/annotation47_replay
 ```
 
 Use a fresh output directory for each replay. The canonical accepted bank contains 128 logical request items and 9,024 cluster labels across 32 method/model/arm sets. Exact `(File_ID, ID)` joins retain all 220,082 cells. Primary scores use the original 28 labels including Noise and weight the two fixed test regions equally. Fixed-vocabulary macro-F1 assigns zero to absent classes within each region before averaging. Missing or invalid predictions remain in the planned denominator; all final sets were delivered completely. The replay reconstructs cell predictions, regional/pooled metrics, paired contrasts, per-type values, confusion matrices, cluster-bound decompositions and four-method model-consensus CD8+ T profiles.
@@ -23,7 +23,7 @@ The [completed B004 package](revision/reviewer47_completed_publication_20261115.
 ```bash
 python3.12 -m pip install -r requirements-reviewer47.txt
 python3.12 -B scripts/replay_completed_reviewer47.py \
-  --output outputs/reviewer47_completed_replay
+  --output outputs/manuscript_replay/reviewer47_completed_replay
 ```
 
 Use a fresh output path. The replay checks the immutable manifests, re-parses the saved visible answers and recomputes scores for the 69 base conditions and two Astra extensions. It writes the completed counts and verification to `verification.json` and the November 11 replay to `original_snapshot/`. The [complete score table](../data/frozen/astra_prompt_controls_results_20261115/set_metrics.csv) and [seven matched contrasts](../data/frozen/astra_prompt_controls_results_20261115/control_contrasts.csv) record the expected values. The replay uses saved inputs and requires no local H5AD or API key.
@@ -36,7 +36,7 @@ The [current table index](supplementary_table_numbering.md) lists the retained t
 
 ## Manuscript artwork and figure generation
 
-The [saved manuscript artwork](../figures/current_manuscript/PNG) uses the current figure numbers. The [figure map](figure_map.md) links current figures to the [stable renderer identifiers and source files](../notebooks/final_figures/README.md).
+The [saved manuscript artwork](../figures/current_manuscript/PNG) uses the current figure numbers. The [figure map](figure_map.md) links current figures to the [stable renderer identifiers and source files](../notebooks/final_figures/README.md). For Figure 4, the [renderer instructions](../figures/current_manuscript/Figure_4_benchmark.md#rendering-the-artwork) describe how to assemble retained artwork and draw the heatmap from released benchmark scores.
 
 To reproduce the archived B004 prompt and marker-representation controls underlying current Figures S2 and S8, use a fresh output directory:
 
