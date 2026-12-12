@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-spatial-omics-clustering"
+version = "0.1.0"
+description = "Annotate spatial-omics cluster profiles with the OpenAI Responses API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["openai>=2,<3"]
+
+[project.optional-dependencies]
+anndata = ["anndata>=0.11,<0.13", "numpy>=1.26,<3", "pandas>=2,<4", "scipy>=1.12,<2"]
+
+[project.scripts]
+cell-masks = "llm_spatial_omics_clustering.annotation.cli:main"
+
+[project.urls]
+Repository = "https://github.com/HickeyLab/LLM-Spatial-omics-Clustering"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["llm_spatial_omics_clustering", "llm_spatial_omics_clustering.annotation*"]
+namespaces = false

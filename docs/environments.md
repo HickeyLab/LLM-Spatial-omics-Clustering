@@ -1,6 +1,6 @@
 # Python environments
 
-Run commands from the repository root with Python 3.12. Create a fresh virtual environment for each workflow so its dependency versions match the corresponding requirements file.
+Run commands from the repository root with Python 3.12. Create a fresh virtual environment for each workflow so its dependencies match the selected workflow.
 
 ```bash
 python3.12 -m venv .venv
@@ -11,6 +11,7 @@ Run the install command in the row for your workflow.
 
 | Workflow | Install command | Guide |
 | --- | --- | --- |
+| Annotate new cluster profiles | `python -m pip install '.[anndata]'` from the versioned checkout | [Annotation quickstart](annotation.md) |
 | Completed B004 reviewer replay | `python -m pip install -r requirements-reviewer47.txt` | [Offline replay and expected counts](manuscript_reproduction.md#reviewer-controls-and-recalibration-replay) |
 | Current B004 scoring replay and native figure exports | `python -m pip install -r requirements-publication-figures.txt` | [Scoring](manuscript_reproduction.md#current-scoring-replay) · [Artwork](manuscript_reproduction.md#manuscript-artwork-and-figure-generation) |
 | Compact offline manuscript replay | `python -m pip install -r requirements-manuscript-replay.txt` | [Frozen replay inputs](../data/frozen/manuscript_replay/README.md) |

@@ -41,6 +41,7 @@ outputs/supplementary/*
 # final generated artifacts
 outputs/source_rebuilt/
 outputs/manuscript_replay/
+outputs/public_annotation/
 
 # Local publication figure layout and notebook checks.
 figures/publication/*_preview.png
