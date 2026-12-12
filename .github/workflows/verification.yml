@@ -1,0 +1,63 @@
+name: Verify annotation and study replay
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  annotation:
+    name: Annotation on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            src
+            tests
+            examples/annotation
+            docs
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install both input adapters
+        run: python -m pip install '.[anndata]'
+      - name: Verify the installed CLI
+        working-directory: ${{ runner.temp }}
+        run: cell-masks --help
+      - name: Test input, prepared runs, and mocked transport
+        run: python -m unittest discover -s tests -p 'test_public_annotation*.py'
+
+  b004:
+    name: Frozen B004 reviewer replay
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            src
+            scripts
+            configs
+            data/frozen/annotation47_results_20261111
+            data/frozen/reviewer47_results_20261111
+            data/frozen/reviewer47_response_evidence_20261111
+            data/frozen/reviewer47_deepseek_completion_20261115
+            data/frozen/astra_prompt_controls_results_20261115
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install the pinned replay environment
+        run: python -m pip install -r requirements-reviewer47.txt
+      - name: Replay from saved responses
+        run: python -B scripts/replay_completed_reviewer47.py --output "$RUNNER_TEMP/b004"

@@ -2,7 +2,7 @@
 
 This repository accompanies the Hickey Lab study of cell type annotation in spatial proteomics. The study compares unsupervised clustering methods, tests how large language models label clusters from marker profiles, and evaluates the resulting labels against expert references. The manuscript evidence includes the B004 benchmark, HuBMAP donor transfer, and 23 external cohorts.
 
-**[Reproduce the study](#reproduce-the-study)** · **[Explore figures and tables](#current-manuscript-figures)** · **[Find data](data/README.md)**
+**[Reproduce the study](#reproduce-the-study)** · **[Annotate your dataset](docs/annotation.md)** · **[Explore figures and tables](#current-manuscript-figures)** · **[Find data](data/README.md)**
 
 ```mermaid
 flowchart LR
@@ -27,6 +27,10 @@ python -B scripts/replay_completed_reviewer47.py --output outputs/manuscript_rep
 
 Use a fresh output directory. The new `verification.json` should record **71 completed sets**, **284 accepted logical requests**, and **20,076 cluster predictions**. The [reproduction guide](docs/manuscript_reproduction.md) explains how this replay relates to the current 23-label evidence. The [environment guide](docs/environments.md) maps each workflow to its dependencies.
 
+## Annotate your dataset
+
+Use the [annotation quickstart](docs/annotation.md) to label existing clusters from a marker-profile CSV or clustered AnnData. Install the command from a versioned checkout, then prepare and inspect a run locally. Submit it to the OpenAI Responses API when ready. The [paired synthetic example](examples/annotation/) shows how both formats produce the same cluster profiles.
+
 ## Current manuscript figures
 
 | What you need | Where to find it |
@@ -42,7 +46,8 @@ Use a fresh output directory. The new `verification.json` should record **71 com
 | --- | --- |
 | [`docs/`](docs) · [`configs/`](configs) | Study guides, protocol records, and manifests |
 | [`notebooks/`](notebooks) · [`scripts/`](scripts) | Figure notebooks, renderers, and offline replay commands |
-| [`src/`](src) · [`tests/`](tests) | Shared Python analysis code and validation checks |
+| [`src/`](src) · [`tests/`](tests) | Public annotation command, shared Python analysis code, and validation checks |
+| [`examples/annotation/`](examples/annotation) | Worked input for the CSV and clustered AnnData workflows |
 | [`figures/`](figures) · [`data/`](data) · [`outputs/`](outputs) | Saved artwork, deposited source values, frozen inputs, and published output records |
 
 ## Archived replay snapshot
