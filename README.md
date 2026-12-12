@@ -4,15 +4,10 @@ This repository accompanies the Hickey Lab study of cell type annotation in spat
 
 **[Reproduce the study](#reproduce-the-study)** · **[Annotate your dataset](docs/annotation.md)** · **[Explore figures and tables](#current-manuscript-figures)** · **[Find data](data/README.md)**
 
-```mermaid
-flowchart LR
-    accTitle: Spatial proteomics annotation benchmark
-    accDescr: Cluster cells from processed marker measurements, summarize markers in each cluster, assign labels with language models, and compare predictions with expert references.
-    measurements["Processed marker measurements"] --> clusters["Cell clusters"]
-    clusters --> profiles["Cluster marker profiles"]
-    profiles --> labels["LLM cell type labels"]
-    labels --> scores["Agreement with reference labels"]
-```
+<picture>
+  <source media="(max-width: 520px)" srcset="docs/assets/study-workflow-mobile.svg">
+  <img src="docs/assets/study-workflow.svg" alt="Group cells, summarize markers, and assign cell types.">
+</picture>
 
 ## Reproduce the study
 

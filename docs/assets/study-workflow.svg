@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 147" width="744" height="147" role="img" aria-labelledby="title description">
+  <title id="title">Cell type annotation workflow</title>
+  <desc id="description">Group cells into clusters, summarize their markers, and assign a cell type to each cluster.</desc>
+    <style>
+      svg {
+        --text: #17212d;
+        --line: #667487;
+        --grid: #a7b4c3;
+        --blue: #2864a6;
+        --teal: #007b6b;
+        --rust: #b3672a;
+      }
+      @media (prefers-color-scheme: dark) {
+        svg {
+          --text: #edf3fb;
+          --line: #a2afbf;
+          --grid: #7b899c;
+          --blue: #7bbaff;
+          --teal: #59cbbb;
+          --rust: #ee9f5d;
+        }
+      }
+      text { fill: var(--text); font: 600 25px system-ui, sans-serif; }
+      .frame { fill: none; stroke: var(--grid); stroke-width: 1.4; }
+      .connector { fill: none; stroke: var(--line); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  <defs>
+    <g id="cells">
+      <g fill="var(--blue)">
+        <circle cx="24" cy="38" r="3.8"/><circle cx="35" cy="39" r="3.8"/>
+        <circle cx="19" cy="48" r="3.8"/><circle cx="29" cy="52" r="3.8"/>
+        <circle cx="39" cy="54" r="3.8"/><circle cx="46" cy="46" r="3.8"/>
+      </g>
+      <g fill="var(--teal)">
+        <circle cx="57" cy="20" r="3.8"/><circle cx="63" cy="10" r="3.8"/>
+        <circle cx="73" cy="12" r="3.8"/><circle cx="63" cy="27" r="3.8"/>
+        <circle cx="74" cy="24" r="3.8"/><circle cx="82" cy="17" r="3.8"/>
+      </g>
+      <g fill="var(--rust)">
+        <circle cx="89" cy="38" r="3.8"/><circle cx="100" cy="35" r="3.8"/>
+        <circle cx="108" cy="44" r="3.8"/><circle cx="90" cy="49" r="3.8"/>
+        <circle cx="98" cy="55" r="3.8"/><circle cx="110" cy="56" r="3.8"/>
+      </g>
+    </g>
+    <g id="marker-profiles">
+      <path class="frame" d="M13 9H113V61H13ZM38 9V61M63 9V61M88 9V61M13 26H113M13 44H113"/>
+      <g fill="var(--blue)">
+        <rect x="17" y="13" width="17" height="9" opacity=".85"/>
+        <rect x="42" y="13" width="17" height="9" opacity=".28"/>
+        <rect x="67" y="13" width="17" height="9" opacity=".53"/>
+        <rect x="92" y="13" width="17" height="9" opacity=".15"/>
+      </g>
+      <g fill="var(--teal)">
+        <rect x="17" y="30" width="17" height="10" opacity=".38"/>
+        <rect x="42" y="30" width="17" height="10" opacity=".76"/>
+        <rect x="67" y="30" width="17" height="10" opacity=".17"/>
+        <rect x="92" y="30" width="17" height="10" opacity=".52"/>
+      </g>
+      <g fill="var(--rust)">
+        <rect x="17" y="48" width="17" height="9" opacity=".14"/>
+        <rect x="42" y="48" width="17" height="9" opacity=".42"/>
+        <rect x="67" y="48" width="17" height="9" opacity=".73"/>
+        <rect x="92" y="48" width="17" height="9" opacity=".31"/>
+      </g>
+    </g>
+    <g id="cell-types">
+      <path class="frame" d="M14 9H112V61H14ZM14 26H112M14 44H112"/>
+      <circle cx="29" cy="18" r="4" fill="var(--blue)"/>
+      <circle cx="29" cy="35" r="4" fill="var(--teal)"/>
+      <circle cx="29" cy="52" r="4" fill="var(--rust)"/>
+      <path class="connector" d="M43 18H90M43 35H78M43 52H100"/>
+    </g>
+    <path id="arrow" class="connector" d="M0 0H42M34-7L42 0 34 7"/>
+  </defs>
+  <use href="#cells" x="62" y="20"/>
+  <use href="#arrow" x="226" y="56"/>
+  <use href="#marker-profiles" x="309" y="20"/>
+  <use href="#arrow" x="476" y="56"/>
+  <use href="#cell-types" x="556" y="20"/>
+  <g text-anchor="middle">
+    <text x="125" y="124">Group cells</text>
+    <text x="372" y="124">Summarize markers</text>
+    <text x="619" y="124">Assign cell types</text>
+  </g>
+</svg>
