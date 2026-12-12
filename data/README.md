@@ -1,48 +1,26 @@
-# Data
+# Data access
 
-Large manuscript data are not stored in Git. Two small publication-critical
-input sets are versioned so their notebooks run from a clean clone:
+Use the [manuscript figure map](../docs/figure_map.md) and [table index](../docs/supplementary_table_numbering.md) to find the data for a specific result. The files in Git include deposited tables, plotted values, and frozen replay inputs. Large cell-level measurements are available through the records below.
 
-- [`frozen/v3_k300_assignments/`](frozen/v3_k300_assignments/README.md) contains
-  byte-preserving compressed copies of the four source-traced K=300 assignment
-  tables and a manifest that pins their decompressed SHA-256 values, common
-  220,082-cell key set, and observed cluster counts (300, 300, 246, and 300).
-  It also contains the hash-locked four-LLM modal labels used by Figure 2
-  Panels I and J.
-- [`tables/`](tables/README.md) contains the authoritative Table S2 source.
+| Resource | Contents | Access |
+| --- | --- | --- |
+| [Current figures and captions](../docs/figure_map.md) | Current artwork, source values where supplied, and versioned rendering or replay entry points | In this repository |
+| [Source Data](source_data/README.md) | Displayed values from tables that moved out of the manuscript | In this repository |
+| [Figure 4B benchmark scores](../figures/current_manuscript/Figure_4_benchmark.md) | Combined HuBMAP and external cohort scores and the evaluation protocols | In this repository |
+| [Primary B004 cluster assignments](frozen/clustering47_primary_20261108/README.md) and [annotation bank](frozen/annotation47_results_20261111/README.md) | Frozen memberships, saved responses, and scores for the 47-marker benchmark | In this repository |
+| [Reviewer replay inputs](../docs/manuscript_reproduction.md#reviewer-controls-and-recalibration-replay) | Saved B004 annotation results and reviewer experiments | In this repository. The offline replay needs no API key or H5AD file. |
+| [Duke Research Data Repository record 505](https://research.repository.duke.edu/record/505) | `CODEX_annotated.zip`, containing `20260130_HuBMAP_experted_annotated.h5ad` | External download. The loader checks the archive MD5 and extracted H5AD SHA-256. |
+| [Duke Research Data Repository record 565](https://research.repository.duke.edu/record/565) | Twelve before/after REDSEA H5ADs and the historical Yang reference H5AD | External download. Version 1, DOI [10.7924/r4r565](https://doi.org/10.7924/r4r565). See the [file manifest](../configs/duke_record_565_manifest.json). |
 
-Keep larger local files in the appropriate tier:
+## External measurements
 
-- `raw/`: immutable source data.
-- `interim/`: temporary or partially transformed data.
-- `processed/`: analysis-ready data used by the figure notebooks.
+Record 505 supplies an annotated H5AD for the Figure 2 reference workflow and related downstream analyses. The loader caches the ZIP, extracted H5AD, and verification receipt under the ignored `data/raw/duke_research_repository/` directory.
 
-Document the source, version, and transformation history when data are added.
+Record 565 supplies the compensation and matching inputs for current Figures 1 and S3–S5. For the corresponding figure notebooks, download the exact files into `data/processed/`. Use the [record 565 manifest](../configs/duke_record_565_manifest.json) to check filenames, sizes, and MD5 values. The Figure 1 reference-matching step uses `20260130_HuBMAP_Yang_annotate_with_area.h5ad` from record 565. Treat the record 505 reference H5AD as a separate input.
 
-The annotated H5AD used directly as the Figure 2 ground-truth source and by
-the downstream Figures 3--4 and Supplementary Figures S3--S4 is downloaded on
-demand from [Duke Research Data Repository record
-505](https://research.repository.duke.edu/record/505). The ignored
-`raw/duke_research_repository/` cache stores the public `CODEX_annotated.zip`
-archive, the extracted `20260130_HuBMAP_experted_annotated.h5ad`, and a
-verification receipt. The loader checks the archive MD5 and extracted H5AD
-SHA-256 before use.
+## Frozen and historical inputs
 
-Record 505 is not presented as the complete Figure 1 source. Figure 1 and
-Supplementary Figure S1 require twelve H5AD files forming six before/after
-REDSEA pairs; Supplementary Figure S2 uses the corresponding three-method
-subset. Figure 1 Panels C--F and Supplementary Figure S2 also use the
-historical reference `20260130_HuBMAP_Yang_annotate_with_area.h5ad`.
+- The [primary clustering manifest](frozen/clustering47_primary_20261108/manifest.json) pins the current 47-marker B004 benchmark partitions. The [earlier K=300 bundle](frozen/v3_k300_assignments/README.md) contains separate byte-preserved assignments and modal labels for the earlier Figure 2 export.
+- The [frozen data guide](frozen/README.md) and [historical publication archive](historical/publication_before_primary47_20261109/index.json) link prior figures, scores, and manifests. The [legacy table guide](tables/README.md) describes the archived Table S2 data.
 
-That exact 13-file input set is published in [Duke Research Data Repository
-record 565](https://research.repository.duke.edu/record/565) (version 1, DOI
-[`10.7924/r4r565`](https://doi.org/10.7924/r4r565)). Download the files into
-the repository-relative `data/processed/` directory before running the Figure
-1, S1, or S2 notebooks. The published filenames, byte sizes, and MD5 checksums
-are pinned in
-[`configs/duke_record_565_manifest.json`](../configs/duke_record_565_manifest.json).
-
-Record 505 does not contain these REDSEA files. Its
-`20260130_HuBMAP_experted_annotated.h5ad` has the columns needed by the Figure 1
-reference-matching step, but equivalence to record 565's historical
-`20260130_HuBMAP_Yang_annotate_with_area.h5ad` has not been established.
+Store immutable source measurements under `data/raw/`, temporary transformations under `data/interim/`, and notebook-ready measurements under `data/processed/`. These data files are local to your checkout. Record the source, version, and transformation history when preparing inputs.
