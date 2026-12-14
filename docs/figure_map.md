@@ -1,6 +1,6 @@
 # Working revised manuscript figure map
 
-The saved working revision contains four main figures and thirteen supplementary figures, S1–S13, in 20 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
+The saved working revision contains four main figures and twelve supplementary figures, S1–S12, in 19 artwork placements. The [display index](../configs/manuscript_display_crosswalk.json) and [artwork manifest](../figures/current_manuscript/Figure_manifest.json) record their hashes. The display index records the saved sources for the [captions](../figures/current_manuscript/Figure_captions.txt).
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Use the **Current artwork** column to view the saved working revision. A renderer may assemble saved artwork or redraw plots from released values. A replay recomputes analyses from saved inputs. Native notebooks use stable identifiers and may reconstruct an earlier snapshot with different labels or artwork. The [reproduction guide](manuscript_reproduction.md) lists the inputs for each route.
 
@@ -26,8 +26,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | Redraw from [released values](../figures/current_manuscript/figure_s8_retained_scores.csv) and retained artwork · [Renderer](../figures/current_manuscript/render_figure_s8_retained_scores.py) · [Earlier native notebook](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb) |
 | S9. 28-label and 23-label vocabulary comparison | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | Saved artwork |
 | S10. Reference maps across 64 tissue regions | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | Edit the legend in retained artwork · [Renderer](../figures/current_manuscript/render_figure_s10_legend.py) |
-| S11. Paired reference label agreement | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) · [Source data](../figures/current_manuscript/figure_s11_reference_agreement.csv) | Render from released values · [Renderer](../figures/current_manuscript/render_figure_s11.py) |
-| S12. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | Saved artwork |
-| S13. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S13.png) | Saved artwork |
+| S11. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | Saved artwork |
+| S12. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | Saved artwork |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.

@@ -1,8 +1,8 @@
 Working revised manuscript figures
 
-The four main figures and thirteen supplementary figures (S1–S13) use 20 artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
+The four main figures and twelve supplementary figures (S1–S12) use 19 artwork PNGs. Panels A–B and C of Figure 4 appear on the same manuscript page. Figure_4_Complete.png assembles them at full resolution. Figure S5 is supplied in parts A, B and C.
 
-The previously verified manuscript PDF and its page assignments are recorded in Figure_manifest.json.
+The PDF page assignments in Figure_manifest.json refer to the earlier export and predate the supplementary figure renumbering.
 
 Artwork uses regular 5.5 pt Arial for text including condition, model, method, and group labels. Panel letters and designated bold panel titles use 8 pt Arial Bold. Sizes are measured at the recorded manuscript placement width. Figure S5 uses a common placement width and aligned panel-letter and method-grid origins for parts A–C.
 
@@ -13,7 +13,5 @@ To reproduce the Figure 3C unit scale, extract PNG/Figure_3.png from commit cac9
 The rendering scripts in map_style reproduce the map frames and scale bars in Figures 2C, 3E, 4C, S4, and S10 from the prior figure PNGs.
 
 Figure_4_benchmark_scores.csv contains the values for the HuBMAP and external heatmap blocks. Figure_4_benchmark.md links the score sources and describes the matched supervised comparisons.
-
-Figure S11 uses the donor counts and agreement percentages in figure_s11_reference_agreement.csv. The renderer takes that CSV and the output PNG path as arguments.
 
 The display index and figure map are at ../../configs/manuscript_display_crosswalk.json and ../../docs/figure_map.md. Earlier native exports and replay instructions describe previous snapshots.

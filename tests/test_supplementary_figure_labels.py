@@ -1,4 +1,5 @@
 """Guard manuscript display numbering and stable native replay paths."""
+import csv
 import hashlib
 import json
 from pathlib import Path
@@ -44,20 +45,18 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
     def test_navigation_uses_the_current_figure_map(self):
         index = json.loads((ROOT / 'configs/manuscript_display_crosswalk.json').read_text())
         records = index['figures']
-        expected_ids = {str(i) for i in range(1, 5)} | {f'S{i}' for i in range(1, 14)}
+        expected_ids = {str(i) for i in range(1, 5)} | {f'S{i}' for i in range(1, 13)}
         self.assertEqual(set(records), expected_ids)
         self.assertEqual(records['S7']['source_figure_id'], 'S7')
         self.assertEqual(records['S8']['source_figure_id'], 'S8')
-        self.assertIn('Sensitivity to the number of Leiden clusters containing cells', records['S12']['caption'])
-        self.assertIn('Reference agreement across three annotation runs at K=300', records['S13']['caption'])
-        self.assertIn('GARDEN benchmark and Dryad atlas reference labels', records['S11']['caption'])
-        self.assertEqual(records['S11']['panels'], [])
-        self.assertTrue((ROOT / records['S11']['source_data']).is_file())
-        self.assertTrue((ROOT / records['S11']['renderer']).is_file())
+        self.assertIn('Sensitivity to the number of Leiden clusters containing cells', records['S11']['caption'])
+        self.assertIn('Reference agreement across three annotation runs at K=300', records['S12']['caption'])
+        self.assertEqual(records['S11']['panels'], ['A', 'B'])
+        self.assertEqual(records['S12']['panels'], [])
         manifest_path = ROOT / index['current_artwork_manifest']
         artwork_manifest = json.loads(manifest_path.read_text())
         self.assertEqual(artwork_manifest['figure_count'], len(expected_ids))
-        self.assertEqual(artwork_manifest['png_count'], 20)
+        self.assertEqual(artwork_manifest['png_count'], 19)
         caption_path = ROOT / 'figures/current_manuscript/Figure_captions.txt'
         self.assertEqual(hashlib.sha256(caption_path.read_bytes()).hexdigest(),
                          artwork_manifest['captions_sha256'])
@@ -81,7 +80,12 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
                 self.assertEqual(hashlib.sha256(image.read_bytes()).hexdigest(), entry['sha256'])
                 images[image] = entry['sha256']
 
-        self.assertEqual(len(images), 20)
+        with (manifest_path.parent / 'Figure_inventory.csv').open(newline='') as handle:
+            inventory = list(csv.DictReader(handle))
+        self.assertEqual([(row['current_figure'], row['file'], row['sha256']) for row in inventory],
+                         [(entry['current_figure'], entry['filename'], entry['sha256'])
+                          for entry in artwork_manifest['files']])
+        self.assertEqual(len(images), 19)
         self.assertEqual(images, {manifest_path.parent / entry['filename']: entry['sha256']
                                   for entry in artwork_manifest['files']})
         self.assertEqual(set(images), set((manifest_path.parent / 'PNG').glob('*.png')))
