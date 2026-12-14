@@ -4,7 +4,9 @@ The [combined score table](Figure_4_benchmark_scores.csv) contains every value p
 
 ## HuBMAP donors
 
-The eight donors use the Yang reference mapped to the 23-label vocabulary. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 cells evaluated. The [HuBMAP donor scores](Figure_4B_scores.csv) report agreement, the gap to the upper bound, and disagreement remaining at the bound.
+For all eight donors, we used the expert-curated labels stored in `obs/cell_type_update` in the processed HuBMAP H5AD. As in [Miao et al.](https://www.biorxiv.org/content/10.64898/2026.04.18.719315v1), we assigned cell types from cluster marker profiles and reviewed the staining in the raw CODEX images. We refined mixed clusters by splitting them or applying manual gates. These labels provide a common reference for scoring. Clustering also contributed to the reference, so agreement alone cannot establish a cell’s biological identity.
+
+We mapped the original 28 labels to the 23-label vocabulary for scoring. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 cells evaluated. The [HuBMAP donor scores](Figure_4B_scores.csv) report agreement, the gap to the upper bound, and disagreement remaining at the bound.
 
 B004 was the development donor. For the seven-donor transfer comparison, the four classical classifiers and Seurat used 47 markers and the 83,191 cells whose reference labels mapped to the 23-label vocabulary in the four frozen B004 training fields. STELLAR used all 90,296 cells in the 28-label vocabulary in the same training fields. Its native per-cell argmax was projected onto the 23-label vocabulary for scoring. The [supervised run record](hubmap_benchmark/README.md) gives the estimators and source inputs.
 

@@ -6,9 +6,9 @@
   "source_manuscript_docx_sha256": "de5322b30df7faaccc83bd531f7c84a4f63090899ce2124a94824ec3eefc3d40",
   "source_saved_export": "Saved working manuscript after the map border and scale-bar update",
   "source_saved_export_time_local": "2026-12-05T14:01:45.979344-05:00 America/New_York",
-  "figure_count": 17,
-  "png_count": 20,
-  "numbering": "Working revised manuscript display labels. Supplementary figures run from S1 to S13. Figure 4 uses an A–B image and a panel C image. Figure S5 uses separate A, B and C images.",
+  "figure_count": 16,
+  "png_count": 19,
+  "numbering": "Working revised manuscript display labels. Supplementary figures run from S1 to S12. Figure 4 uses an A–B image and a panel C image. Figure S5 uses separate A, B and C images.",
   "all_png_sources_preserved_without_resampling": true,
   "all_current_native_pngs_bound_to_saved_live_content": false,
   "strict_all_elements_600dpi_certification": false,
@@ -728,32 +728,6 @@
       "current_figure": "S11",
       "part": null,
       "filename": "PNG/Figure_S11.png",
-      "sha256": "94d6bc19a963f751f37f488c5ac3d48b863e891835db21995061565c25d00e8c",
-      "bytes": 119705,
-      "dimensions_px": [
-        3414,
-        1440
-      ],
-      "mode": "RGB",
-      "dpi_metadata": [
-        599.9988,
-        599.9988
-      ],
-      "native_file_copied_byte_exactly": true,
-      "source": "native_resolution_terminology_revision",
-      "live_display_width_inches": 5.69,
-      "live_display_height_inches": 2.3979286964129485,
-      "native_export_pixels_per_display_inch": 600.0,
-      "source_data": "figures/current_manuscript/figure_s11_reference_agreement.csv",
-      "source_data_sha256": "5615edd66da79a4b6a05c35baa02c2d2c321544e85d2e783473b8359aa7276c8",
-      "renderer": "figures/current_manuscript/render_figure_s11.py",
-      "renderer_sha256": "6e75107a9af9e47f71bb6b40fa88234a71def3100a43405a9d37e7d0d71415c5",
-      "live_placement_verification": "Visually verified in the saved working manuscript in Google Docs."
-    },
-    {
-      "current_figure": "S12",
-      "part": null,
-      "filename": "PNG/Figure_S12.png",
       "sha256": "9ac0459727300e1b4586ad2a5d48335e8bf1264efebc99291352e28985cf5210",
       "bytes": 465571,
       "dimensions_px": [
@@ -788,9 +762,9 @@
       "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe"
     },
     {
-      "current_figure": "S13",
+      "current_figure": "S12",
       "part": null,
-      "filename": "PNG/Figure_S13.png",
+      "filename": "PNG/Figure_S12.png",
       "sha256": "2fd4de929ad9c7ec261923838b93b86b9044a054520ad93aa162b3d230290804",
       "bytes": 188819,
       "dimensions_px": [
@@ -825,7 +799,7 @@
       "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe"
     }
   ],
-  "captions_sha256": "d37a61372a50c738580e35d298f78c572cdb26a6961c6e77ec0fd11cedba4902",
+  "captions_sha256": "57d9f1dbe4f2c403691ffdcbdde2e054d088ee88ac0bf4dc06c001450f9550c3",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
@@ -843,7 +817,7 @@
       "saved_manuscript_caption_page": 19
     }
   },
-  "caption_source_note": "The 17 captions match the saved working manuscript. Per-figure records identify the source of each wording update.",
+  "caption_source_note": "The 16 captions use the saved source wording. On 2026-12-14 the cluster-count and repeatability figures were renumbered S11 and S12, respectively. Source hashes and pagination refer to the original exports.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,
