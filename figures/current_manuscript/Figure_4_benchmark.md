@@ -1,6 +1,6 @@
 # Figure 4 benchmark
 
-The [combined score table](Figure_4_benchmark_scores.csv) contains every value plotted in Figure 4B. Scores are percentages. The cluster-majority upper bound gives the highest agreement with one reference label per frozen Leiden cluster under each row’s reference and scoring weights.
+The [combined score table](Figure_4_benchmark_scores.csv) contains every value plotted in Figure 4B. Scores are percentages. Both blocks use GPT-6.3 Astra at maximum reasoning with all feature means. The [unrounded Astra scores](Figure_4B_astra.json) give 65.02% across eight donors, 65.08% across the seven held-out donors and 70.67% across 23 external cohorts. Average before rounding to two decimals. The cluster-majority upper bound gives the highest agreement with one reference label per frozen Leiden cluster under each row’s reference and scoring weights.
 
 ## HuBMAP donors
 
@@ -20,7 +20,7 @@ The 23 external cohorts use the [cohort scores](external_benchmark/Figure_4C_sco
 
 ## Rendering the artwork
 
-The [renderer](render_figure_4.py) reads the aggregate score table and uses the verified Figure 4 artwork from commit `1d79d52`. It draws the heatmap and assembles the new figure from the retained workflow illustration and B008 spatial panel. The B008 spatial panel uses HuBMAP dataset `HBM245.NHMB.685`. The renderer requires Pillow and Arial fonts. Use `--font-dir` to specify the font directory when needed.
+The [renderer](render_figure_4.py) reads the aggregate score table and uses the verified Figure 4 artwork from commit `1d79d52`. It draws the heatmap and assembles the new figure from the retained workflow illustration and B008 spatial panel. The B008 spatial panel uses HuBMAP dataset `HBM245.NHMB.685` and retains the earlier GPT-6.2 Astra predictions from means and positive fractions. Its 78.90% agreement is specific to that field and run. The renderer requires Pillow and Arial fonts. Use `--font-dir` to specify the font directory when needed.
 
 ```sh
 python figures/current_manuscript/render_figure_4.py --output /tmp/cell-masks-figure-4

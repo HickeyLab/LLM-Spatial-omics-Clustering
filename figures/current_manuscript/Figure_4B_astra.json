@@ -1,0 +1,61 @@
+{
+  "panel": "4B",
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "max",
+  "transport": "OpenAI Batch",
+  "max_output_tokens": 128000,
+  "input": "all_means",
+  "positive_fractions": false,
+  "hubmap": {
+    "features": 47,
+    "labels": 23,
+    "clusters": 2400,
+    "accepted_requests": 42,
+    "repeated_empty_requests": 1,
+    "evaluated_cells": 2046305,
+    "agreement_pct": {
+      "B004": 64.56116693652623,
+      "B005": 64.50903216154256,
+      "B006": 64.71605048881094,
+      "B008": 63.07424488038995,
+      "B009": 64.44962412982665,
+      "B010": 63.56204493770157,
+      "B011": 66.3689674731745,
+      "B012": 68.90145242746843
+    },
+    "equal_donor_pct": 65.0178229294301,
+    "held_out_excluding_B004_pct": 65.08305949984494
+  },
+  "external": {
+    "cohorts": 23,
+    "clusters": 749,
+    "accepted_requests": 28,
+    "evaluated_cells": 961353,
+    "agreement_pct": {
+      "greenbaum_decidua_first": 47.02470247024703,
+      "greenbaum_decidua_second": 53.54939815277917,
+      "bandyopadhyay_normal_marrow": 57.14666666666667,
+      "cosmic_covid_lung": 83.16734922027904,
+      "baker_ati_kidney": 43.99,
+      "rendeiro_noncancer_lung": 76.33890452765122,
+      "sariyar_fetal_lung": 72.13333333333333,
+      "stellar_paper_barrett": 89.26846250924757,
+      "stellar_paper_tonsil": 86.61477972960544,
+      "schurch_crc_native": 45.07471608578867,
+      "zhang_merfish_cortex": 84.28420026283437,
+      "immu_breas": 76.39648669972424,
+      "immu_thor": 84.10501455550721,
+      "immu_hn": 72.64908213119796,
+      "immu_gu": 75.97262356154889,
+      "immu_gi": 61.17362798273943,
+      "cellsighter": 50.304591455945555,
+      "hoch": 84.20357511069824,
+      "pancreas": 73.26111111111112,
+      "steenbuck_islet": 79.96086076818717,
+      "lee_starling_tonsil": 76.38359737658611,
+      "sorin_lung": 76.37888472653303,
+      "stage3_crc": 75.9181356837607
+    },
+    "equal_cohort_pct": 70.66522191834662
+  }
+}

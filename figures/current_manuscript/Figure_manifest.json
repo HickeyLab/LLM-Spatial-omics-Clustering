@@ -169,8 +169,8 @@
       "current_figure": "4",
       "part": "A–B",
       "filename": "PNG/Figure_4.png",
-      "sha256": "0bf9961a3df4ffa5ad018edf84bc45a5cbaae9331775d1035666edcb1d221893",
-      "bytes": 1523937,
+      "sha256": "3ae20f4fc6d30de4abad287b281ae533007eeee7678e9dc1fce2cd46656518e8",
+      "bytes": 1524723,
       "dimensions_px": [
         3810,
         3472
@@ -186,7 +186,7 @@
         2048,
         1866
       ],
-      "live_docx_image_sha256": "ccd31052c9127253a487656b8786471ed007646e05ede32b0a8de2d207334aee",
+      "live_docx_image_sha256": "7742024165812df62d441a961a593db4290478cbe3e58d735acca69ff3248048",
       "live_display_width_inches": 6.35,
       "live_display_height_inches": 5.79,
       "native_export_pixels_per_display_inch": 600.0,
@@ -200,7 +200,7 @@
         "r": 37,
         "b": 0
       },
-      "source_manuscript_docx_sha256": "4b784bd6de6f8a8df56c1842ea9794f3c393cbd090baa6febc418b5659dea5a2"
+      "source_manuscript_docx_sha256": "3afc7c417dc234f9ba8aaf131b7bd7225d42a6099aef6d225582a2f57f57365a"
     },
     {
       "current_figure": "4",
@@ -799,11 +799,11 @@
       "source_manuscript_docx_sha256": "dbed33ab15f054d3ada54743cd111fd0921e338acd8873a4a869fe4990a7d1fe"
     }
   ],
-  "captions_sha256": "57d9f1dbe4f2c403691ffdcbdde2e054d088ee88ac0bf4dc06c001450f9550c3",
+  "captions_sha256": "ff0b8797dfb44a5e18a800818460634df158c7e292f47eb6abc47a80f5d81959",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
-      "sha256": "1263841bfa6aa60b701a24fb965e99aff0ff26ba922d53b15cf546c0393533f1",
+      "sha256": "1766104e2b0a0bec553834963e2161705b81823653747300dbbd127194e84219",
       "dimensions_px": [
         3810,
         5294
@@ -817,7 +817,7 @@
       "saved_manuscript_caption_page": 19
     }
   },
-  "caption_source_note": "The 16 captions use the saved source wording. On 2026-12-14 the cluster-count and repeatability figures were renumbered S11 and S12, respectively. Source hashes and pagination refer to the original exports.",
+  "caption_source_note": "The 16 captions use the saved source wording. On 2026-12-14 the cluster-count and repeatability figures were renumbered S11 and S12, respectively. Source hashes and pagination refer to the original exports. Figure 4 uses the December 16, 2026 caption and panel A–B export recorded in the display crosswalk.",
   "typography": {
     "family": "Arial",
     "body_pt": 5.5,
