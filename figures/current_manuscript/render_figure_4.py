@@ -16,8 +16,7 @@ PACKAGE = Path(__file__).resolve().parent
 BASELINE_REF = "d5f0ab33623fb79b9106555dc406117a17fe6e2e"
 TYPOGRAPHY_SOURCE_REF = "1d79d5206b2886e266efc675176710122a3823de"
 TYPOGRAPHY_SOURCE_A_B_SHA256 = "8d34173b5002e18323b1de09b6129e2dad655231e8e49b358358167f6806b642"
-TYPOGRAPHY_SOURCE_C_SHA256 = "9ce743754cca5274fc26c5c53bba631fe6f9ddc9bc0bb7bd3806769aef321167"
-CONTINUATION_SHA256 = "c10a0f8cb28aac1310acca3afc30c66609f6a312c9a972c5ffa251753b14b683"
+CONTINUATION_SHA256 = "d11bfc6a2e427f61322a24a4c0b6746f7840424a20f3d4b86eba1b8883d4da0f"
 WIDTH, HEIGHT = 3810, 3472
 DPI = 599.9988, 599.9988
 MAP_HEIGHT, ASSEMBLY_GAP = 1794, 28
@@ -211,22 +210,26 @@ def main():
     args = parser.parse_args()
     hubmap, external = score_rows(args.scores)
     workflow_image = baseline_image("Figure_4.png", TYPOGRAPHY_SOURCE_A_B_SHA256, TYPOGRAPHY_SOURCE_REF)
-    map_image = baseline_image("Figure_4_Continuation.png", TYPOGRAPHY_SOURCE_C_SHA256, TYPOGRAPHY_SOURCE_REF)
+    map_path = PACKAGE / "PNG" / "Figure_4_Continuation.png"
+    map_bytes = map_path.read_bytes()
+    if sha256(map_bytes).hexdigest() != CONTINUATION_SHA256:
+        raise ValueError("Unexpected Figure 4C artwork.")
+    map_image = Image.open(BytesIO(map_bytes))
     if workflow_image.size != (WIDTH, HEIGHT) or map_image.size != (WIDTH, MAP_HEIGHT):
         raise ValueError("Unexpected dimensions for existing Figure 4 artwork.")
 
     typography.FONT_DIR = args.font_dir
     workflow, _ = typography.transform(workflow_image.crop((0, 0, WIDTH, WORKFLOW_BOTTOM)), typography.workflow_labels(), 457.84052)
     figure = paint_heatmap(workflow, hubmap, external, args.font_dir)
-    continuation, _ = typography.transform(map_image, typography.map_labels(), 457.56427)
-    combined = Image.new("RGBA", (WIDTH, HEIGHT + ASSEMBLY_GAP + MAP_HEIGHT), "white")
-    combined.paste(figure.convert("RGBA"), (0, 0))
+    continuation = map_image.convert("RGB")
+    combined = Image.new("RGB", (WIDTH, HEIGHT + ASSEMBLY_GAP + MAP_HEIGHT), "white")
+    combined.paste(figure, (0, 0))
     combined.paste(continuation, (0, HEIGHT + ASSEMBLY_GAP))
 
     args.output.mkdir(parents=True, exist_ok=True)
+    (args.output / map_path.name).write_bytes(map_bytes)
     outputs = {
         "Figure_4.png": figure,
-        "Figure_4_Continuation.png": continuation,
         "Figure_4_Complete.png": combined,
         "Figure_4B.png": figure.crop((0, WORKFLOW_BOTTOM, WIDTH, HEIGHT)),
     }
