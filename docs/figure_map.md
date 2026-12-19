@@ -4,6 +4,8 @@ The saved working revision contains four main figures and twelve supplementary f
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Use the **Current artwork** column to view the saved working revision. A renderer may assemble saved artwork or redraw plots from released values. A replay recomputes analyses from saved inputs. Native notebooks use stable identifiers and may reconstruct an earlier snapshot with different labels or artwork. The [reproduction guide](manuscript_reproduction.md) lists the inputs for each route.
 
+The [25-label HuBMAP preview](hubmap25.md) shows which cells become eligible and how to rescore the archived B004 predictions. The figure files below retain their original scoring rules.
+
 The [Figure 4B benchmark record](../figures/current_manuscript/Figure_4_benchmark.md) links the heatmap scores, the HuBMAP annotation protocol and the external cohort protocols. The [HuBMAP donor scores](../figures/current_manuscript/Figure_4B_scores.csv) report agreement, the upper bound, and both disagreement components.
 
 The [earlier B004 Noise-label sensitivity data](../figures/current_manuscript/figure_s12_agreement_changes.csv) give the gains, losses to Noise and losses to other labels for each held-out field. The [earlier replay](../scripts/render_figure_s15.py) uses the frozen annotation sets.
