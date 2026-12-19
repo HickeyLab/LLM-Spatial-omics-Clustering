@@ -1,0 +1,13 @@
+method,condition,label,assigned,f1
+Mesmer,before,DC,0,0.0
+Mesmer,before,CD8+ T,11893,0.5760822228028918
+Mesmer,after,DC,5870,0.3456177651783605
+Mesmer,after,CD8+ T,5908,0.48565199457898767
+CellposeSAM,before,DC,5006,0.3138770776961732
+CellposeSAM,before,CD8+ T,13520,0.5943644240382123
+CellposeSAM,after,DC,0,0.0
+CellposeSAM,after,CD8+ T,13741,0.5653325485579753
+CellposeCyto3,before,DC,0,0.0
+CellposeCyto3,before,CD8+ T,11354,0.5079771350567358
+CellposeCyto3,after,DC,1398,0.5190329218106996
+CellposeCyto3,after,CD8+ T,5480,0.47340516504190183

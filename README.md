@@ -5,7 +5,7 @@ This repository accompanies the Hickey Lab study of cell type annotation in spat
 - **[Replay the B004 benchmark](#replay-the-b004-benchmark)** to reproduce scores from saved 28-label results and write `verification.json`.
 - **[Annotate your clusters](docs/annotation.md)** to preview a run locally from a cluster-profile CSV or clustered AnnData, then submit it to populate `annotations.csv` with labels and statuses.
 
-[Preview 25-label HuBMAP scoring](docs/hubmap25.md) using the saved B004 predictions. The eight-donor Figure 4B results still use 23 labels.
+[Reproduce the 25-label HuBMAP results](docs/hubmap25.md) for 2,103,663 eligible cells across eight donors. The original 28-label B004 benchmark remains available below.
 
 [Figure map](docs/figure_map.md) · [Source Data](data/source_data/README.md) · [Data access](data/README.md)
 

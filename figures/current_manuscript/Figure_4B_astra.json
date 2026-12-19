@@ -3,28 +3,27 @@
   "model": "gpt-6.3-astra",
   "reasoning_effort": "max",
   "transport": "OpenAI Batch",
-  "max_output_tokens": 128000,
   "input": "all_means",
   "positive_fractions": false,
   "hubmap": {
     "features": 47,
-    "labels": 23,
+    "labels": 25,
     "clusters": 2400,
     "accepted_requests": 42,
-    "repeated_empty_requests": 1,
-    "evaluated_cells": 2046305,
+    "evaluated_cells": 2103663,
     "agreement_pct": {
-      "B004": 64.56116693652623,
-      "B005": 64.50903216154256,
-      "B006": 64.71605048881094,
-      "B008": 63.07424488038995,
-      "B009": 64.44962412982665,
-      "B010": 63.56204493770157,
-      "B011": 66.3689674731745,
-      "B012": 68.90145242746843
+      "B004": 61.34381020982593,
+      "B005": 61.0056637379552,
+      "B006": 62.76772631777807,
+      "B008": 63.703469431800826,
+      "B009": 62.98580810614084,
+      "B010": 63.63504885606166,
+      "B011": 65.97166281176317,
+      "B012": 66.39407100150873
     },
-    "equal_donor_pct": 65.0178229294301,
-    "held_out_excluding_B004_pct": 65.08305949984494
+    "equal_donor_pct": 63.4759075591043,
+    "held_out_excluding_B004_pct": 63.7804928947155,
+    "run": "primary"
   },
   "external": {
     "cohorts": 23,

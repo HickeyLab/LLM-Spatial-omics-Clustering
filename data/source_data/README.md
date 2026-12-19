@@ -1,6 +1,8 @@
-# Source Data
+# Source Data from earlier scoring runs
 
-These CSVs preserve the displayed labels, values, precision and units from the saved manuscript tables. Source Data labels identify current files. Former table numbers identify their archived provenance. The original table notes are reproduced below.
+For the current 25-label release, see the [scoring record](../../docs/hubmap25.md), [tables](../../docs/supplementary_table_numbering.md) and [figures](../../docs/figure_map.md).
+
+These CSVs preserve the displayed labels, values, precision and units from the saved manuscript tables. Source Data labels identify files in the earlier snapshot. Former table numbers identify their archived provenance. The original table notes are reproduced below.
 
 | Source Data | Former table | Saved title | Data rows |
 | --- | --- | --- | ---: |

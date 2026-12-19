@@ -12,7 +12,7 @@ import numpy as np
 
 SEED = 20261123
 METHODS = ("xgboost", "linear_svm", "random_forest", "adaboost")
-QUERY_DONORS = ("B005", "B006", "B008", "B009", "B010", "B011", "B012")
+QUERY_DONORS = ('B005', 'B006', 'B008', 'B009', 'B010', 'B011', 'B012')
 
 
 def estimator(method, label_count):
@@ -70,7 +70,7 @@ def run(method, data_dir, output_dir, donors, wait_seconds=0):
         source_features, source_labels = reference["x"], reference["y"]
         marker_names, label_names = reference["marker_names"], reference["label_names"]
         source_ids = set(zip(reference["field_id"], reference["cell_id"], strict=True))
-    if len(source_ids) != len(source_labels) or len(label_names) != 23 or len(marker_names) != 47:
+    if len(source_ids) != len(source_labels) or len(label_names) != 25 or len(marker_names) != 47:
         raise ValueError("B004 reference does not match the frozen marker, label, or cell roster.")
     if source_features.shape != (len(source_labels), len(marker_names)) or not np.isfinite(source_features).all():
         raise ValueError("Malformed B004 marker matrix.")

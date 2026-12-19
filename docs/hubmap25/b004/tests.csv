@@ -1,0 +1,13 @@
+metric,first,second,difference_pp,p,holm_p
+weighted_f1,leiden,flowsom,20.627558547684423,0.0078125,0.09375
+weighted_f1,leiden,spatialsort,21.592608737865362,0.0078125,0.09375
+weighted_f1,leiden,pixie_tiff,12.936979537545131,0.0078125,0.09375
+weighted_f1,spatialsort,pixie_tiff,-8.655629200320233,0.0078125,0.09375
+purity,leiden,flowsom,16.89014492652211,0.0078125,0.09375
+purity,leiden,spatialsort,19.09200671920827,0.0078125,0.09375
+purity,leiden,pixie_tiff,10.327354944022062,0.0078125,0.09375
+purity,spatialsort,pixie_tiff,-8.764651775186206,0.0078125,0.09375
+weighted_f1,flowsom,pixie_tiff,-7.690579010139295,0.0234375,0.09375
+purity,flowsom,pixie_tiff,-6.56278998250005,0.0234375,0.09375
+purity,flowsom,spatialsort,2.2018617926861563,0.21875,0.4375
+weighted_f1,flowsom,spatialsort,0.9650501901809386,0.6328125,0.6328125
