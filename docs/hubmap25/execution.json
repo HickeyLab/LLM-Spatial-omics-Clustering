@@ -1,0 +1,34 @@
+[
+  {
+    "wave": "fine",
+    "request_sha256": "7a2e3b10accb007827aa69eaae2a412c2bfcff771e69588b235d4aafa9a74ad9",
+    "accepted": 168,
+    "unaccepted": 0,
+    "input_tokens": 1085422,
+    "output_tokens": 5556740
+  },
+  {
+    "wave": "wave01",
+    "request_sha256": "fd07320195927d1b884f81036cea1659c6ca78eddbe2e7d9276b790b3bbfd1b1",
+    "accepted": 72,
+    "unaccepted": 19,
+    "input_tokens": 459625,
+    "output_tokens": 2144667
+  },
+  {
+    "wave": "wave02",
+    "request_sha256": "3671ad39a6be181e7e69d51af63a206b7a83a89ee14fcba641174ea1cae62746",
+    "accepted": 42,
+    "unaccepted": 0,
+    "input_tokens": 253994,
+    "output_tokens": 1269388
+  },
+  {
+    "wave": "wave03",
+    "request_sha256": "6baa5d59a911f008df4aa7f339c275eb8c06989d1e302c83bb3f27c77adbd604",
+    "accepted": 15,
+    "unaccepted": 0,
+    "input_tokens": 86967,
+    "output_tokens": 382029
+  }
+]

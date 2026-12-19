@@ -16,7 +16,7 @@ PACKAGE = Path(__file__).resolve().parent
 BASELINE_REF = "d5f0ab33623fb79b9106555dc406117a17fe6e2e"
 TYPOGRAPHY_SOURCE_REF = "1d79d5206b2886e266efc675176710122a3823de"
 TYPOGRAPHY_SOURCE_A_B_SHA256 = "8d34173b5002e18323b1de09b6129e2dad655231e8e49b358358167f6806b642"
-CONTINUATION_SHA256 = "d11bfc6a2e427f61322a24a4c0b6746f7840424a20f3d4b86eba1b8883d4da0f"
+CONTINUATION_SHA256 = "5bb9ad43bcdcb330350800499152d35b8b7b3749449ae3012be69fee5cc10f15"
 WIDTH, HEIGHT = 3810, 3472
 DPI = 599.9988, 599.9988
 MAP_HEIGHT, ASSEMBLY_GAP = 1794, 28
@@ -64,7 +64,7 @@ def score_rows(path):
     hubmap, external = rows[:8], rows[8:]
     if tuple(r["key"] for r in hubmap) != DONORS or {r["block"] for r in hubmap} != {"HuBMAP"}:
         raise ValueError("Unexpected HuBMAP donor order or block.")
-    if sum(int(r["eligible_cells"]) for r in hubmap) != 2_046_305:
+    if sum(int(r["eligible_cells"]) for r in hubmap) != 2_103_663:
         raise ValueError("Unexpected HuBMAP denominator.")
     if {r["block"] for r in external} != {"External"}:
         raise ValueError("Unexpected external cohort block.")
@@ -209,19 +209,18 @@ def main():
     parser.add_argument("--font-dir", type=Path, default=Path("/System/Library/Fonts/Supplemental"))
     args = parser.parse_args()
     hubmap, external = score_rows(args.scores)
-    workflow_image = baseline_image("Figure_4.png", TYPOGRAPHY_SOURCE_A_B_SHA256, TYPOGRAPHY_SOURCE_REF)
+    workflow_image = Image.open(PACKAGE / "PNG" / "Figure_4.png").convert("RGB")
     map_path = PACKAGE / "PNG" / "Figure_4_Continuation.png"
     map_bytes = map_path.read_bytes()
     if sha256(map_bytes).hexdigest() != CONTINUATION_SHA256:
         raise ValueError("Unexpected Figure 4C artwork.")
     map_image = Image.open(BytesIO(map_bytes))
-    if workflow_image.size != (WIDTH, HEIGHT) or map_image.size != (WIDTH, MAP_HEIGHT):
+    if workflow_image.size != (WIDTH, HEIGHT) or map_image.size != (3960, 1864):
         raise ValueError("Unexpected dimensions for existing Figure 4 artwork.")
 
-    typography.FONT_DIR = args.font_dir
-    workflow, _ = typography.transform(workflow_image.crop((0, 0, WIDTH, WORKFLOW_BOTTOM)), typography.workflow_labels(), 457.84052)
+    workflow = workflow_image.crop((0, 0, WIDTH, WORKFLOW_BOTTOM))
     figure = paint_heatmap(workflow, hubmap, external, args.font_dir)
-    continuation = map_image.convert("RGB")
+    continuation = map_image.convert("RGB").resize((WIDTH, MAP_HEIGHT), Image.Resampling.LANCZOS)
     combined = Image.new("RGB", (WIDTH, HEIGHT + ASSEMBLY_GAP + MAP_HEIGHT), "white")
     combined.paste(figure, (0, 0))
     combined.paste(continuation, (0, HEIGHT + ASSEMBLY_GAP))

@@ -86,7 +86,7 @@ def preview():
                 n, fixed, retained, conditional = score(counts[column], labels, mapping)
                 if n != {23: 62369, 25: 63862}[size]:
                     raise ValueError("Unexpected test population")
-                if size == 23 and f"{fixed:.2f}" != expected:
+                if size == 25 and f"{fixed:.2f}" != expected:
                     raise ValueError(f"Table S3 mismatch for {method}, {model}, {arm}")
                 yield (method, model, arm, size, n, f"{fixed:.6f}",
                        retained, f"{conditional:.6f}")

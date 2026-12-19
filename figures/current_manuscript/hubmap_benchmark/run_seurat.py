@@ -13,8 +13,7 @@ import numpy as np
 
 BENCHMARK = Path(__file__).resolve().parent
 SEED = 20261123
-EXPECTED_CELLS = {"B005": 270216, "B006": 285973, "B008": 259854,
-                  "B009": 325155, "B010": 192989, "B011": 219229, "B012": 289669}
+EXPECTED_CELLS = {'B005': 279103, 'B006': 295559, 'B008': 265534, 'B009': 332324, 'B010': 198154, 'B011': 224588, 'B012': 298814}
 
 
 def digest(path):
@@ -31,7 +30,7 @@ def load_subset(path, include_labels=False):
     n_cells = len(data["cell_id"])
     if data["x"].shape != (n_cells, 47) or data["field_id"].shape != (n_cells,):
         raise ValueError(f"Unexpected marker matrix or roster dimensions for {path.name}.")
-    if len(data["marker_names"]) != 47 or len(data["label_names"]) != 23:
+    if len(data["marker_names"]) != 47 or len(data["label_names"]) != 25:
         raise ValueError(f"Unexpected marker or label vocabulary for {path.name}.")
     if not np.isfinite(data["x"]).all():
         raise ValueError(f"Nonfinite marker values in {path.name}.")
@@ -60,7 +59,7 @@ def run(args):
     if train_labels.shape != (n_train,) or len(trained_codes) < 2:
         raise ValueError("Expected multiple cell types in the labeled reference.")
     if not np.isin(trained_codes, np.arange(len(training["label_names"]))).all():
-        raise ValueError("Reference codes are outside the shared 23 labels.")
+        raise ValueError("Reference codes are outside the shared 25 labels.")
 
     output = args.benchmark / "predictions"
     output.mkdir(exist_ok=True)

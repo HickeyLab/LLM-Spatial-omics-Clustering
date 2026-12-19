@@ -1,9 +1,7 @@
 # Figure 4B HuBMAP benchmark
 
-Figure 4B shows GPT-6.3 Astra reference agreement across eight HuBMAP donors using 300 frozen Leiden clusters per donor and the HuBMAP reference mapped to the 23-label vocabulary. B004 was the development donor. The 42 request groups used all 47 archived marker means, cluster assignments, and prompts listing the labels the model could assign. The run used maximum reasoning through the native OpenAI Batch API and returned one accepted label for each of the 2,400 clusters. The [combined benchmark record](Figure_4_benchmark.md) describes the supervised comparisons.
+GPT-6.3 Astra chose among 25 labels using standardized means of 47 markers, maximum reasoning and the OpenAI Batch API. Each of the 42 request groups in the primary run contained 50 or 75 profiles. The [request ledger](../../docs/hubmap25/requests.csv) lists output limits and acceptance by group.
 
-The Astra run allowed up to 128,000 output tokens per request. One empty response was retried with the same input. All 42 accepted responses passed validation, and the longest used 51,583 output tokens.
+The first of three independent K=300 runs supplies Figure 4, the direct 25-label arm of Figure S9 and the K=300 point in Figure S11. Accuracy was not used to choose the run. The 64 fields include 2,103,663 cells after excluding reference Noise. We averaged within-field agreement equally over eight fields per donor and then equally across donors. The [donor table](Figure_4B_scores.csv) gives 63.48% mean agreement and a 74.94% upper bound. For the bound, the label assigned to each cluster maximizes its contribution to this same weighted score.
 
-Across 64 fields, we scored Astra predictions for 2,046,305 cells whose reference labels mapped to the 23-label vocabulary. Within each field, reference agreement is the fraction of those cells whose predicted label matches the mapped reference label. Each field has equal weight within a donor, and each donor has equal weight in the overall mean. The cluster-majority upper bound is the highest agreement achievable under those weights with one reference label per frozen cluster.
-
-Astra reached 65.02% equal-donor reference agreement, with an equally weighted cluster-majority upper bound of 76.32%. The [donor scores](Figure_4B_scores.csv) give the agreement and upper bound for each donor.
+See the [comparison with supervised methods](Figure_4_benchmark.md) and the [offline scoring instructions](../../docs/hubmap25.md).

@@ -1,26 +1,26 @@
 {
   "donors": 7,
-  "donors_astra_exceeded_all_supervised": [],
-  "eligible_cells": 1843085,
+  "eligible_cells": 1894076,
   "equal_donor_means_pct": {
-    "adaboost": 37.83224584629573,
-    "astra": 62.15591015464286,
-    "ceiling": 76.75672387395714,
-    "linear_svm": 68.91408684155215,
-    "random_forest": 66.58190188611805,
-    "seurat": 75.41662225037228,
-    "stellar": 67.21605979975432,
-    "xgboost": 69.56675361997702
+    "astra": 63.7804928947155,
+    "ceiling": 75.38279859620873,
+    "stellar": 67.12414228248254,
+    "xgboost": 68.90959674005089,
+    "linear_svm": 68.42901997203849,
+    "random_forest": 64.46097244454101,
+    "adaboost": 34.58121844386351,
+    "seurat": 74.19118228137422
   },
-  "fields": 56,
-  "supervised_method_donor_pairs": 42,
-  "supervised_top_by_donor": {
-    "B005": "seurat",
-    "B006": "xgboost",
-    "B008": "seurat",
-    "B009": "seurat",
-    "B010": "seurat",
-    "B011": "seurat",
-    "B012": "seurat"
-  }
+  "donors_astra_exceeded_all_supervised": [],
+  "b004": {
+    "astra": 61.34381020982593,
+    "ceiling": 71.81887426796159,
+    "stellar": 60.64136837821768,
+    "xgboost": 71.19953672689675,
+    "linear_svm": 34.72603735973166,
+    "random_forest": 65.04550646290687,
+    "adaboost": 36.28958685057334,
+    "seurat": 66.71755325064326
+  },
+  "training": "B004 for seven held-out donors, B005 for B004"
 }
