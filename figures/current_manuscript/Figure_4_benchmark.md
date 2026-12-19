@@ -4,6 +4,8 @@ The [combined score table](Figure_4_benchmark_scores.csv) contains every value p
 
 ## HuBMAP donors
 
+The [25-label scoring preview](../../docs/hubmap25.md) includes two additional reference categories. The archived eight-donor prompts offered 23 choices, so the scores here apply only to that experiment.
+
 For all eight donors, we used the expert-curated labels stored in `obs/cell_type_update` in the processed HuBMAP H5AD. As in [Miao et al.](https://www.biorxiv.org/content/10.64898/2026.04.18.719315v1), we assigned cell types from cluster marker profiles and reviewed the staining in the raw CODEX images. We refined mixed clusters by splitting them or applying manual gates. These labels provide a common reference for scoring. Clustering also contributed to the reference, so agreement alone cannot establish a cell’s biological identity.
 
 We mapped the original 28 labels to the 23-label vocabulary for scoring. Agreement gives equal weight to the eight eligible fields in each donor. The [HuBMAP annotation protocol](Figure_4B_protocol.md) records the Astra run, the frozen K=300 partitions and the 2,046,305 cells evaluated. The [HuBMAP donor scores](Figure_4B_scores.csv) report agreement, the gap to the upper bound, and disagreement remaining at the bound.
