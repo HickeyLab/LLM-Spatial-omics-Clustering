@@ -4,7 +4,7 @@ The saved working revision contains four main figures and twelve supplementary f
 
 Figure 4 is available as one full-resolution image and as two manuscript artwork files. Figure S5 is supplied in parts A, B and C. Use the **Current artwork** column to view the saved working revision. A renderer may assemble saved artwork or redraw plots from released values. A replay recomputes analyses from saved inputs. Native notebooks use stable identifiers and may reconstruct an earlier snapshot with different labels or artwork. The [reproduction guide](manuscript_reproduction.md) lists the inputs for each route.
 
-The [25-label scoring record](hubmap25.md) supplies current results and replay instructions. Earlier rendering scripts are retained for the artwork at commit 7a3e833.
+The [25-label scoring record](hubmap25.md) supplies current results and replay instructions. See [rendering instructions for S1, S5 and S8](#rendering-s1-s5-and-s8) below. The [previous release](https://github.com/HickeyLab/LLM-Spatial-omics-Clustering/tree/7a3e833/figures/current_manuscript) preserves the older renderers and their matching data.
 
 The [Figure 4B benchmark record](../figures/current_manuscript/Figure_4_benchmark.md) links the heatmap scores, the HuBMAP annotation protocol and the external cohort protocols. The [HuBMAP donor scores](../figures/current_manuscript/Figure_4B_scores.csv) report agreement, the upper bound, and both disagreement components.
 
@@ -32,3 +32,15 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S12. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [Scoring and inputs](hubmap25.md) |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.
+
+## Rendering S1, S5 and S8
+
+Run these commands from the repository root with Python 3.12, NumPy, pandas and Matplotlib. The current PNGs were rendered with NumPy 2.5.5, pandas 3.1.2 and Matplotlib 3.11.2 using DejaVu Sans.
+
+```sh
+python figures/current_manuscript/render_figure_s1.py --output outputs/Figure_S1.png
+python figures/current_manuscript/render_figure_s5.py --output outputs
+python figures/current_manuscript/render_figure_s8_retained_scores.py --output outputs/Figure_S8.png
+```
+
+[S1](../figures/current_manuscript/render_figure_s1.py) pools 63,862 eligible B004 test cells. Noise predictions appear in the last column. [S5](../figures/current_manuscript/render_figure_s5.py) redraws panels B and C from paired regional and cell-type summaries. Panel A reports matching rates independent of the label vocabulary. [S8](../figures/current_manuscript/render_figure_s8_retained_scores.py) uses the two-region mean agreement for retained cells in each of the 64 original conditions. Each condition starts with the same 63,862 eligible cells.

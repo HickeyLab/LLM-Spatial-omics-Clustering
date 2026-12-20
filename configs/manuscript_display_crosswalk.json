@@ -92,7 +92,7 @@
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
           "sha256": "5bb9ad43bcdcb330350800499152d35b8b7b3749449ae3012be69fee5cc10f15",
           "part": "C",
-          "alt_text": "Reference and Leiden–GPT-6.2 Astra maps use the same 18,868 cells evaluated in the B008 colon field. Astra matches 14,886 reference labels (78.90%)."
+          "alt_text": "Reference and Leiden–GPT-6.3 Astra maps use the same 19,486 cells evaluated in the B008 colon field. Astra matches 14,876 reference labels (76.34%)."
         }
       ],
       "caption": "Figure 4. Leiden–Astra reference agreement across HuBMAP donors and external cohorts. (A) CODEX workflow from cell-level feature extraction through Leiden clustering, cluster annotation by Astra, and cell-type mapping. The HuBMAP runs used means for all 47 markers. The OpenAI logo is a trademark of OpenAI. (B) Agreement for Leiden–Astra and six supervised classifiers across eight HuBMAP donors and 23 external cohorts. Astra assigned one label per Leiden cluster at maximum reasoning using marker summaries and the label list specified in each request. HuBMAP scores use reference labels mapped to the 25-label vocabulary and 300 Leiden clusters per donor, with equal region weights within each donor (2,103,663 evaluated HuBMAP cells across 64 regions). The supervised comparison for B004 uses four labeled B005 training regions. The seven-donor averages exclude B004 and cover the held-out donors whose classifiers trained on four labeled B004 training regions. The external block covers 961,353 evaluated cells and uses the cohort-specific protocols in Table S8. Mean Astra agreement across equally weighted external cohorts was 70.67%. Four of 14 additional candidates met a 70% reference-agreement cutoff in a screening run. For Barrett’s esophagus and tonsil, classifiers used the released marker values and the other specimen as the labeled reference. Supervised classifiers could predict only the nine labels shared between specimens. Astra could predict all 12 reference labels in Barrett’s esophagus and all 10 in tonsil. All cells in each specimen were evaluated. The cluster-majority upper bound gives the highest reference agreement with one reference label per Leiden cluster under the benchmark’s scoring weights. Within each row, the scores and bound use the same cells, reference labels and scoring weights. (C) The reference and Leiden–Astra maps show the same 19,486 cells in a colon region from donor B008, with model predictions from the same 300 Leiden clusters used for that donor. The maps use common centroid coordinates and colors for the 25-label vocabulary. Astra matched the reference for 14,876 cells (76.34%). The region was originally selected for visual similarity between the reference map and an earlier map of predicted labels. The scale bar shows native image pixels.",
@@ -119,8 +119,8 @@
       "native_notebook": "notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb",
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
       "source_data": "figures/current_manuscript/figure_s1_source_data.md",
-      "renderer": "figures/current_manuscript/render_figure_s1_other_predictions.py",
-      "earlier_renderer": "figures/current_manuscript/render_figure_s1.py"
+      "renderer": "figures/current_manuscript/render_figure_s1.py",
+      "earlier_renderer": "figures/current_manuscript/render_figure_s1_other_predictions.py"
     },
     "S2": {
       "source_figure_id": "S9",
@@ -130,7 +130,7 @@
           "path": "figures/current_manuscript/PNG/Figure_S2.png",
           "sha256": "8f311bcf57063a8ff87be62fd106e9bced01dfef607e903710eb3c2b38e20884",
           "part": null,
-          "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 82.27% in transverse colon and 80.67% in mid-jejunum."
+          "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 71.58% in transverse colon and 78.25% in mid-jejunum."
         }
       ],
       "caption": "Figure S2. Reference agreement among retained cells in the two B004 test regions. For Leiden–Astra, each cutoff requires a minimum number of matching labels across four model outputs mapped to the 25-label vocabulary. The plot shows reference agreement among retained cells versus the percentage of evaluated cells excluded at each cutoff. At each plotted cutoff, the fraction of models assigning the same label and the probability of reference agreement identified the same retained cells. Eligibility is applied before fitting and held-out evaluation. Development and evaluation use disjoint source regions and cluster IDs.",
@@ -198,7 +198,8 @@
         }
       ],
       "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for Leiden clusters. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Scores are rounded to two decimals. Five cells summarize fewer than eight regions. Panels B and C use segmented objects matched before and after compensation within 10 source-coordinate units. Paired objects have the same regional CellID, coordinates, and stored reference ID and label, and the reference label maps to the 25-label vocabulary (Section 2.2 and Table S1). Reference-majority labels were assigned separately for each condition using the pooled matched objects included in the evaluation. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
-      "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb"
+      "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb",
+      "renderer": "figures/current_manuscript/render_figure_s5.py"
     },
     "S6": {
       "source_figure_id": "S4",

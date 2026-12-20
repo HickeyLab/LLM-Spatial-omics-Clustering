@@ -1,247 +1,73 @@
-"""Render Figure S5B and C from the shared-23 Leiden compensation scores."""
+"""Draw Figure S5B–C from the 25-label paired Leiden compensation results."""
+
 import argparse
-import csv
-import hashlib
-import json
 from pathlib import Path
 
-import matplotlib
-matplotlib.use("Agg")
-
-import matplotlib.font_manager as fm
-import matplotlib.pyplot as plt
-from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
-from matplotlib.lines import Line2D
 import numpy as np
-from PIL import Image
+import pandas as pd
 
+from hubmap_plot import HERE, LABELS, axes, canvas, heatmap, panel, save
 
-DPI = 600
-INK = "#16191b"
-BLUE = "#2c8fbf"
-GRID = "#e4e6e7"
-PALETTE = ("#c86b70", "#fffdfa", "#60a487")
-COLOR_LIMIT = 0.6388700666034828
-SEGMENTATION_METHODS = (
-    "CellSAM", "Mesmer", "InstanSeg", "CellposeCyto3", "CellposeSAM", "MicroSAM",
-)
-CELL_TYPES = (
-    "Cycling TA", "M1 Macrophage", "DC", "NK", "CD57+ Enterocyte",
-    "MUC1+ Enterocyte", "Goblet", "TA", "CD4+ T cell", "Plasma", "CD8+ T",
-    "Neutrophil", "ICC", "B", "Stroma", "Nerve", "Paneth", "Enterocyte",
-    "CD66+ Enterocyte", "Endothelial", "Smooth muscle", "M2 Macrophage",
-    "Neuroendocrine",
-)
-DIMENSIONS = {"B": (3375, 1164), "C": (3375, 2394)}
-FONT_SIZE = 5.5
-PANEL_SIZE = 8
-SHARED_LEFT = 0.181
-SHARED_WIDTH = 0.799
-UNIT_AXES = {
-    "B": r"Mean cell-type ΔF1" + "\n" + "within region",
-    "C": "Mean regional ΔF1",
-}
-
-
-def sha256(path):
-    return hashlib.sha256(path.read_bytes()).hexdigest()
-
-
-def plot_settings():
-    for filename in ("Arial.ttf", "Arial Bold.ttf"):
-        system_path = Path("/System/Library/Fonts/Supplemental") / filename
-        if system_path.is_file():
-            fm.fontManager.addfont(str(system_path))
-    fonts = {
-        weight: fm.findfont(fm.FontProperties(family="Arial", weight=weight),
-                            fallback_to_default=False)
-        for weight in ("normal", "bold")
-    }
-    plt.rcParams.update({
-        "font.family": "Arial", "font.size": FONT_SIZE, "font.weight": "normal",
-        "axes.labelsize": FONT_SIZE, "axes.titlesize": FONT_SIZE,
-        "axes.titleweight": "normal", "axes.linewidth": 0.65,
-        "axes.edgecolor": INK, "axes.labelcolor": INK, "text.color": INK,
-        "xtick.color": INK, "ytick.color": INK, "xtick.labelsize": FONT_SIZE,
-        "ytick.labelsize": FONT_SIZE, "legend.fontsize": FONT_SIZE,
-        "pdf.fonttype": 42, "svg.fonttype": "none",
-    })
-    return {weight: Path(path).name for weight, path in fonts.items()}
-
-
-def load_leiden(path, output, key):
-    """Filter existing summary scores without recalculating or rounding source values."""
-    with path.open(newline="") as stream:
-        reader = csv.DictReader(stream)
-        fieldnames = reader.fieldnames
-        rows = [row for row in reader if row["clustering"] == "Leiden"]
-    indices = {tuple(row[name] for name in key): row for row in rows}
-    assert len(indices) == len(rows)
-    with output.open("w", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fieldnames)
-        writer.writeheader()
-        writer.writerows(rows)
-    return indices
+METHODS = ["CellSAM", "Mesmer", "InstanSeg", "CellposeCyto3", "CellposeSAM", "MicroSAM"]
 
 
 def load_panels(args):
-    region_scores = load_leiden(args.regions, args.output / "S5B_regional_Leiden.csv",
-                                ("method", "region"))
-    interval_scores = load_leiden(args.intervals, args.output / "S5B_intervals_Leiden.csv",
-                                  ("method",))
-    class_scores = load_leiden(args.cell_types, args.output / "S5C_celltype_Leiden.csv",
-                               ("method", "cell_type"))
-    regions = sorted({region for _, region in region_scores})
-    assert len(regions) == 8
-    assert set(region_scores) == {(method, region) for method in SEGMENTATION_METHODS
-                                  for region in regions}
-    assert set(interval_scores) == {(method,) for method in SEGMENTATION_METHODS}
-    assert set(class_scores) == {(method, label) for method in SEGMENTATION_METHODS
-                                 for label in CELL_TYPES}
-    for method in SEGMENTATION_METHODS:
-        row = interval_scores[(method,)]
-        values = [float(region_scores[(method, region)]["mean_celltype_delta"])
-                  for region in regions]
-        assert int(row["n_regions"]) == len(values)
-        assert np.isclose(np.mean(values), float(row["mean_region_mean_celltype_delta"]),
-                          rtol=0, atol=1e-12)
-        assert float(row["ci_low"]) <= np.mean(values) <= float(row["ci_high"])
-    for row in class_scores.values():
-        assert 1 <= int(row["n_regions"]) <= 8
-        assert abs(float(row["mean_difference"])) <= COLOR_LIMIT
-    return region_scores, interval_scores, class_scores, regions
+    regions = pd.read_csv(args.regions).pivot(index="region", columns="method", values="mean")
+    intervals = pd.read_csv(args.intervals).set_index("method")
+    scores = pd.read_csv(args.cell_types)
+    types = scores.pivot(index="label", columns="method", values="mean")
+    if (not intervals.index.is_unique or len(regions) != 8 or set(types.index) != LABELS
+            or any(set(cols) != set(METHODS) for cols in [regions.columns, intervals.index, types.columns])
+            or not scores["size"].between(1, 8).all() or not intervals["n"].eq(25).all()):
+        raise ValueError("Expected six methods, eight paired regions and 25 reference labels")
+    if not all(np.isfinite(t.to_numpy()).all() for t in [regions, intervals, types]):
+        raise ValueError("Missing or invalid compensation scores")
+    if not np.allclose(regions.mean(), intervals.loc[regions.columns, "mean"], rtol=0, atol=1e-10):
+        raise ValueError("Regional averages differ from the supplied bootstrap summaries")
+    return regions[METHODS], intervals, types[METHODS]
 
 
-def canvas(panel):
-    width, height = DIMENSIONS[panel]
-    fig = plt.figure(figsize=((width + 0.02) / DPI, (height + 0.02) / DPI), dpi=DPI, facecolor="white")
-    fig.text(0.013, 0.975, panel, fontweight="bold", fontsize=PANEL_SIZE, ha="left", va="top")
+def draw_b(regions, intervals):
+    fig = canvas(9 * 440 * 1164 / 3375)
+    panel(fig, .012, .02, "B")
+    ax = axes(fig, .115, .14, .87, .74)
+    for i, method in enumerate(METHODS):
+        points = regions[method]
+        row = intervals.loc[method]
+        ax.scatter(i + np.linspace(-.14, .14, len(points)), points, s=14, c="#166ab2",
+                   label="Tissue region" if i == 0 else None)
+        ax.plot([i, i], [row.lo, row.hi], color="#53606b", lw=1.2,
+                label="95% paired-region bootstrap interval" if i == 0 else None)
+        ax.scatter(i, row["mean"], marker="D", s=25, c="#253747",
+                   label="Regional mean" if i == 0 else None)
+    ax.set_xticks(range(len(METHODS)), METHODS)
+    ax.axhline(0, c="#96a6b2", lw=.7)
+    ax.set_ylabel("Mean cell-type F1 change")
+    ax.grid(axis="y", color=".92")
+    ax.legend(ncol=3, frameon=False, loc="lower left", bbox_to_anchor=(0, 1))
     return fig
 
 
-def draw_b(region_scores, intervals, regions):
-    fig = canvas("B")
-    ax = fig.add_axes((SHARED_LEFT, 0.145, SHARED_WIDTH, 0.617))
-    ax.set_title("Leiden", pad=3.5)
-    for index, method in enumerate(SEGMENTATION_METHODS):
-        scores = [float(region_scores[(method, region)]["mean_celltype_delta"])
-                  for region in regions]
-        ci = intervals[(method,)]
-        ax.scatter(index + np.linspace(-0.13, 0.13, len(scores)), scores, s=8,
-                   color=BLUE, linewidths=0, zorder=3)
-        ax.vlines(index, float(ci["ci_low"]), float(ci["ci_high"]),
-                  color=INK, linewidth=0.75, zorder=4)
-        ax.scatter(index, float(ci["mean_region_mean_celltype_delta"]),
-                   marker="D", color=INK, s=13, linewidths=0, zorder=5)
-    ax.axhline(0, color="#a0a4a5", linewidth=0.80, zorder=1)
-    ax.set(xlim=(-0.5, 5.5), ylim=(-0.1, 0.1), yticks=np.linspace(-0.1, 0.1, 5),
-           xticks=range(len(SEGMENTATION_METHODS)), xticklabels=SEGMENTATION_METHODS,
-           ylabel=UNIT_AXES["B"])
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.tick_params(length=2.3, pad=2)
-    ax.grid(axis="y", color=GRID, linewidth=0.55, zorder=0)
-    ax.set_axisbelow(True)
-    legend_handles = (
-        Line2D([], [], marker="o", markersize=3, markeredgewidth=0, color=BLUE,
-               linestyle="None", label="Tissue region"),
-        Line2D([], [], marker="D", markersize=3.4, markeredgewidth=0, color=INK,
-               linestyle="None", label="Regional mean"),
-        Line2D([], [], marker="|", markersize=6, markeredgewidth=0.8, color=INK,
-               linestyle="None", label="95% paired-region bootstrap interval"),
-    )
-    fig.legend(handles=legend_handles, loc="upper center", bbox_to_anchor=(0.545, 0.998),
-               ncol=3, frameon=False, columnspacing=2.2)
+def draw_c(types):
+    fig = canvas(9 * 440 * 2394 / 3375)
+    panel(fig, .012, .018, "C")
+    ranked = types.loc[types.mean(axis=1).sort_values(ascending=False).index]
+    limit = max(.1, np.ceil(abs(ranked.to_numpy()).max() * 10) / 10)
+    heatmap(fig, (.195, .082, .79, .807), ranked, limit, "Mean change in F1", ".2f",
+            minimum=-limit, gap=.025)
     return fig
-
-
-def draw_c(class_scores):
-    fig = canvas("C")
-    ax = fig.add_axes((SHARED_LEFT, 0.169, SHARED_WIDTH, 0.76))
-    values = np.array([[float(class_scores[(method, label)]["mean_difference"])
-                        for method in SEGMENTATION_METHODS] for label in CELL_TYPES])
-    cmap = LinearSegmentedColormap.from_list("regional_effect", PALETTE, N=257)
-    norm = TwoSlopeNorm(vmin=-COLOR_LIMIT, vcenter=0, vmax=COLOR_LIMIT)
-    heatmap = ax.imshow(values, cmap=cmap, norm=norm, interpolation="none", aspect="auto")
-    ax.set_title("Leiden", pad=2.8)
-    ax.set(xticks=range(len(SEGMENTATION_METHODS)), xticklabels=SEGMENTATION_METHODS,
-           yticks=range(len(CELL_TYPES)), yticklabels=CELL_TYPES)
-    ax.tick_params(length=0, pad=2)
-    ax.spines[:].set_visible(False)
-    ax.set_xticks(np.arange(0.5, len(SEGMENTATION_METHODS) - 0.5), minor=True)
-    ax.set_yticks(np.arange(0.5, len(CELL_TYPES) - 0.5), minor=True)
-    ax.grid(which="minor", color="white", linewidth=0.32)
-    ax.tick_params(which="minor", bottom=False, left=False)
-    for (row, col), value in np.ndenumerate(values):
-        formatted = format(value, ".2f")
-        if formatted == "-0.00":
-            formatted = "0.00"
-        ax.text(col, row, formatted.replace("-", "−"), color=INK, fontsize=FONT_SIZE,
-                va="center", ha="center")
-    color_axis = fig.add_axes((SHARED_LEFT, 0.077, SHARED_WIDTH, 0.016))
-    bar = fig.colorbar(heatmap, cax=color_axis, orientation="horizontal",
-                       ticks=np.linspace(-0.6, 0.6, 7))
-    bar.outline.set_visible(False)
-    bar.ax.tick_params(length=1.8, pad=1.2)
-    bar.set_label(UNIT_AXES["C"], labelpad=1.5)
-    return fig
-
-
-def save_panel(fig, panel, output):
-    name = f"Figure_S5_part_{panel}"
-    temporary_raster = output / f"{name}_rgba.png"
-    fig.savefig(temporary_raster, dpi=DPI, facecolor="white")
-    fig.savefig(output / f"{name}.pdf", facecolor="white")
-    plt.close(fig)
-    with Image.open(temporary_raster) as raw:
-        raster = raw.convert("RGB")
-    temporary_raster.unlink()
-    assert raster.size == DIMENSIONS[panel]
-    raster.save(output / f"{name}.png", dpi=(DPI, DPI))
-    docs = raster.copy()
-    docs.thumbnail((2048, 2048), Image.Resampling.LANCZOS)
-    docs.save(output / f"{name}_docs.png")
-    preview = raster.copy()
-    preview.thumbnail((1080, 950), Image.Resampling.LANCZOS)
-    preview.save(output / f"{name}_preview.png")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--regions", required=True, type=Path)
-    parser.add_argument("--intervals", required=True, type=Path)
-    parser.add_argument("--cell-types", required=True, type=Path)
-    parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--regions", type=Path, default=HERE / "figure_s5_regional_f1_changes.csv")
+    parser.add_argument("--intervals", type=Path, default=HERE / "figure_s5_f1_change_intervals.csv")
+    parser.add_argument("--cell-types", type=Path, default=HERE / "figure_s5_cell_type_f1_changes.csv")
+    parser.add_argument("--output", type=Path, required=True, help="Output directory")
     args = parser.parse_args()
-    args.output.mkdir(parents=True, exist_ok=True)
-    fonts = plot_settings()
-    region_scores, intervals, class_scores, regions = load_panels(args)
-    save_panel(draw_b(region_scores, intervals, regions), "B", args.output)
-    save_panel(draw_c(class_scores), "C", args.output)
-    receipt = {
-        "clustering": "Leiden",
-        "regions": len(regions),
-        "B_regional_points": len(region_scores),
-        "B_paired_region_bootstrap_intervals": len(intervals),
-        "B_symmetric_limit_f1": 0.1,
-        "C_heatmap_cells": len(class_scores),
-        "C_cells_fewer_than_eight_regions": sum(
-            int(row["n_regions"]) < 8 for row in class_scores.values()
-        ),
-        "C_color_limit_f1": COLOR_LIMIT,
-        "C_palette": PALETTE,
-        "segmentation_methods": SEGMENTATION_METHODS,
-        "cell_types": CELL_TYPES,
-        "dpi": DPI,
-        "dimensions_px": DIMENSIONS,
-        "fonts": fonts,
-        "original_source_sha256": {path.name: sha256(path) for path in (
-            args.regions, args.intervals, args.cell_types,
-        )},
-        "artifacts_sha256": {path.name: sha256(path) for path in
-                             sorted(args.output.glob("Figure_S5_part_*"))},
-    }
-    (args.output / "render_receipt.json").write_text(json.dumps(receipt, indent=2) + "\n")
-    print(json.dumps(receipt, indent=2))
+    regions, intervals, types = load_panels(args)
+    save(draw_b(regions, intervals), args.output / "Figure_S5_part_B.png")
+    save(draw_c(types), args.output / "Figure_S5_part_C.png")
 
 
 if __name__ == "__main__":
