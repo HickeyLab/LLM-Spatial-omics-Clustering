@@ -1,17 +1,17 @@
 Clustering method,Classifier,Input,Reference agreement (%),Macro-F1
-Leiden,Nearest centroid,Means for all 47 markers,61.87,0.4360
-Leiden,Nearest centroid,Means and positive fractions for all 47 markers,61.60,0.4459
-Leiden,Logistic regression,Means for all 47 markers,69.50,0.4971
-Leiden,Logistic regression,Means and positive fractions for all 47 markers,70.45,0.5011
+Leiden,Nearest centroid,Means for all 47 markers,65.34,0.4425
+Leiden,Nearest centroid,Means and positive fractions for all 47 markers,64.00,0.4506
+Leiden,Logistic regression,Means for all 47 markers,70.86,0.5005
+Leiden,Logistic regression,Means and positive fractions for all 47 markers,71.68,0.5032
 FlowSOM,Nearest centroid,Means for all 47 markers,40.14,0.2734
 FlowSOM,Nearest centroid,Means and positive fractions for all 47 markers,39.67,0.2782
 FlowSOM,Logistic regression,Means for all 47 markers,50.14,0.3199
 FlowSOM,Logistic regression,Means and positive fractions for all 47 markers,50.18,0.3179
-SpatialSort,Nearest centroid,Means for all 47 markers,36.59,0.1662
-SpatialSort,Nearest centroid,Means and positive fractions for all 47 markers,36.53,0.1659
-SpatialSort,Logistic regression,Means for all 47 markers,45.68,0.2064
-SpatialSort,Logistic regression,Means and positive fractions for all 47 markers,45.62,0.2069
-PIXIE,Nearest centroid,Means for all 47 markers,54.54,0.2665
-PIXIE,Nearest centroid,Means and positive fractions for all 47 markers,54.79,0.2693
-PIXIE,Logistic regression,Means for all 47 markers,55.42,0.2732
-PIXIE,Logistic regression,Means and positive fractions for all 47 markers,57.54,0.2782
+SpatialSort,Nearest centroid,Means for all 47 markers,38.78,0.1691
+SpatialSort,Nearest centroid,Means and positive fractions for all 47 markers,38.29,0.1682
+SpatialSort,Logistic regression,Means for all 47 markers,47.43,0.2090
+SpatialSort,Logistic regression,Means and positive fractions for all 47 markers,47.37,0.2096
+PIXIE,Nearest centroid,Means for all 47 markers,55.96,0.2680
+PIXIE,Nearest centroid,Means and positive fractions for all 47 markers,56.22,0.2708
+PIXIE,Logistic regression,Means for all 47 markers,56.89,0.2754
+PIXIE,Logistic regression,Means and positive fractions for all 47 markers,59.06,0.2803
