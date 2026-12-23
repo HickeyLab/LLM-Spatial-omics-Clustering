@@ -96,7 +96,7 @@ def run(n,o):
    if arm==MF and fam in FAMILIES+['deepseek_dec02']:
     mat=confusion(truth,p,n)
     if m=='leiden' and fam=='anthropic':
-     pd.DataFrame(mat,index=names,columns=names+['Outside vocabulary']).to_csv(o/'opus_confusion.csv')
+     pd.DataFrame(mat,index=names,columns=names+['Noise']).to_csv(o/'opus_confusion.csv')
     for i,l in enumerate(names):
      labelrows.append(dict(**desc,label=l,cells=mat[i].sum(),kept=mat[i,:n].sum(),correct=mat[i,i],recall=mat[i,i]/max(1,mat[i,:n].sum())))
   for (fam,arm),codes in by.items():
@@ -110,6 +110,11 @@ def run(n,o):
    assert set(dev[m]).isdisjoint(t[m][testmask]) and set(dev.File_ID).isdisjoint(t.File_ID)
    cid=pd.Categorical(dev[m],categories=cl).codes.astype(int)
    dref=by[model,MF][cid]
+   if n==25:
+    # Fit calibration only where the focal model assigned a cell type.
+    retained=dref>=0
+    dev=dev.loc[retained]
+    cid=cid[retained];dref=dref[retained]
    agree=(dref>=0)*np.sum([by[fam,MF][cid]==dref for fam in FAMILIES],axis=0)/4
    weight=dev.groupby('File_ID').File_ID.transform('size').to_numpy()
    from sklearn.linear_model import LogisticRegression
@@ -119,6 +124,9 @@ def run(n,o):
    ref=by[model,MF][cluster];match=(ref>=0)*np.sum([by[fam,MF][cluster]==ref for fam in FAMILIES],axis=0)
    for f,ix in fields.items():
     ix=ix[testmask[ix]]
+    # Coverage uses the original eligible population, including exclusions.
+    eligible=len(ix)
+    if n==25:ix=ix[ref[ix]>=0]
     raw=match[ix]/4;correct=(ref[ix]==truth[ix]).astype(int)
     for variant,est in [('raw',raw),('fitted',lr.predict_proba(raw[:,None])[:,1]),('constant',np.full(len(ix),constant))]:
      ece=sum(abs((correct-est)[est==val].sum()) for val in np.unique(est))/len(est)
@@ -128,7 +136,7 @@ def run(n,o):
     if m!='leiden' or model!='openai':continue
     for cut in range(1,5):
      sel=ix[(ref[ix]>=0)&(match[ix]>=cut)]
-     cov.append(dict(field=f,votes=cut,eligible=len(ix),kept=len(sel),excluded_pct=100*(1-len(sel)/len(ix)),agreement=100*np.mean(truth[sel]==ref[sel])))
+     cov.append(dict(field=f,votes=cut,eligible=eligible,kept=len(sel),excluded_pct=100*(1-len(sel)/eligible),agreement=100*np.mean(truth[sel]==ref[sel])))
  for name,data in [('granularity',gran),('regions',regs),('clusters',clusters),('types',types),('annotations',rows),('annotation_fields',regann),('recall',labelrows),('coverage',cov),('controls',contr),('calibration',cal)]:save(o,name,data)
  tests=[];rp=pd.DataFrame(regs);signs=np.array(list(itertools.product([-1,1],repeat=8)))
  for metric in ['weighted_f1','purity']:
