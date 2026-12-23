@@ -35,7 +35,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 
 ## Figure 3A and S6A labels
 
-The [label renderer](../figures/current_manuscript/render_marker_labels.swift) uses the original plots from commit `7d736af`. It checks the source hashes before typesetting the workflow labels in Figure 3A and the color key in Figure S6A. Run `swift figures/current_manuscript/render_marker_labels.swift outputs/labels` on macOS with Arial installed and the source commit available locally.
+The [label renderer](../figures/current_manuscript/render_marker_labels.swift) uses the original plots from commit `7d736af`. It checks the source hashes before typesetting the workflow labels in Figure 3A and the color key and x-axis in Figure S6A. The axis follows the [47 marker names](../data/frozen/clustering47_primary_20261108/marker_columns.json) in the order recorded for each cell type in the [B004 profiles](hubmap25/profiles.csv). Run `swift figures/current_manuscript/render_marker_labels.swift outputs/labels` on macOS with Arial installed and the source commit available locally.
 
 ## Earlier notebook sources
 
