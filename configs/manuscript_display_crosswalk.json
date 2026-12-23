@@ -211,11 +211,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "f20c9fd998fdb66b5bb54763120021a3d8d09b208a3b58650011ed6ccc98beab",
+          "sha256": "6818181ecd042fc2d4901ea9847c6e16e467d3b38ee74cfbe9de126caf4bc3c8",
           "part": null
         }
       ],
-      "caption": "Figure S6. Reference cell types and clustering performance. (A) Stored marker means and positive fractions for all 47 protein-marker channels across the reference-label groups in the 25-label vocabulary and 209,587 evaluated B004 cells. All 47 protein-marker channels are plotted with selected marker labels. Color scales are normalized per marker for display. (B) Cell counts by reference label in the 25-label vocabulary for the 50 largest clusters per method, ordered by eligible cell count. Cell-type colors in panels B–C follow Figure 3E. (C) Regional adjusted Rand index (ARI) and adjusted mutual information (AMI) scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel C, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. ARI and AMI use neutral points.",
+      "caption": "Figure S6. Reference cell types and clustering performance. (A) The x-axis lists all 47 protein markers. Rows show the 25 reference cell types across 209,587 evaluated B004 cells. Dot color shows the mean stored value, normalized per marker for display. Dot size shows the percentage of cells with a stored value above zero. (B) Cell counts by reference label in the 25-label vocabulary for the 50 largest clusters per method, ordered by eligible cell count. Cell-type colors in panels B–C follow Figure 3E. (C) Regional adjusted Rand index (ARI) and adjusted mutual information (AMI) scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel C, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. ARI and AMI use neutral points.",
       "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
     },
     "S7": {
