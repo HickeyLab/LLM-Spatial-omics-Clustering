@@ -49,8 +49,9 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
         self.assertEqual(set(records), expected_ids)
         self.assertEqual(records['S7']['source_figure_id'], 'S7')
         self.assertEqual(records['S8']['source_figure_id'], 'S8')
-        self.assertIn('Sensitivity to the number of Leiden clusters containing cells', records['S11']['caption'])
-        self.assertIn('Reference agreement across three annotation runs at K=300', records['S12']['caption'])
+        self.assertIn('Changes in Astra reference agreement under the 28-label and 25-label vocabularies.', records['S9']['caption'])
+        self.assertIn('Sensitivity of Astra annotation to the number of Leiden clusters across eight HuBMAP donors.', records['S11']['caption'])
+        self.assertIn('Reference agreement across three independent Astra annotation runs at K=300.', records['S12']['caption'])
         self.assertEqual(records['S11']['panels'], ['A', 'B'])
         self.assertEqual(records['S12']['panels'], [])
         manifest_path = ROOT / index['current_artwork_manifest']

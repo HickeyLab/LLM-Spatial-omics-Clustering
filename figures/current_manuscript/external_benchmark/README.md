@@ -8,8 +8,6 @@ All six classifiers used the 44 marker values in the [authors’ data release](h
 
 The classical runs used XGBoost 3.4.1 and scikit-learn 1.9.1 with seed 20261123. XGBoost used 100 trees, depth 5, learning rate 0.1, and histogram tree construction. The linear SVM fitted its scaler on the labeled training cells. Random forest and AdaBoost each used 100 estimators. Seurat 6.0.1 retained reference scaling, 30 principal components, and anchor transfer. The closed-set STELLAR runs used the [pinned upstream implementation](https://github.com/snap-stanford/stellar/tree/13c81ad41d4db7cc44c3a7d2d6cd5b15c5ad2b2c), native spatial coordinates, an adaptive radius set to the median tenth-neighbor distance, 20 epochs, and seed 1.
 
-### Expansion screening
+### Classifier compatibility
 
-The [expansion screening record](Figure_4C_external_screen.csv) lists all 14 candidates considered for the four added rows. Four reached the 70% reference-agreement cutoff in the archived screening run, and nine had agreement below it. Meyer TNBC was screened out at its cluster-majority upper bound of 36.82%, so its model agreement is blank.
-
-The archived scNym compatibility checks found that the released workflow expects nonnegative log1p(CPM) values, while the normalized marker matrices contain signed values. The expansion ran the six supervised classifiers shown in Figure 4B.
+The archived scNym compatibility checks found that the released workflow expects nonnegative log1p(CPM) values, while the normalized marker matrices contain signed values. Figure 4B reports results for the six supervised classifiers listed above.
