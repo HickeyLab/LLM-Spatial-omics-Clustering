@@ -1,0 +1,15 @@
+cohort,method,shared_label_cells,correct_cells,reference_agreement_pct
+stellar_paper_barrett,Leiden–Astra,30335,26141,86.17
+stellar_paper_barrett,STELLAR,30335,27929,92.07
+stellar_paper_barrett,XGBoost,30335,25209,83.10
+stellar_paper_barrett,Linear SVM,30335,24080,79.38
+stellar_paper_barrett,Random forest,30335,20787,68.52
+stellar_paper_barrett,AdaBoost,30335,9931,32.74
+stellar_paper_barrett,Seurat,30335,18014,59.38
+stellar_paper_tonsil,Leiden–Astra,142101,116768,82.17
+stellar_paper_tonsil,STELLAR,142101,122021,85.87
+stellar_paper_tonsil,XGBoost,142101,117451,82.65
+stellar_paper_tonsil,Linear SVM,142101,110911,78.05
+stellar_paper_tonsil,Random forest,142101,112287,79.02
+stellar_paper_tonsil,AdaBoost,142101,83831,58.99
+stellar_paper_tonsil,Seurat,142101,100379,70.64

@@ -6,7 +6,7 @@ Figure 4 is available as one full-resolution image and as two manuscript artwork
 
 The [25-label scoring record](hubmap25.md) supplies current results and replay instructions. See [rendering instructions for S1, S5 and S8](#rendering-s1-s5-and-s8) below. The [previous release](https://github.com/HickeyLab/LLM-Spatial-omics-Clustering/tree/7a3e833/figures/current_manuscript) preserves the older renderers and their matching data.
 
-The [Figure 4B benchmark record](../figures/current_manuscript/Figure_4_benchmark.md) links the heatmap scores, the HuBMAP annotation protocol and the external cohort protocols. The [HuBMAP donor scores](../figures/current_manuscript/Figure_4B_scores.csv) report agreement, the upper bound, and both disagreement components.
+The [Figure 4B benchmark record](../figures/current_manuscript/Figure_4_benchmark.md) links the heatmap scores, HuBMAP annotation protocol, external cohort protocols and Figure 4C region selection. The print renderer uses the current B006 map for panel C. The [HuBMAP donor scores](../figures/current_manuscript/Figure_4B_scores.csv) report agreement, the upper bound, and both disagreement components.
 
 The [Noise sensitivity counts](../figures/current_manuscript/figure_s12_agreement_changes.csv) cover four archived Astra calls. The filename predates figure renumbering. The current [Figure S12](hubmap25/consistency.csv) compares the three new annotation runs.
 
@@ -37,7 +37,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 
 [The print renderer](../figures/current_manuscript/render_print_figures.py) uses the width of each image in the manuscript PDF. All labels use 5 pt Arial regular, including model names, ticks and numeric annotations. Only panel letters use 8 pt Arial bold. The [manifest](../figures/current_manuscript/Figure_manifest.json) records each target width in points. Changing a placement width changes the effective type sizes proportionally.
 
-Run from a checkout with commit `194d0fb4b4a3fc1897bf65a504a65ea7382bc701` available. This commit supplies the pre-typesetting plots, maps and schematics. Use Python 3.12, Pillow 13.0.0, NumPy 2.5.5, pandas 3.1.2 and Matplotlib 3.11.2. Set `FIGURE_FONT_DIR` to the folder containing `Arial.ttf` and `Arial Bold.ttf` if they are outside the macOS Supplemental fonts folder.
+Run from a checkout with commit `194d0fb4b4a3fc1897bf65a504a65ea7382bc701` available. This commit supplies the pre-typesetting plots, maps and schematics except for the updated B006 panel in Figure 4C. Use Python 3.12, Pillow 13.0.0, NumPy 2.5.5, pandas 3.1.2 and Matplotlib 3.11.2. Set `FIGURE_FONT_DIR` to the folder containing `Arial.ttf` and `Arial Bold.ttf` if they are outside the macOS Supplemental fonts folder.
 
 ```sh
 python figures/current_manuscript/render_print_figures.py --output outputs/print
