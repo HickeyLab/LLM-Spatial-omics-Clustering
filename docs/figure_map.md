@@ -26,10 +26,10 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S6. Reference cell types and clustering performance | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S6.png) | [Scoring and inputs](hubmap25.md) |
 | S7. Reference-agreement decomposition | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S7.png) | [Scoring and inputs](hubmap25.md) |
 | S8. Comparison of four marker representations for LLM annotation of B004 clusters | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [Scoring and inputs](hubmap25.md) |
-| S9. 28-label and 25-label vocabulary comparison | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | [Scoring and inputs](hubmap25.md) |
+| S9. Changes in Astra reference agreement under the 28-label and 25-label vocabularies | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | [Scoring and inputs](hubmap25.md) |
 | S10. Reference maps across 64 tissue regions | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | [Scoring and inputs](hubmap25.md) |
-| S11. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | [Scoring and inputs](hubmap25.md) |
-| S12. Repeatability at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [Scoring and inputs](hubmap25.md) |
+| S11. Sensitivity of Astra annotation to the number of Leiden clusters across eight HuBMAP donors | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | [Scoring and inputs](hubmap25.md) |
+| S12. Reference agreement across three independent Astra annotation runs at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [Scoring and inputs](hubmap25.md) |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.
 
