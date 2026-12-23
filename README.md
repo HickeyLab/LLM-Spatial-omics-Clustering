@@ -5,7 +5,7 @@ This repository accompanies the Hickey Lab study of cell type annotation in spat
 - **[Replay the B004 benchmark](#replay-the-b004-benchmark)** to reproduce scores from saved 28-label results and write `verification.json`.
 - **[Annotate your clusters](docs/annotation.md)** to preview a run locally from a CSV of marker representations or clustered AnnData, then submit it to populate `annotations.csv` with labels and statuses.
 
-[Reproduce the 25-label HuBMAP results](docs/hubmap25.md) for 2,103,663 eligible cells across eight donors. The original 28-label B004 benchmark remains available below.
+[Reproduce the 25-label HuBMAP results](docs/hubmap25.md) for 2,103,663 eligible cells across eight donors. The 28-label B004 benchmark remains available below.
 
 [Figure map](docs/figure_map.md) · [Source Data](data/source_data/README.md) · [Data access](data/README.md)
 
@@ -18,7 +18,7 @@ This repository accompanies the Hickey Lab study of cell type annotation in spat
 
 ## Replay the B004 benchmark
 
-Start with the **offline B004 reviewer replay**. It reads saved model responses and regenerates benchmark scores using the original 28-label vocabulary. Use Python 3.12 from the repository root. The replay needs neither an API key nor a raw H5AD file.
+Start with the **offline B004 reviewer replay**. It reads saved model responses and regenerates benchmark scores using the 28-label vocabulary. Use Python 3.12 from the repository root. The replay needs neither an API key nor a raw H5AD file.
 
 ```bash
 git clone --depth 1 https://github.com/HickeyLab/LLM-Spatial-omics-Clustering.git

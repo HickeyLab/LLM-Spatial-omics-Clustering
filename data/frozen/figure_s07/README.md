@@ -1,6 +1,6 @@
 # Figure S7 frozen presentation values
 
-The 32 rows are the original B004 test-region means for two conditions, four
+The 32 rows are the B004 test-region means for two conditions, four
 clustering methods and four LLMs. Raw source precision is retained. `agreement`
 is the unweighted mean of the two regional correct/planned-cell fractions.
 Missing and invalid predictions remain errors in those denominators.
