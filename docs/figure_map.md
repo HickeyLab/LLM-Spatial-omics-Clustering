@@ -16,7 +16,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | --- | --- | --- | --- |
 | 1. Spillover compensation | A–F | [PNG](../figures/current_manuscript/PNG/Figure_1.png) | [Scoring and inputs](hubmap25.md) |
 | 2. Unsupervised clustering benchmark | A–H | [PNG](../figures/current_manuscript/PNG/Figure_2.png) | [Scoring and inputs](hubmap25.md) |
-| 3. Annotation benchmark | A–E | [PNG](../figures/current_manuscript/PNG/Figure_3.png) | [Scoring and inputs](hubmap25.md) |
+| 3. Benchmarking LLM annotation across four clustering methods | A–E | [PNG](../figures/current_manuscript/PNG/Figure_3.png) | [Scoring and inputs](hubmap25.md) |
 | 4. HuBMAP and external cohort benchmark | A–C | [Complete Figure 4](../figures/current_manuscript/Figure_4_Complete.png) · [A–B](../figures/current_manuscript/PNG/Figure_4.png) · [C](../figures/current_manuscript/PNG/Figure_4_Continuation.png) | [Scoring and inputs](hubmap25.md) |
 | S1. Leiden–Opus confusion matrices | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S1.png) · [Source data](../figures/current_manuscript/figure_s1_source_data.md) | [Scoring and inputs](hubmap25.md) |
 | S2. Reference agreement among retained cells | — | [PNG](../figures/current_manuscript/PNG/Figure_S2.png) · [Plot data](../figures/current_manuscript/figure_s2_coverage.csv) | [Scoring and inputs](hubmap25.md) |
@@ -25,7 +25,7 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S5. Matching rules and matched-object compensation | A–C | [A](../figures/current_manuscript/PNG/Figure_S5_part_A.png) · [B](../figures/current_manuscript/PNG/Figure_S5_part_B.png) · [C](../figures/current_manuscript/PNG/Figure_S5_part_C.png) · [Source data](../figures/current_manuscript/figure_s5_source_data.md) | Render B–C from [released values](../figures/current_manuscript/figure_s5_source_data.md). Earlier full replay uses external data · [figure_s03_matching_and_compensation.ipynb](../notebooks/final_figures/figure_s03_matching_and_compensation.ipynb) |
 | S6. Reference cell types and clustering performance | A–C | [PNG](../figures/current_manuscript/PNG/Figure_S6.png) | [Scoring and inputs](hubmap25.md) |
 | S7. Reference-agreement decomposition | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S7.png) | [Scoring and inputs](hubmap25.md) |
-| S8. Marker representation controls | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [Scoring and inputs](hubmap25.md) |
+| S8. Comparison of four marker representations for LLM annotation of B004 clusters | A–D | [PNG](../figures/current_manuscript/PNG/Figure_S8.png) | [Scoring and inputs](hubmap25.md) |
 | S9. 28-label and 25-label vocabulary comparison | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S9.png) | [Scoring and inputs](hubmap25.md) |
 | S10. Reference maps across 64 tissue regions | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S10.png) | [Scoring and inputs](hubmap25.md) |
 | S11. Leiden cluster-count sensitivity | A–B | [PNG](../figures/current_manuscript/PNG/Figure_S11.png) | [Scoring and inputs](hubmap25.md) |
