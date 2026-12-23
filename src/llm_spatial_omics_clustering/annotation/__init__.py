@@ -1,1 +1,1 @@
-"""Public annotation workflow for research cluster profiles."""
+"""Public annotation workflow for labeling clusters from marker representations."""

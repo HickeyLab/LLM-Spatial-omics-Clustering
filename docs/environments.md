@@ -11,7 +11,7 @@ The commands above start the replay environment. Follow the guide and install co
 
 | Workflow | Install command | Guide |
 | --- | --- | --- |
-| Annotate new cluster profiles | `python -m pip install '.[anndata]'` from the versioned checkout | [Annotation quickstart](annotation.md) |
+| Annotate clusters using marker representations | `python -m pip install '.[anndata]'` from the versioned checkout | [Annotation quickstart](annotation.md) |
 | Completed B004 reviewer replay | `python -m pip install -r requirements-reviewer47.txt` | [Offline replay and expected counts](manuscript_reproduction.md#reviewer-controls-and-recalibration-replay) |
 | Current B004 scoring replay and native figure exports | `python -m pip install -r requirements-publication-figures.txt` | [Scoring](manuscript_reproduction.md#current-scoring-replay) · [Artwork](manuscript_reproduction.md#manuscript-artwork-and-figure-generation) |
 | Compact offline manuscript replay | `python -m pip install -r requirements-manuscript-replay.txt` | [Frozen replay inputs](../data/frozen/manuscript_replay/README.md) |

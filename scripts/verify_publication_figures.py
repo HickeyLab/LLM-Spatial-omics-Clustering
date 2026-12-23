@@ -242,7 +242,7 @@ def verify_docx(path, folder, image_suggestions_pending=False, figure_ids=None):
                             'google_docs_preview_dpi':min(preview.width*25.4/x,preview.height*25.4/y)})
         text = '\n'.join(''.join(p.itertext()) for p in document.findall('.//w:p',NS))
         caption = next(p for p in text.splitlines() if p.startswith('Figure 3.'))
-        assert 'Annotation benchmark using 47-marker cluster profiles' in caption
+        assert 'Annotation benchmark using marker representations for all 47 markers' in caption
         assert 'post-hoc reference-informed' not in caption
 
     return results

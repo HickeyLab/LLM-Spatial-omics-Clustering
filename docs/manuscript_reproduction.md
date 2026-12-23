@@ -38,7 +38,7 @@ The replay above scores the original benchmark under the 28-label vocabulary. [C
 
 To refit the 16 frozen-development logistic calibrators and compare calibration and risk-coverage hashes, use the [November 11 replay](revision/reviewer47_publication_replay.md) with `--recompute-calibration`. Those summaries use the 32 primary B004 sets, which were complete in that snapshot.
 
-The [current table index](supplementary_table_numbering.md) lists the retained tables and file-only Table S9. [Source Data](../data/source_data/README.md) preserves the displayed values of tables moved out of the manuscript. The [earlier B004 and processing export](tables/ieee_reviewer47_20261119/manifest.json) supports the archived replay. The conventional classifiers use training reference labels. K100/200 coarsening merges existing clusters. Calibration estimates within-donor reference agreement.
+The [current table index](supplementary_table_numbering.md) lists the retained tables and file-only Table S9. [Source Data](../data/source_data/README.md) preserves the displayed values of tables moved out of the manuscript. The [earlier B004 and processing export](tables/ieee_reviewer47_20261119/manifest.json) supports the archived replay. The supervised classifiers use training reference labels. K100/200 coarsening merges existing clusters. Calibration estimates within-donor reference agreement.
 
 ## Manuscript artwork and figure generation
 

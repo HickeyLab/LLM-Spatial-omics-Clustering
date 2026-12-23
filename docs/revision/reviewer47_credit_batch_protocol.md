@@ -7,7 +7,7 @@ Status: **prepared; inference disabled**. This protocol supplements the complete
 | Study | Implementation and reporting boundary |
 | --- | --- |
 | B005/B006 transfer | Admit the current producer chat's **50 actual sweeps**, DMH=5, seeds 42/43; seed 42 primary and seed 43 sensitivity. Require complete outputs and scheduler evidence for both seeds in each donor. No duplicate SpatialSort submission or modification of that chat's work. |
-| Conventional classifiers | Offline nearest-centroid and multinomial logistic regression, 47 means or 94 means/fraction features, on the exact B004 source and frozen memberships. Training-region cell labels provide richer supervision than the LLM input. |
+| Supervised classifiers | Offline nearest-centroid and multinomial logistic regression, 47 means or 94 means/fraction features, on the exact B004 source and frozen memberships. Training-region cell labels provide richer supervision than the LLM input. |
 | Granularity | Offline cell-count-weighted Ward coarsening of full-precision profiles to K=100 and K=200. Freeze mappings before loading reference labels. This measures post-clustering partition sensitivity, not new native-K fits or LLM ranking stability. |
 | Repeated annotations | One generation per scientific condition. There is no repeated-generation study, repeat SD, within-model majority vote or run-to-run reproducibility claim. |
 | Representations | Four models × four methods × selected marker names, selected numerical means, all means, and all means plus fractions. Positive one-versus-rest tie-corrected Wilcoxon selection; at most six markers, transformed-mean and lexical ties, highest-mean fallback. No label-assisted selection. |

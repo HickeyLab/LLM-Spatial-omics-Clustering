@@ -174,7 +174,7 @@ def figure_3_panel(panel):
         frame=types.pivot(index='cell_type',columns='model',values='agreement').reindex(columns=MODELS)
         frame=frame.loc[frame.mean(axis=1).sort_values(ascending=False,kind='stable').index]
         frame.columns=[NAMES[m] for m in frame.columns]
-        return _heatmap(frame*100,'Cell-type reference agreement (%)',counts=types.groupby('cell_type').cells.first())
+        return _heatmap(frame*100,'Reference agreement (%)',counts=types.groupby('cell_type').cells.first())
     if panel == 'E':
         types=read_publication_table('figure3_celltype_selected.csv')
         types=types.loc[types.truth_label.ne('Noise')]
@@ -234,7 +234,7 @@ def spatial_panel(figure_id):
             ax.scatter(group.x,group.y,c=colors,s=3,linewidths=0)
             ax.set(xlim=(window.x0,window.x1),ylim=(window.y0,window.y1))
             ax.invert_yaxis();ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
-            if i==0:ax.set_title('Reference annotations' if column=='truth_label' else NAMES.get(column.removeprefix('leiden__'),column))
+            if i==0:ax.set_title('Reference labels' if column=='truth_label' else NAMES.get(column.removeprefix('leiden__'),column))
         axes[i,0].set_ylabel(example+f' (n={len(group):,})')
     fig.tight_layout()
     return fig

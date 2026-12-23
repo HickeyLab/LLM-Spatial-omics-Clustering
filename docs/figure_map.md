@@ -33,6 +33,12 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.
 
+## Earlier notebook sources
+
+The following links use current figure numbers. The notebooks retain their original numbering and scoring conventions. Use the current captions and scoring record above to interpret the current values.
+
+[1](../notebooks/final_figures/figure_01_spillover_compensation.ipynb) · [2](../notebooks/final_figures/figure_02_clustering_method_benchmark.ipynb) · [3](../notebooks/final_figures/figure_03_llm_annotation_benchmark.ipynb) · [S1](../notebooks/final_figures/figure_s06_annotation_diagnostics.ipynb) · [S2](../notebooks/final_figures/figure_s09_prompt_controls_and_calibration.ipynb) · [S3](../notebooks/final_figures/figure_s01_clustering_metrics.ipynb) · [S4](../notebooks/final_figures/figure_s02_spatial_celltypes.ipynb) · [S5](../notebooks/final_figures/figure_s03_matching_and_compensation.ipynb) · [S6](../notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb) · [S7](../notebooks/final_figures/figure_s07_agreement_decomposition.ipynb) · [S8](../notebooks/final_figures/figure_s08_marker_representation_controls.ipynb)
+
 ## Rendering S1, S5 and S8
 
 Run these commands from the repository root with Python 3.12, NumPy, pandas and Matplotlib. The current PNGs were rendered with NumPy 2.5.5, pandas 3.1.2 and Matplotlib 3.11.2 using DejaVu Sans.

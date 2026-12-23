@@ -1,4 +1,4 @@
-Clustering method,Classifier,Input,Agreement (%),Macro-F1
+Clustering method,Classifier,Input,Reference agreement (%),Macro-F1
 Leiden,Nearest centroid,Means for all 47 markers,61.87,0.4360
 Leiden,Nearest centroid,Means and positive fractions for all 47 markers,61.60,0.4459
 Leiden,Logistic regression,Means for all 47 markers,69.50,0.4971

@@ -8,7 +8,7 @@ processed values strictly above zero, and color shows group means scaled
 per marker across methods. These numerical fractions are not validated
 biological positivity, and the profiles do not independently validate labels.
 
-Verified sources are [marker summaries](../data/frozen/manuscript_replay/figure_02/panel_I_marker_summaries.csv)
+Verified sources are [marker representations](../data/frozen/manuscript_replay/figure_02/panel_I_marker_summaries.csv)
 and [group counts](../data/frozen/manuscript_replay/figure_02/panel_I_selected_groups.csv).
 The original filenames remain unchanged.
 

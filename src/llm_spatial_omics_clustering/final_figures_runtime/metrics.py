@@ -121,8 +121,8 @@ def _target_count_score(n_clusters: int, *, target: int = 100) -> float:
 def _marker_profile_coherence(features: np.ndarray, clusters: pd.Series) -> float:
     """Mean non-negative centroid cosine similarity, negated into separation.
 
-    Lower inter-cluster centroid similarity means stronger marker-profile
-    separation.  This remains fully label-free.
+    Lower inter-cluster centroid similarity means greater separation
+    between marker representations.  This remains fully label-free.
     """
 
     if features.ndim != 2 or features.shape[0] != len(clusters):

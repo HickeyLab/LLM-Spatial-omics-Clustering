@@ -15,7 +15,7 @@ The reference label is `obs.cell_type_update`.
 Each of the five views uses one shared UMAP geometry and colors cells by:
 
 1. their reference label (Ground Truth); or
-2. the majority reference label of their Leiden, FlowSOM, SpatialSort, or
+2. the reference-majority label of their Leiden, FlowSOM, SpatialSort, or
    TIFF-derived PIXIE cluster.
 
 Cluster identifiers are unsupervised labels and are not plotted directly.
