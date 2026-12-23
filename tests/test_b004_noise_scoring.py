@@ -44,6 +44,17 @@ class NoiseScoringTests(unittest.TestCase):
             self.assertAlmostEqual(float(recall[r['label']][r['model']]),
                                    100 * int(r['correct']) / int(r['kept']))
 
+    def test_calibration_uses_retained_predictions(self):
+        folder = ROOT / 'docs/hubmap25/b004'
+        first = {r['field']: r for r in rows(folder / 'coverage.csv') if r['votes'] == '1'}
+        fitted = [r for r in rows(folder / 'calibration.csv') if r['variant'] == 'fitted']
+        self.assertEqual(len(fitted), 32)
+        for row in fitted:
+            if row['method'] == 'leiden' and row['model'] == 'openai':
+                self.assertEqual(row['test'], first[row['region']]['kept'])
+        self.assertAlmostEqual(sum(float(r['brier']) for r in fitted) / len(fitted),
+                               0.219, places=3)
+
     def test_sensitivity_analysis_matches_saved_scores(self):
         keys = ('method', 'model', 'arm')
         saved = {tuple(r[k] for k in keys): r for r in rows(ROOT / 'docs/hubmap25/b004/annotations.csv')}
