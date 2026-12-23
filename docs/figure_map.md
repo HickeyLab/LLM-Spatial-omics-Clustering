@@ -37,6 +37,16 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 
 The [label renderer](../figures/current_manuscript/render_marker_labels.swift) uses the original plots from commit `7d736af`. It checks the source hashes before typesetting the workflow labels in Figure 3A and the color key and x-axis in Figure S6A. The axis follows the [47 marker names](../data/frozen/clustering47_primary_20261108/marker_columns.json) in the order recorded for each cell type in the [B004 profiles](hubmap25/profiles.csv). Run `swift figures/current_manuscript/render_marker_labels.swift outputs/labels` on macOS with Arial installed and the source commit available locally.
 
+## Supplementary figure headings
+
+Only panel letters use bold type. The [heading renderer](../figures/current_manuscript/render_regular_headings.py) sets the cell types in S4, tissue headings in S10, donor and metric headings in S11, and run headings in S12 in regular DejaVu Sans. It checks the source images at commit `bc050f7` and verifies that all pixels outside the heading boxes stay unchanged. The S8 renderer below sets the model names directly from the plot source.
+
+With that commit available locally, use Python 3.12, Matplotlib 3.11.2, NumPy 2.5.5 and Pillow 13.0.0 from the repository root.
+
+```sh
+python figures/current_manuscript/render_regular_headings.py --output outputs/labels
+```
+
 ## Earlier notebook sources
 
 The following links use current figure numbers. The notebooks retain their original numbering and scoring conventions. Use the current captions and scoring record above to interpret the current values.

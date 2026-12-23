@@ -166,7 +166,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "6a0fe6d1d9edd859ad26a7f5408c9cd566dc0fc6d9611007ac80f63b8a235261",
+          "sha256": "14ce56fedf389b0152e9450d4540177cc99441e344fd44057eab283f2d45ec92",
           "part": null
         }
       ],
@@ -211,11 +211,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "f20c9fd998fdb66b5bb54763120021a3d8d09b208a3b58650011ed6ccc98beab",
+          "sha256": "6818181ecd042fc2d4901ea9847c6e16e467d3b38ee74cfbe9de126caf4bc3c8",
           "part": null
         }
       ],
-      "caption": "Figure S6. Reference cell types and clustering performance. (A) Stored marker means and positive fractions for all 47 protein-marker channels across the reference-label groups in the 25-label vocabulary and 209,587 evaluated B004 cells. All 47 protein-marker channels are plotted with selected marker labels. Color scales are normalized per marker for display. (B) Cell counts by reference label in the 25-label vocabulary for the 50 largest clusters per method, ordered by eligible cell count. Cell-type colors in panels B–C follow Figure 3E. (C) Regional adjusted Rand index (ARI) and adjusted mutual information (AMI) scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel C, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. ARI and AMI use neutral points.",
+      "caption": "Figure S6. Reference cell types and clustering performance. (A) The x-axis lists all 47 protein markers. Rows show the 25 reference cell types across 209,587 evaluated B004 cells. Dot color shows the mean stored value, normalized per marker for display. Dot size shows the percentage of cells with a stored value above zero. (B) Cell counts by reference label in the 25-label vocabulary for the 50 largest clusters per method, ordered by eligible cell count. Cell-type colors in panels B–C follow Figure 3E. (C) Regional adjusted Rand index (ARI) and adjusted mutual information (AMI) scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel C, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. ARI and AMI use neutral points.",
       "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
     },
     "S7": {
@@ -244,7 +244,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S8.png",
-          "sha256": "2459e7295da5af564a2cdbd937d0785b81c3c47f7e96131cbdb03256c3d1c015",
+          "sha256": "46c05bc00607c775be8c4bd3be15805a7453bec4bd7e0659f4146df23b9ce2b6",
           "part": null
         }
       ],
@@ -285,7 +285,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "ddb07e588ab36acd74c380a1c431ff9fd9dc8aac3d76063f3205d9a44c976136",
+          "sha256": "4ae6502e805dc40c60042479e192e6e78655dfbe92c7f950ea80da2e0e2a7daa",
           "part": null
         }
       ],
@@ -302,7 +302,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "3e9bb501d87b54f33865c694bb8cafd6840b50654a00bbdb2ecf40ef5ccfabdb",
+          "sha256": "06c4ae083f6503896971b62610758fab2adee9585d48e2d487d87312a12b6a75",
           "part": null,
           "alt_text": "The equal-donor mean and eight donor plots show reference agreement across cluster counts for B004, B005, B006, B008, B009, B010, B011, and B012. Two lower plots show macro-F1 and rare-label recall."
         }
@@ -320,7 +320,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "1352bd3a183c8c417e56c6552904b9c9e3f17c8072ec55a512e9bb9ce6deffbd",
+          "sha256": "8546a113da43bb35065eb5042464665fa5d5a2226bb8f9503adf1f7d75232cd8",
           "part": null,
           "alt_text": "Reference agreement for three annotation runs across eight HuBMAP donors. The plotted markers identify the three runs, and the adjacent columns give each donor’s percentage scores."
         }
