@@ -1,7 +1,7 @@
 """Typeset the manuscript figures at their final widths, measured in PDF points.
 
 Coordinates on existing raster panels use an 800-unit-wide grid. Only label
-fields are cleared. Plots, maps, scale bars and legend symbols stay in place.
+fields are cleared, except for moving the S5A key below the horizontal axis.
 Use the figure map for sources, dependencies and reproduction instructions.
 """
 
@@ -650,15 +650,23 @@ def figS5_part_A(p):
     p.down(135.5, np.linspace(28.5, 239.3, 6), range(100, -1, -20))
     c(140, 245, 799, 276)
     p.across(np.linspace(198, 730, 6), 253, MASKS)
-    for x, w, s in [
+    legend = [
         (281, 56, "Directed 5"),
         (355, 60, "Directed 10"),
         (435, 60, "Directed 15"),
         (515, 52, "Mutual 10"),
         (588, 82, "Regional mean"),
-    ]:
+    ]
+    # The original key occupies the blank band between the 20% and 40% gridlines.
+    # Move its symbols as a group, keeping the plot and the print width intact.
+    for x, w, _ in legend:
         c(x, 167, x + w, 185)
-        t(x + 1, 175.5, s, "l")
+    symbols = p.image.crop(p.xy(265, 167, 588, 185))
+    c(265, 167, 588, 185)
+    offset = round(93.5 * p.scale) / p.scale
+    p.image.paste(symbols, p.xy(265, 167 + offset))
+    for x, _, label in legend:
+        t(x + 1, 175.5 + offset, label, "l")
 
 
 def figS6(p):
