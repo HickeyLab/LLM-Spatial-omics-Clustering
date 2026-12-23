@@ -8,7 +8,7 @@ Table S9 supplies the comparisons under the 28-label vocabulary in two companion
 | S2 | Frozen clustering configurations and hyperparameters | [Table_S2.csv](tables/current_manuscript/Table_S2.csv), [47-marker clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) |
 | S3 | Equal-test-region agreement for both input arms and paired change | [Table_S3.csv](tables/current_manuscript/Table_S3.csv) |
 | S4 | Requested model identities, transport and inference settings | [Table_S4.csv](tables/current_manuscript/Table_S4.csv), [completed execution records](revision/reviewer47_completed_publication_20261115.md) |
-| S5 | Five Opus 5.5 controls and two Astra–Leiden controls scored under the 25-label vocabulary | [Table_S5.csv](tables/current_manuscript/Table_S5.csv) |
+| S5 | Five Opus 5.5 controls and two Leiden–Astra controls scored under the 25-label vocabulary | [Table_S5.csv](tables/current_manuscript/Table_S5.csv) |
 | S6 | Supervised classifiers for B004 annotation | [Table_S6.csv](tables/current_manuscript/Table_S6.csv) |
 | S7 | K100/K200 post-clustering coarsening | [Table_S7.csv](tables/current_manuscript/Table_S7.csv) |
 | S8 | Protocols for the 23 external cohorts in Figure 4B | [Table S8](../figures/current_manuscript/external_benchmark/Table_S8.csv) |
