@@ -1,7 +1,7 @@
 """Typeset the manuscript figures at their final widths, measured in PDF points.
 
-Coordinates on existing raster panels use an 800-unit-wide grid. Only label
-fields are cleared, except for moving the S5A key below the horizontal axis.
+Coordinates on existing raster panels use an 800-unit-wide grid. The legends
+in 1B, S2 and S5A use the existing margins outside the plotting area.
 Use the figure map for sources, dependencies and reproduction instructions.
 """
 
@@ -146,6 +146,16 @@ class Artwork:
         for y, s in zip(ys, strings, strict=True):
             self.text(x, y, s, align, **kw)
 
+    def legend_entry(self, symbol_box, label_end, x, y, label):
+        """Move the original symbol to (x, y) and typeset its label alongside."""
+        left, top, right, bottom = symbol_box
+        symbol = self.image.crop(self.xy(*symbol_box))
+        symbol = symbol.crop(ImageOps.invert(symbol).getbbox())
+        self.clear(left, top, label_end, bottom)
+        cx, cy = self.xy(x, y)
+        self.image.paste(symbol, (cx - symbol.width // 2, cy - symbol.height // 2))
+        self.text(x + (right - left) / 2 + 2, y, label, "l")
+
     def key(self, xs, y, dy, count):
         for k, x in enumerate(xs):
             labels = CELLS[k * count : (k + 1) * count]
@@ -218,8 +228,9 @@ def fig1(p):
     p.down(
         65, [145.6, 174, 202.6, 231, 259.5], ["0.06", "0.03", "0.00", "−0.03", "−0.06"]
     )
-    c(86, 139, 156, 166)
-    p.down(87, [147, 158], ["Tissue region", "Regional mean"], "l")
+    # Place both symbols above the boxplots in panel B.
+    p.legend_entry((77, 141, 85.6, 153), 156, 154, 126, "Tissue region")
+    p.legend_entry((77, 153, 85.6, 165), 156, 235, 126, "Regional mean")
     c(423, 142, 468, 256)
     t(437, 198, "Δ F1", angle=90)
     p.down(464, [154.5, 175, 195.4, 216, 236.7], ["0.4", "0.2", "0.0", "−0.2", "−0.4"])
@@ -569,9 +580,9 @@ def figS2(p):
     p.down(74, np.linspace(36.3, 375.8, 9), [f"{80-2.5*i:.1f}" for i in range(9)])
     p.across(np.linspace(80, 712.4, 6), 386, range(0, 51, 10))
     t(434, 400, "Evaluated cells excluded (%)")
-    c(110, 22, 201, 34.5)
-    c(110, 38, 187, 52)
-    p.down(112, [30, 45], ["Transverse colon", "Mid-jejunum"], "l")
+    # Keep the 80% gridline intact between the two original keys.
+    p.legend_entry((85, 24, 108, 35), 201, 345, 421, "Transverse colon")
+    p.legend_entry((85, 38, 108, 50.5), 187, 463, 421, "Mid-jejunum")
     for row in rows(HERE / "figure_s2_coverage.csv"):
         x = 80 + 12.646 * float(row["excluded_pct"])
         y = 375.8 - 16.97 * (float(row["agreement"]) - 60)
