@@ -44,7 +44,7 @@ def main():
         x = .15 + (j % 2) * .495
         y = .123 + (j // 2) * .466
         panel(fig, x - .136, y - .109, "ABCD"[j])
-        fig.text(x + .17, 1 - (y - .079), name, ha="center", weight="bold")
+        fig.text(x + .17, 1 - (y - .079), name, ha="center", weight="normal")
         table = scores.loc[model].loc[list(METHODS), list(ARMS)]
         table = table.rename(index=METHODS, columns=ARMS)
         heatmap(fig, (x, y, .338, .31), table, 80, "Reference agreement (%)" if j > 1 else "", ".1f")
