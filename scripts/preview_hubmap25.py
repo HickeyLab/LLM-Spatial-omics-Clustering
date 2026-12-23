@@ -48,6 +48,10 @@ def observations():
             if row["cluster_id"] in predictions[key]:
                 raise ValueError(f"Duplicate prediction in {key}")
             predictions[key][row["cluster_id"]] = row["pred_label"]
+    from b004_astra63 import assignments
+    labels = json.loads((BANK / "protocol.json").read_text())["ontology"]
+    for (method, arm), calls in assignments().items():
+        predictions["GPT-6.3 Astra", method, arm] = {c: labels[l] for c, l in calls.items()}
     return counts, predictions
 
 
@@ -86,7 +90,7 @@ def preview():
                 n, fixed, retained, conditional = score(counts[column], labels, mapping)
                 if n != {23: 62369, 25: 63862}[size]:
                     raise ValueError("Unexpected test population")
-                if size == 25 and f"{fixed:.2f}" != expected:
+                if size == 25 and f"{conditional:.2f}" != expected:
                     raise ValueError(f"Table S3 mismatch for {method}, {model}, {arm}")
                 yield (method, model, arm, size, n, f"{fixed:.6f}",
                        retained, f"{conditional:.6f}")

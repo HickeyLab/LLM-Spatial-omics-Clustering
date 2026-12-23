@@ -5,7 +5,7 @@ import pandas as pd
 import numpy as np
 ROOT=Path(__file__).resolve().parents[1]
 METHODS=dict(Leiden='leiden',FlowSOM='flowsom',SpatialSort='spatialsort',PIXIE='pixie_tiff')
-MODELS={'GPT-6 Astra':'openai','Claude Opus 5.5':'anthropic','DeepSeek V4.1 Flash 1017':'deepseek','Gemini 4 Argon':'google','Nearest centroid':'nearest_centroid','Logistic regression':'logistic_regression'}
+MODELS={'GPT-6.3 Astra':'openai','Claude Opus 5.5':'anthropic','DeepSeek V4.1 Flash 1017':'deepseek','Gemini 4 Argon':'google','Nearest centroid':'nearest_centroid','Logistic regression':'logistic_regression'}
 MEANS='all_means'
 BOTH='all_means_fractions'
 def tables(folder,out,n):
@@ -31,7 +31,8 @@ def tables(folder,out,n):
             elif q==5:
                 model='openai' if 'Astra' in r[0] else 'anthropic'
                 arm='method_named' if r[1]=='Method name' else 'neighborhood'
-                u,v=[a.loc[(method,model,x),score] for x in (BOTH,arm)]
+                baseline='control_baseline' if model=='openai' and n==25 else BOTH
+                u,v=[a.loc[(method,model,x),score] for x in (baseline,arm)]
                 t=[f'{u:.2f}',f'{v:.2f}',f'{v-u:+.2f}',str(c.loc[(method,model,arm),'changed'])]
             elif q==6:
                 row=a.loc[(method,MODELS[r[1]],BOTH if 'fractions' in r[2] else MEANS)]
@@ -39,6 +40,7 @@ def tables(folder,out,n):
             else:
                 t=[f'{v:.4f}' for v in k.loc[(method,int(r[1])),['purity','ARI','NMI']]]
             if n==25:assert r[-len(t):]==t,(q,r,t)
+            if n!=25 and q==3 and model=='openai':r[1]='GPT-6 Astra'
             result.append(r[:-len(t)]+t)
         with (out/file).open('w',newline='') as h:csv.writer(h,lineterminator='\n').writerows(result)
     # Keep the four methods paired within each tissue region. No cell-level independence assumption.

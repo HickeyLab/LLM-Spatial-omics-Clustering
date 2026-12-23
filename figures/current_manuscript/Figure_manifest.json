@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v2",
-  "created_utc": "2026-12-23T23:23:41.852563+00:00",
+  "created_utc": "2026-12-23T23:39:48.154278+00:00",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "1–4 and S1–S12",
@@ -41,8 +41,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "2b9a037cda3b119ab1f5be9adbb4caf5125cc0c8fad2e52d94136f81d5fb77e9",
-      "bytes": 3202407,
+      "sha256": "cb51bfd5383f4a941ff9b8dab5f54699871d8233f18534776d7251ab8b9b39d0",
+      "bytes": 3184783,
       "dimensions_px": [
         3960,
         3684
@@ -105,8 +105,8 @@
       "current_figure": "S2",
       "part": null,
       "filename": "PNG/Figure_S2.png",
-      "sha256": "fc4cdc224aac17de2d3dd0b8cc5e790b9eea58e5f18c6ce4c6cc774369c8aeda",
-      "bytes": 151601,
+      "sha256": "bb803c14576e37830961ae79564921a7eafbfe2974b135b6823d3bc46595a29b",
+      "bytes": 148137,
       "dimensions_px": [
         3960,
         2162
@@ -217,8 +217,8 @@
       "current_figure": "S7",
       "part": null,
       "filename": "PNG/Figure_S7.png",
-      "sha256": "9f255cebe1ecdae3e993a11a8109bd62918eb9fd80e654b7d1c67193a0da4b42",
-      "bytes": 344956,
+      "sha256": "2f584995f7a6ec408d5c8374e589b3accbfdbd75c25339b39b598f3a8223586e",
+      "bytes": 346437,
       "dimensions_px": [
         3960,
         2880
@@ -233,8 +233,8 @@
       "current_figure": "S8",
       "part": null,
       "filename": "PNG/Figure_S8.png",
-      "sha256": "7cf85267d8df89256490f6f8c7f56e61ab081841c459eabc1a330a41281249c5",
-      "bytes": 673370,
+      "sha256": "d00deb2669db4438013957124ac1fbe4cba6810b1b1fa3b878998e7bacfbd972",
+      "bytes": 674480,
       "dimensions_px": [
         3960,
         2388
@@ -310,7 +310,7 @@
       "manuscript_width_pt": 468.54
     }
   ],
-  "captions_sha256": "00436f03e4431729be80deada41ff51efee1d21b680c89ec9b1411b95adb74fa",
+  "captions_sha256": "913e1f0f31a7cd4cf36878bb994f6b0a8e93b47058bb37010b2d210e1147334f",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",

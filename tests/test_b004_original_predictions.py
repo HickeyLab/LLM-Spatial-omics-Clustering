@@ -28,7 +28,7 @@ class OriginalPredictionsTests(unittest.TestCase):
             subprocess.run([sys.executable, ROOT / 'scripts/b004_figure_tables.py',
                             DATA / 'b004', folder], check=True)
             files = list(Path(folder).glob('*.csv'))
-            self.assertEqual(len(files), 6)
+            self.assertEqual(len(files), 8)
             for path in files:
                 self.assertEqual(read(path), read(FIG / path.name), path.name)
 

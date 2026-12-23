@@ -22,7 +22,7 @@ def metrics(a):
  return dict(agreement=100*d.sum()/rows.sum(),macro_f1=f1.mean(),weighted_f1=(f1@rows)/rows.sum())
 def save(o,name,r):
  pd.DataFrame(r).to_csv(o/(name+'.csv'),index=False)
-def load_preds():
+def load_preds(n=25):
  from collections import defaultdict
  pred=defaultdict(dict)
  for bank in ['reviewer47_deepseek_completion_20261115','astra_prompt_controls_results_20261115']:
@@ -39,6 +39,13 @@ def load_preds():
   pred[r.method,r.classifier,r.arm][r.cluster_id]=r.pred_label_code
  for r in pd.read_csv(F/'b004_astra_noise_20261120/cluster_predictions.csv',dtype={'cluster_id':str}).itertuples():
   pred['leiden',r.call_id,r.arm][r.cluster_id]=r.label_code
+ if n==25:
+  from b004_astra63 import assignments
+  # Preserve the contemporaneous baseline for the two matched Table S5 controls.
+  pred['leiden','openai','control_baseline']=pred['leiden','openai',MF]
+  for (method,arm),values in assignments().items():
+   assert set(values)==set(pred[method,'openai',arm])
+   pred[method,'openai',arm]=values
  return pred
 def run(n,o):
  o.mkdir(exist_ok=True,parents=True)
@@ -50,7 +57,7 @@ def run(n,o):
  x['y']=proj[x.truth_label_code];x=x[x.y>=0].copy();t=x[x.split=='test'].copy()
  assert (len(x),len(t))=={23:(203220,62369),25:(209587,63862)}[n]
  coarse=pd.read_csv(R/'granularity/cluster_maps.csv',dtype={'original_cluster_id':str})
- pred=load_preds();regs=[];types=[];gran=[];rows=[];labelrows=[];cov=[];regann=[];contr=[];cal=[];clusters=[]
+ pred=load_preds(n);regs=[];types=[];gran=[];rows=[];labelrows=[];cov=[];regann=[];contr=[];cal=[];clusters=[]
  save(o,'reference_counts',[dict(label=l,all_cells=int(sum(x.y==i)),test_cells=int(sum(t.y==i))) for i,l in enumerate(names)])
  for m in METHODS:
   y=x.y.to_numpy();c,cl=pd.factorize(x[m],sort=True)
@@ -98,7 +105,8 @@ def run(n,o):
      labelrows.append(dict(**desc,label=l,cells=mat[i].sum(),kept=mat[i,:n].sum(),correct=mat[i,i],recall=mat[i,i]/max(1,mat[i,:n].sum())))
   for (fam,arm),codes in by.items():
    if arm in ('method_named','neighborhood'):
-    contr.append(dict(method=m,model=fam,arm=arm,changed=int(sum(codes!=by[fam,MF]))))
+    baseline='control_baseline' if fam=='openai' and n==25 else MF
+    contr.append(dict(method=m,model=fam,arm=arm,changed=int(sum(codes!=by[fam,baseline]))))
   for model in FAMILIES:
    split=pd.read_csv(F/'reviewer47_offline_20261110/calibration_current_bank/calibration_cluster_split.csv',dtype={'cluster_id':str})
    split=split[split.method==m].set_index('cluster_id').partition

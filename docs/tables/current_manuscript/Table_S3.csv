@@ -1,8 +1,8 @@
 Clustering method,Model,Means for all 47 markers (%),Means and positive fractions for all 47 markers (%),Paired change (percentage points)
-Leiden,GPT-6 Astra,62.62,66.87,+4.25
-FlowSOM,GPT-6 Astra,47.00,48.29,+1.30
-SpatialSort,GPT-6 Astra,42.15,39.76,-2.39
-PIXIE,GPT-6 Astra,50.57,47.08,-3.48
+Leiden,GPT-6.3 Astra,69.53,69.26,-0.27
+FlowSOM,GPT-6.3 Astra,49.49,51.28,+1.80
+SpatialSort,GPT-6.3 Astra,41.43,43.51,+2.08
+PIXIE,GPT-6.3 Astra,52.38,51.44,-0.94
 Leiden,Claude Opus 5.5,56.90,62.47,+5.56
 FlowSOM,Claude Opus 5.5,49.61,48.28,-1.33
 SpatialSort,Claude Opus 5.5,41.27,41.41,+0.14

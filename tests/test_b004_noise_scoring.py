@@ -26,11 +26,11 @@ class NoiseScoringTests(unittest.TestCase):
             self.assertLessEqual(float(r['fixed']), float(r['retained']))
         best = max(scores, key=lambda r: float(r['retained']))
         self.assertEqual((best['method'], best['model'], best['retained_cells']),
-                         ('leiden', 'Astra', '58935'))
-        self.assertAlmostEqual(float(best['retained']), 66.87, places=2)
-        self.assertAlmostEqual(float(best['retained_macro_f1']), 0.4731, places=4)
+                         ('leiden', 'Astra', '56560'))
+        self.assertAlmostEqual(float(best['retained']), 69.26, places=2)
+        self.assertAlmostEqual(float(best['retained_macro_f1']), 0.5131, places=4)
         table = rows(ROOT / 'docs/tables/current_manuscript/Table_S3.csv')
-        self.assertEqual(list(table[0].values())[-3:], ['62.62', '66.87', '+4.25'])
+        self.assertEqual(list(table[0].values())[-3:], ['69.53', '69.26', '-0.27'])
         self.assertEqual(sum(float(list(r.values())[-1]) > 0 for r in table), 9)
         opus = next(r for r in scores if r['model'] == 'Opus' and r['method'] == 'leiden')
         counts = rows(FIG / 'figure_s1_confusion_counts.csv')
@@ -53,7 +53,7 @@ class NoiseScoringTests(unittest.TestCase):
             if row['method'] == 'leiden' and row['model'] == 'openai':
                 self.assertEqual(row['test'], first[row['region']]['kept'])
         self.assertAlmostEqual(sum(float(r['brier']) for r in fitted) / len(fitted),
-                               0.219, places=3)
+                               0.217, places=3)
 
     def test_sensitivity_analysis_matches_saved_scores(self):
         keys = ('method', 'model', 'arm')
@@ -65,3 +65,37 @@ class NoiseScoringTests(unittest.TestCase):
             self.assertEqual(int(row['cells']), 63862)
             for name in ('fixed', 'retained', 'retained_cells'):
                 self.assertAlmostEqual(float(row[name]), float(ref[name]))
+
+
+class Astra63Tests(unittest.TestCase):
+    def test_accepted_answers_reproduce_both_arms(self):
+        from scripts.b004_astra63 import assignments
+        import gzip
+        from collections import Counter
+        from statistics import mean
+
+        vocab = json.loads((ROOT / 'docs/hubmap25/labels.json').read_text())
+        mapping = vocab['crosswalk']
+        scores = rows(ROOT / 'docs/hubmap25/b004/annotations.csv')
+        with gzip.open(ROOT / 'data/frozen/annotation47_results_20261111/reference_cells.csv.gz', 'rt') as f:
+            cells = [r for r in csv.DictReader(f) if r['split'] == 'test' and mapping[r['truth_label']]]
+        self.assertEqual(len(cells), 63862)
+        for (method, arm), labels in assignments().items():
+            score, = [r for r in scores if (r['model'], r['method'], r['arm']) == ('openai', method, arm)]
+            kept, correct = Counter(), Counter()
+            for cell in cells:
+                label = mapping[vocab['original'][labels[cell[method]]]]
+                if label:
+                    kept[cell['File_ID']] += 1
+                    correct[cell['File_ID']] += label == mapping[cell['truth_label']]
+            self.assertEqual(sum(kept.values()), int(score['retained_cells']))
+            self.assertAlmostEqual(mean(100 * correct[f] / kept[f] for f in kept), float(score['retained']))
+        baseline, = [r for r in scores if r['arm'] == 'control_baseline']
+        self.assertEqual(int(baseline['retained_cells']), 58935)
+        self.assertAlmostEqual(float(baseline['retained']), 66.87, places=2)
+
+    def test_vote_cutoffs(self):
+        records = rows(ROOT / 'docs/hubmap25/b004/coverage.csv')
+        display = rows(FIG / 'figure_s2_coverage.csv')
+        self.assertEqual([{k: r[k] for k in records[0]} for r in display], records)
+        self.assertEqual([int(r['kept']) for r in display if r['votes'] == '4'], [9816, 9511])

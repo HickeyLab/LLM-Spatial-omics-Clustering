@@ -2,9 +2,13 @@
 
 See the [25-label replay](hubmap25.md) for the current HuBMAP results. Earlier replays retain their original vocabularies.
 
-The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_display_crosswalk.json) and [table index](supplementary_table_numbering.md) define the current manuscript figures and tables. The [B004 primary annotation bank](../data/frozen/annotation47_results_20261111/manifest.json) and [primary clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) pin the primary results and inputs. Figure S6A uses the [47-channel reference-profile manifest](../data/frozen/reference47_profiles_20261110/manifest.json), covering all 27 non-Noise reference types and all 47 stored channels. The scoring replays below run offline after dependency installation. They use saved model outputs and frozen clustering assignments. Optional recalibration fits use the frozen development data. Use the [environment guide](environments.md) to select the right dependency file.
+The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_display_crosswalk.json) and [table index](supplementary_table_numbering.md) define the current manuscript figures and tables. The [B004 primary annotation bank](../data/frozen/annotation47_results_20261111/manifest.json) and [primary clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) preserve the November results and inputs. Figure S6A uses the [47-channel reference-profile manifest](../data/frozen/reference47_profiles_20261110/manifest.json), covering all 27 non-Noise reference types and all 47 stored channels. The scoring replays below run offline after dependency installation. They use saved model outputs and frozen clustering assignments. Optional recalibration fits use the frozen development data. Use the [environment guide](environments.md) to select the right dependency file.
 
 ## Current scoring replay
+
+Use the [25-label replay](hubmap25.md) for the current manuscript. The [GPT-6.3 Astra answers](hubmap25/b004/astra63) replace the 32 all-marker Astra requests in the primary B004 comparison. The replay also refits the calibration models for Figure S2. The controls in Table S5 preserve their matched GPT-6 Astra baseline.
+
+## November scoring replay
 
 Use Python 3.12 with `requirements-publication-figures.txt`. The scoring replay itself uses NumPy and pandas. Copy the frozen inputs to an ignored output directory so immutable source files remain intact:
 
@@ -16,7 +20,7 @@ python3.12 scripts/revision/score_annotation47_completed.py --replay --output ou
 
 Use a fresh output directory for each replay. The canonical accepted bank contains 128 logical request items and 9,024 cluster labels across 32 method/model/arm sets. Exact `(File_ID, ID)` joins retain all 220,082 cells. Primary scores use the 28 labels including Noise and weight the two fixed test regions equally. Fixed-vocabulary macro-F1 assigns zero to absent classes within each region before averaging. Missing or invalid predictions remain in the planned denominator; all final sets were delivered completely. The replay reconstructs cell predictions, regional/pooled metrics, paired contrasts, per-type values, confusion matrices, cluster-bound decompositions and four-method model-consensus CD8+ T profiles.
 
-[The verification record](../data/frozen/annotation47_results_20261111/verification.json) documents source and join checks. [Current execution metadata](revision/reviewer47_execution_summary_20261111.json) records the actual transports, output ceilings, seeds and amendments, separate from the unchanged disabled preparation. A single accepted output does not imply a single physical generation. Invalid attempts, recoveries, usage and uncertain charge holds remain in the pinned source receipts.
+[The verification record](../data/frozen/annotation47_results_20261111/verification.json) documents source and join checks. [November execution metadata](revision/reviewer47_execution_summary_20261111.json) records the actual transports, output ceilings, seeds and amendments, separate from the unchanged disabled preparation. A single accepted output does not imply a single physical generation. Invalid attempts, recoveries, usage and uncertain charge holds remain in the pinned source receipts.
 
 ## Reviewer controls and recalibration replay
 
@@ -44,7 +48,7 @@ The [current table index](supplementary_table_numbering.md) lists the retained t
 
 The [saved manuscript artwork](../figures/current_manuscript/PNG) uses the current figure numbers. The [figure map](figure_map.md) links current figures to the [stable renderer identifiers and source files](../notebooks/final_figures/README.md). For Figure 4, the [renderer instructions](../figures/current_manuscript/Figure_4_benchmark.md#rendering-the-artwork) describe how to assemble retained artwork and draw the heatmap from released benchmark scores.
 
-To reproduce the archived B004 prompt and marker-representation controls underlying current Figures S2 and S8, use a fresh output directory:
+To reproduce the archived B004 prompt and marker-representation controls that preceded the current Figures S2 and S8, use a fresh output directory:
 
 ```bash
 python3.12 scripts/render_reviewer47_figures.py --output outputs/reviewer47_completed_figures

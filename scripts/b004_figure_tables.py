@@ -1,4 +1,4 @@
-"""Generate Figure 3 and S7 tables from the B004 annotation replay."""
+"""Generate tables for Figures 3, S2, S7 and S8 from the B004 annotation replay."""
 
 import argparse
 import csv
@@ -6,7 +6,7 @@ from pathlib import Path
 from statistics import mean
 
 FAMILY = {"openai": "Astra", "anthropic": "Opus", "google": "Argon", "deepseek": "DeepSeek"}
-FULL = {"Astra": "GPT-6 Astra", "Opus": "Claude Opus 5.5", "Argon": "Gemini 4 Argon",
+FULL = {"Astra": "GPT-6.3 Astra", "Opus": "Claude Opus 5.5", "Argon": "Gemini 4 Argon",
         "DeepSeek": "DeepSeek V4.1 Flash 1017"}
 METHOD = {"leiden": "Leiden", "flowsom": "FlowSOM", "spatialsort": "SpatialSort", "pixie_tiff": "PIXIE"}
 ARM = "all_means_fractions"
@@ -61,12 +61,22 @@ def generate(source, out):
     save(out / "figure_3d_leiden_recall.csv",
          [dict(label=k, **dict(sorted(matrix[k].items()))) for k in ordered])
 
+    coverage = read(source / "coverage.csv")
+    regions = {"768b7adb649959b6a4e354867595032d": "Transverse colon",
+               "8da8f27977d946b8c912d42c8827b55c": "Mid-jejunum"}
+    assert len(coverage) == 8
+    save(out / "figure_s2_coverage.csv", [dict(r, region=regions[r["field"]]) for r in coverage])
+    marker = [r for r in records if r["model"] in FAMILY and
+              r["arm"] in ("selected_names", "selected_means", "all_means", ARM)]
+    assert len(marker) == 64
+    save(out / "figure_s8_retained_scores.csv", marker)
+
     components = []
     for i, row in enumerate(sorted(scores, key=lambda r: -float(r["fixed"])), 1):
         agreement, bound = float(row["fixed"]), float(row["bound"])
         assert 0 <= agreement <= bound <= 100
         components.append(dict(display_rank=i, method=row["clustering_method"], model=FULL[row["model"]],
-                               prediction_source="Archived prediction", reference_agreement_pct=agreement,
+                               prediction_source="GPT-6.3 Astra rerun" if row["model"] == "Astra" else "Archived prediction", reference_agreement_pct=agreement,
                                cluster_majority_upper_bound_pct=bound, gap_to_upper_bound_pct=bound-agreement,
                                minimum_disagreement_pct=100-bound))
     save(out / "figure_s7_agreement_components.csv", components)

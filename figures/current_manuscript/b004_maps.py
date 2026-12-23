@@ -3,6 +3,7 @@
 import csv
 import gzip
 import json
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -16,7 +17,12 @@ UM_PER_PIXEL = 0.37744
 
 
 def maps(art, cells, scores):
-    crosswalk = json.loads((ROOT / "docs/hubmap25/labels.json").read_text())["crosswalk"]
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from b004_astra63 import assignments
+
+    vocab = json.loads((ROOT / "docs/hubmap25/labels.json").read_text())
+    crosswalk = vocab["crosswalk"]
+    astra = assignments()["leiden", "all_means_fractions"]
     with gzip.open(SOURCE / "reference_cells.csv.gz", "rt") as stream:
         points = [r for r in csv.DictReader(stream)
                   if r["File_ID"] == FIELD and r["truth_label"] != "Noise"]
@@ -30,6 +36,9 @@ def maps(art, cells, scores):
     for family, model in zip(FAMILIES, ["Argon", "Opus", "Astra", "DeepSeek"], strict=True):
         labels = {r["cluster_id"]: crosswalk[r["pred_label"]] for r in calls
                   if r["model_family"] == family}
+        if family == "openai":
+            assert labels.keys() == astra.keys()
+            labels = {key: crosswalk[vocab["original"][value]] for key, value in astra.items()}
         assert len(labels) == 300
         predicted = [labels[r["leiden"]] for r in points]
         # Check each plotted subset against the independently scored field.
