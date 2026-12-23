@@ -40,7 +40,16 @@ def save(fig, path):
     fig.savefig(path, dpi=440, facecolor="white")
 
 
-def heatmap(fig, rect, table, limit, title, fmt, minimum=0, gap=.018):
+def cell_text(value, fmt):
+    """Suppress either sign only when the displayed magnitude rounds to zero."""
+    text = format(value, fmt)
+    if float(text) == 0:
+        return text.lstrip("+-")
+    return text.replace("-", "−")
+
+
+def heatmap(fig, rect, table, limit, title, fmt, minimum=0, gap=.018, *,
+            size=7, show_rows=True, column_pad=3, bar_pad=2, label_pad=2):
     x, y, width, height = rect
     ax = axes(fig, *rect)
     values = table.to_numpy(float)
@@ -49,18 +58,19 @@ def heatmap(fig, rect, table, limit, title, fmt, minimum=0, gap=.018):
     image = ax.imshow(values, aspect="auto", vmin=minimum, vmax=limit, cmap=PALETTE)
     ax.set_xticks(range(len(table.columns)), table.columns)
     ax.xaxis.tick_top()
-    ax.set_yticks(range(len(table)), table.index)
-    ax.tick_params(length=0, labelsize=7, pad=3)
+    ax.set_yticks(range(len(table)), table.index if show_rows else [""] * len(table))
+    ax.tick_params(length=0, labelsize=size, pad=3)
+    ax.tick_params(axis="x", pad=column_pad)
     ax.set_xticks(np.arange(len(table.columns) + 1) - .5, minor=True)
     ax.set_yticks(np.arange(len(table) + 1) - .5, minor=True)
     ax.tick_params(which="minor", length=0)
     ax.grid(which="minor", color="white", lw=1.05)
     ax.set_frame_on(False)
     for (row, col), value in np.ndenumerate(values):
-        text = format(value, fmt).replace("-", "−")
-        ax.text(col, row, text, fontsize=7, ha="center", va="center")
+        text = cell_text(value, fmt)
+        ax.text(col, row, text, fontsize=size, ha="center", va="center")
     if title:
         bar = axes(fig, x, y + height + gap, width, min(.011, height * .086))
         fig.colorbar(image, cax=bar, orientation="horizontal").outline.set_visible(False)
-        bar.tick_params(labelsize=7)
-        bar.set_xlabel(title, fontsize=7)
+        bar.tick_params(labelsize=size, pad=bar_pad)
+        bar.set_xlabel(title, fontsize=size, labelpad=label_pad)
