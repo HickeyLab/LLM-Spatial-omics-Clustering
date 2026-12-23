@@ -64,3 +64,9 @@ python figures/current_manuscript/render_figure_s8_retained_scores.py --output o
 ```
 
 [S1](../figures/current_manuscript/render_figure_s1.py) pools 63,862 eligible B004 test cells. Predictions of Noise appear in the last column. [S5](../figures/current_manuscript/render_figure_s5.py) redraws panels B and C from paired regional and cell-type summaries. Panel A reports matching rates independent of the label vocabulary. [S8](../figures/current_manuscript/render_figure_s8_retained_scores.py) shows agreement for all eligible cells and for retained cells in each of the 64 original conditions. Agreement averages the two regions equally. The percentage retained is 100 × the number of cells left after excluding predictions of Noise divided by 63,862.
+
+## Figure S9 and rounded heatmap labels
+
+Run `python figures/current_manuscript/render_figure_s9.py --output outputs/Figure_S9.png` in the same plotting environment. The [S9 renderer](../figures/current_manuscript/render_figure_s9.py) checks both differences in the [64 regional records](hubmap25/Figure_S9.csv) and averages the eight donors equally for each location.
+
+The [shared formatter](../figures/current_manuscript/hubmap_plot.py) displays rounded zeros without a sign. S5C uses two decimal places and S9 uses one. The color scales and averages use the original values.
