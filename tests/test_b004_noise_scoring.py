@@ -24,17 +24,25 @@ class NoiseScoringTests(unittest.TestCase):
             self.assertEqual(int(r['cells']), 63862)
             self.assertEqual(int(r['retained_cells']) + int(r['excluded_cells']), 63862)
             self.assertLessEqual(float(r['fixed']), float(r['retained']))
+        best = max(scores, key=lambda r: float(r['retained']))
+        self.assertEqual((best['method'], best['model'], best['retained_cells']),
+                         ('leiden', 'Astra', '58935'))
+        self.assertAlmostEqual(float(best['retained']), 66.87, places=2)
+        self.assertAlmostEqual(float(best['retained_macro_f1']), 0.4731, places=4)
+        table = rows(ROOT / 'docs/tables/current_manuscript/Table_S3.csv')
+        self.assertEqual(list(table[0].values())[-3:], ['62.62', '66.87', '+4.25'])
+        self.assertEqual(sum(float(list(r.values())[-1]) > 0 for r in table), 9)
         opus = next(r for r in scores if r['model'] == 'Opus' and r['method'] == 'leiden')
         counts = rows(FIG / 'figure_s1_confusion_counts.csv')
         self.assertEqual(sum(int(r['Noise']) for r in counts), int(opus['excluded_cells']))
 
-    def test_primary_recall_includes_predictions_of_noise(self):
+    def test_primary_recall_excludes_predictions_of_noise(self):
         recall = {r['label']: r for r in rows(FIG / 'figure_3d_leiden_recall.csv')}
         counts = rows(FIG / 'figure_3d_retained_recall.csv')
         self.assertEqual(len(counts), 100)
         for r in counts:
             self.assertAlmostEqual(float(recall[r['label']][r['model']]),
-                                   100 * int(r['correct']) / int(r['cells']))
+                                   100 * int(r['correct']) / int(r['kept']))
 
     def test_sensitivity_analysis_matches_saved_scores(self):
         keys = ('method', 'model', 'arm')

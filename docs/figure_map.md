@@ -10,7 +10,7 @@ The [Figure 4B benchmark record](../figures/current_manuscript/Figure_4_benchmar
 
 The [Noise sensitivity counts](../figures/current_manuscript/figure_s12_agreement_changes.csv) cover four archived Astra calls. The filename predates figure renumbering. The current [Figure S12](hubmap25/consistency.csv) compares the three new annotation runs.
 
-Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on Morph FP8. The rerun used the original prompts and model settings for 1,128 clusters across four methods. Figures 3B–C and S7 give the two original B004 test fields equal weight. Figure 3C displays fixed-25-label macro-F1 with a 0–0.80 color scale. Figure 3B–D include all 63,862 cells with eligible reference labels. Predictions of Noise count as disagreements. Figure 3D divides correct predictions by all eligible cells of each reference type pooled across both fields. Figure 3E shows the predictions in B004-A-404. [Figure 3B–C scores](../figures/current_manuscript/figure_3_retained_scores.csv) · [Figure 3D recall](../figures/current_manuscript/figure_3d_leiden_recall.csv) · [Recall counts and sensitivity analysis](../figures/current_manuscript/figure_3d_retained_recall.csv) · [Figure S7 components](../figures/current_manuscript/figure_s7_agreement_components.csv)
+Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on Morph FP8. The rerun used the original prompts and model settings for 1,128 clusters across four methods. Figures 3B–C and S7 give the two original B004 test fields equal weight. Figure 3C displays fixed-25-label macro-F1 with a 0–0.80 color scale. Figure 3B–D exclude cells labeled Noise in the reference and predictions of Noise. Panels B and C use the `retained` and `retained_macro_f1` columns. For each cell type, panel D divides correct predictions by the number of retained cells pooled across both regions. Figure S7 includes all 63,862 eligible cells as a sensitivity analysis. Figure 3E shows the predictions in B004-A-404. [Figure 3B–C scores](../figures/current_manuscript/figure_3_retained_scores.csv) · [Figure 3D recall](../figures/current_manuscript/figure_3d_leiden_recall.csv) · [Recall counts](../figures/current_manuscript/figure_3d_retained_recall.csv) · [Figure S7 components](../figures/current_manuscript/figure_s7_agreement_components.csv)
 
 | Manuscript figure | Panels | Current artwork | Reproduction and inputs |
 | --- | --- | --- | --- |
@@ -32,16 +32,6 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 | S12. Reference agreement across three independent Astra annotation runs at K=300 | Unlettered | [PNG](../figures/current_manuscript/PNG/Figure_S12.png) | [Scoring and inputs](hubmap25.md) |
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.
-
-## Figure 3 scores
-
-Use the source PNG from commit `257f3b3` for the unchanged workflow and tissue maps. The [renderer](../figures/current_manuscript/render_figure_3.py) plots the `fixed` and `macro_f1` columns for B–C. It calculates D from `correct / cells` for each reference label. The `retained` scores and `kept` counts record the sensitivity analysis after excluding predictions of Noise.
-
-```sh
-mkdir -p outputs
-git show 257f3b33397791d443a005b5c6bab72b4e9dd3ec:figures/current_manuscript/PNG/Figure_3.png > outputs/Figure_3_source.png
-python figures/current_manuscript/render_figure_3.py --source outputs/Figure_3_source.png --output outputs/Figure_3.png --recall outputs/figure_3d_leiden_recall.csv
-```
 
 ## Figure 3A and S6A labels
 
@@ -65,7 +55,7 @@ The following links use current figure numbers. The notebooks retain their origi
 
 ## Rendering S1, S5 and S8
 
-Run these commands from the repository root with Python 3.12, NumPy, pandas and Matplotlib. The plots use DejaVu Sans. Figure 3 also requires Pillow.
+Run these commands from the repository root with Python 3.12, NumPy, pandas and Matplotlib. The plots use DejaVu Sans.
 
 ```sh
 python figures/current_manuscript/render_figure_s1.py --output outputs/Figure_S1.png

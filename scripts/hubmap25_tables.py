@@ -9,6 +9,9 @@ MODELS={'GPT-6 Astra':'openai','Claude Opus 5.5':'anthropic','DeepSeek V4.1 Flas
 MEANS='all_means'
 BOTH='all_means_fractions'
 def tables(folder,out,n):
+    # Only the 25-label crosswalk excludes Noise alone.
+    score='retained' if n==25 else 'fixed'
+    f1='retained_macro_f1' if n==25 else 'macro_f1'
     base=ROOT/'docs/tables/current_manuscript'
     d=folder/str(n)
     a=pd.read_csv(d/'annotations.csv').set_index(['method','model','arm'])
@@ -23,16 +26,16 @@ def tables(folder,out,n):
             method=METHODS[r[0].split('–')[0]]
             if q==3:
                 model=MODELS[r[1]]
-                u,v=[a.loc[(method,model,arm),'fixed'] for arm in (MEANS,BOTH)]
+                u,v=[a.loc[(method,model,arm),score] for arm in (MEANS,BOTH)]
                 t=[f'{u:.2f}',f'{v:.2f}',f'{v-u:+.2f}']
             elif q==5:
                 model='openai' if 'Astra' in r[0] else 'anthropic'
                 arm='method_named' if r[1]=='Method name' else 'neighborhood'
-                u,v=[a.loc[(method,model,x),'fixed'] for x in (BOTH,arm)]
+                u,v=[a.loc[(method,model,x),score] for x in (BOTH,arm)]
                 t=[f'{u:.2f}',f'{v:.2f}',f'{v-u:+.2f}',str(c.loc[(method,model,arm),'changed'])]
             elif q==6:
                 row=a.loc[(method,MODELS[r[1]],BOTH if 'fractions' in r[2] else MEANS)]
-                t=[f'{row.fixed:.2f}',f'{row.macro_f1:.4f}']
+                t=[f"{row[score]:.2f}",f"{row[f1]:.4f}"]
             else:
                 t=[f'{v:.4f}' for v in k.loc[(method,int(r[1])),['purity','ARI','NMI']]]
             if n==25:assert r[-len(t):]==t,(q,r,t)
@@ -40,7 +43,7 @@ def tables(folder,out,n):
         with (out/file).open('w',newline='') as h:csv.writer(h,lineterminator='\n').writerows(result)
     # Keep the four methods paired within each tissue region. No cell-level independence assumption.
     y=pd.read_csv(d/'annotation_fields.csv')
-    x=y[y.model=='anthropic'].pivot(index='field',columns=['arm','method'],values='fixed')
+    x=y[y.model=='anthropic'].pivot(index='field',columns=['arm','method'],values=score)
     delta=x.method_named-x[BOTH]
     assert delta.shape==(2,4) and not delta.isna().any().any()
     pooled=delta.mean(axis=1).to_numpy()
