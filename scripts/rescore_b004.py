@@ -96,7 +96,7 @@ def run(n,o):
    if arm==MF and fam in FAMILIES+['deepseek_dec02']:
     mat=confusion(truth,p,n)
     if m=='leiden' and fam=='anthropic':
-     pd.DataFrame(mat,index=names,columns=names+['Outside vocabulary']).to_csv(o/'opus_confusion.csv')
+     pd.DataFrame(mat,index=names,columns=names+['Noise']).to_csv(o/'opus_confusion.csv')
     for i,l in enumerate(names):
      labelrows.append(dict(**desc,label=l,cells=mat[i].sum(),kept=mat[i,:n].sum(),correct=mat[i,i],recall=mat[i,i]/max(1,mat[i,:n].sum())))
   for (fam,arm),codes in by.items():

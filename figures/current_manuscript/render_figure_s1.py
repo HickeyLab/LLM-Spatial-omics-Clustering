@@ -12,7 +12,7 @@ from hubmap_plot import ELIGIBLE, HERE, LABELS, axes, canvas, panel, save
 def read_counts(path):
     counts = pd.read_csv(path, index_col=0)
     if (set(counts.index) != LABELS or not counts.index.is_unique
-            or list(counts.columns) != [*counts.index, "Outside vocabulary"]):
+            or list(counts.columns) != [*counts.index, "Noise"]):
         raise ValueError("Expected all 25 reference labels and an extra prediction column for Noise")
     values = counts.to_numpy(float)
     if (not np.isfinite(values).all() or (values < 0).any()
