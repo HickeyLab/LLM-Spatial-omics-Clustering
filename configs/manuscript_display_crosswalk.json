@@ -86,13 +86,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "5bc874fa50d2523a31423de63b60f0e3bd6aa9a7d2954cc49082d2405237bce6",
+          "sha256": "9d1e15978d2d01964792c856b642b48990b78510d899479845a109f835d6a91b",
           "part": "A–B",
           "alt_text": "CODEX-to-Leiden–GPT-6.3 Astra workflow and a reference-agreement heatmap for eight HuBMAP donors and 23 external cohorts. The B004 development row shows six supervised scores from B005 training fields. The seven-donor averages exclude that row. The Barrett’s esophagus and tonsil supervised scores use the released marker values."
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "acea931443f8c05cec0ae9750cb9dd7d91319747eee5cd6f2b4bf5539993c217",
+          "sha256": "b963751c7d0b1a7add9b6194bac024aa4aa8177b6baba26f4a533a330c2abb9e",
           "part": "C",
           "alt_text": "Reference and Leiden–Astra maps of 45,970 cells in the B006 duodenum. Astra matched 28,990 reference labels (63.06%), close to the median across 64 regions (63.08%)."
         }
@@ -100,9 +100,10 @@
       "caption": "Figure 4. Leiden–Astra reference agreement across HuBMAP donors and external cohorts. (A) CODEX workflow from cell-level feature extraction through Leiden clustering, cluster annotation by Astra, and cell-type mapping. The HuBMAP runs used means for all 47 markers. The OpenAI logo is a trademark of OpenAI. (B) Agreement for Leiden–Astra and six supervised classifiers across eight HuBMAP donors and 23 external cohorts. Astra assigned one label per Leiden cluster at maximum reasoning using marker representations and the label list specified in each request. HuBMAP scores use reference labels mapped to the 25-label vocabulary and 300 Leiden clusters per donor, with equal region weights within each donor (2,103,663 evaluated HuBMAP cells across 64 regions). The supervised comparison for B004 uses four labeled B005 training regions. For the seven additional donors, the classifiers trained on four labeled B004 regions. The seven-donor averages exclude B004. The external block covers 961,353 evaluated cells and uses the cohort-specific protocols in Table S8. Mean Astra agreement across equally weighted external cohorts was 70.67%. For Barrett’s esophagus and tonsil, classifiers used the released marker values and the other specimen as the labeled reference. We scored all cells. Classifiers could predict the nine shared labels and Astra could predict all 12 labels in Barrett’s esophagus and all 10 in tonsil. A sensitivity analysis restricted all methods to the nine shared labels (Table S8). The cluster-majority upper bound gives the highest reference agreement with one reference label per Leiden cluster under the benchmark’s scoring weights. Within each row, the scores and bound use the same cells, reference labels and scoring weights. (C) The maps show the same 45,970 cells in a duodenal region from B006. Predictions come from the 300 Leiden clusters used for B006 in panel B. The maps use common centroid coordinates and colors for the 25-label vocabulary. Astra matched the reference for 28,990 cells (63.06%). Of the two regions equally close to the median reference agreement across 64 regions (63.08%), we selected the one with lower agreement. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "03d3ac5124ed0f99afd98d27438d43eea6127137724c92a153a35a9a2576c26c"
+        "sha256": "f38e7e08ed73d3099f75b0334689b529c8d5cd8bac2b7480f5d59b6ee566a3f0"
       },
-      "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv"
+      "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv",
+      "renderer": "figures/current_manuscript/render_print_figures.py"
     },
     "S1": {
       "source_figure_id": "S6",
@@ -113,7 +114,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "4e8a8ffd35f86d864a5caa73c02b9e8eacbf1ef5d0214ac1fa4e61fa8cdfa366",
+          "sha256": "4aa5bb71c111245af157aa19dab8f2f7fb5acae35ff3d21823506b723b6ca6c2",
           "part": null
         }
       ],
@@ -122,7 +123,8 @@
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
       "source_data": "figures/current_manuscript/figure_s1_source_data.md",
       "renderer": "figures/current_manuscript/render_figure_s1.py",
-      "earlier_renderer": "figures/current_manuscript/render_figure_s1_other_predictions.py"
+      "earlier_renderer": "figures/current_manuscript/render_figure_s1_other_predictions.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S2": {
       "source_figure_id": "S9",
@@ -130,7 +132,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S2.png",
-          "sha256": "c590c3ab99b937a3cf8e91e654a7facf058d898781f23fa7dda91e19a120226e",
+          "sha256": "fc4cdc224aac17de2d3dd0b8cc5e790b9eea58e5f18c6ce4c6cc774369c8aeda",
           "part": null,
           "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 71.58% in transverse colon and 78.25% in mid-jejunum."
         }
@@ -140,7 +142,9 @@
       "source_data": "figures/current_manuscript/figure_s2_coverage.csv",
       "earlier_renderer": "scripts/render_reviewer47_figures.py",
       "earlier_replay": "scripts/replay_completed_reviewer47.py",
-      "earlier_scored_inputs": "configs/reviewer47_completed_publication_20261115.json"
+      "earlier_scored_inputs": "configs/reviewer47_completed_publication_20261115.json",
+      "renderer": "figures/current_manuscript/render_print_figures.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S3": {
       "source_figure_id": "S1",
@@ -152,12 +156,14 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S3.png",
-          "sha256": "ee3d46f4282222a8ef56ac76e280afec8bdda121e9c7944af0ae8b90bccc8ad3",
+          "sha256": "b1e015841084e01edca0775e6bfd5c25345d8e8d8e050435f3455c13971f60e9",
           "part": null
         }
       ],
       "caption": "Figure S3. Cluster-quality metrics before and after spillover compensation. (A–C) Silhouette scores, Davies–Bouldin indices, and Calinski–Harabasz indices, respectively, calculated in principal component analysis (PCA) space for CellSAM, Mesmer, InstanSeg, CellposeCyto3, CellposeSAM, and MicroSAM segmentations. Gray and blue diamonds show the regional means before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation. Points represent imaged tissue regions (n = 8), with lines connecting measurements from the same region. Higher silhouette and Calinski–Harabasz values indicate better cluster separation, whereas lower Davies–Bouldin values indicate better separation. Metrics were calculated from the stored PCA representations and are descriptive. We evaluated compensation effects among segmented objects matched before and after compensation separately and compared cell-matching rules for the Leiden workflow (Figure S5).",
-      "native_notebook": "notebooks/final_figures/figure_s01_clustering_metrics.ipynb"
+      "native_notebook": "notebooks/final_figures/figure_s01_clustering_metrics.ipynb",
+      "renderer": "figures/current_manuscript/render_print_figures.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S4": {
       "source_figure_id": "S2",
@@ -168,12 +174,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "e82af643444d5fe7add46a007dc2696ad2a28e39c6b630addeef58e921bb5775",
+          "sha256": "f8127ab955ceac46115b62e949cc74747ed566de4e1a79b152fe4d912eb204d5",
           "part": null
         }
       ],
       "caption": "Figure S4. Spatial changes in dendritic-cell and CD8+ T-cell assignments after compensation. Cell-type maps from B004-A-004 compare Human BioMolecular Atlas Program (HuBMAP) reference labels with cluster-derived assignments before and after REinforcement Dynamic Spillover EliminAtion (REDSEA) compensation for Mesmer, CellposeSAM, and CellposeCyto3. (A) Dendritic cells. (B) CD8+ T cells. Dark blue marks the eligible focal cell type. Segmented objects use reference-majority labels calculated separately for each condition from directed matches within 15 source-coordinate units whose reference labels map to the 25-label vocabulary. Light gray shows the other cells, including unmatched and ineligible segmented objects. The large maps show the same crop at a common scale. Boxes on the HuBMAP reference maps of the full tissue region indicate the cropped area. The scale bar represents 2,000 source-coordinate units.",
-      "native_notebook": "notebooks/final_figures/figure_s02_spatial_celltypes.ipynb"
+      "native_notebook": "notebooks/final_figures/figure_s02_spatial_celltypes.ipynb",
+      "renderer": "figures/current_manuscript/render_print_figures.py"
     },
     "S5": {
       "source_figure_id": "S3",
@@ -185,23 +192,24 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_A.png",
-          "sha256": "bd7af438ea889551c933694012d298d837cfa620586fa7e0fc1996671f19f497",
+          "sha256": "4e90c5ab78b93cf252a563fe24a1cd50f0e2d67e516e95b17a1930a55acefc78",
           "part": "A"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_B.png",
-          "sha256": "ad310aff761c18d200170cb71b6349242bc08856e6e34fbbf54b8ded8e0a2dba",
+          "sha256": "fb49fa3df152e2d0380ca326cf46637cd1b40faba068422513dc6646325b60c1",
           "part": "B"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_C.png",
-          "sha256": "5c4ca7c377c802095d66e392a3c7432c14833d511d1d7878ac1ebdc586dd9f78",
+          "sha256": "50c7893e0602876322ee09c9e42a0e7298ce067f75bd71b4bbb2b529abe2e7e7",
           "part": "C"
         }
       ],
       "caption": "Figure S5. Comparison of cell-matching rules and compensation effects among segmented objects matched before and after compensation. Results cover six segmentation methods. (A) Percentage retained under directed matching at maximum distances of 5, 10, and 15 source-coordinate units and mutual matching at 10 units. Points represent regions, and diamonds show regional means. (B) Within-region mean cell-type F1 changes for Leiden clusters. Points represent regions, diamonds show means, and bars show descriptive 95% paired-region bootstrap intervals. (C) Mean F1 change for each class across contributing regions. Scores are rounded to two decimals. For five of the six segmentation methods, fewer than eight regions contributed to the mean F1 change for CD57+ Enterocytes. Panels B and C use segmented objects matched before and after compensation within 10 source-coordinate units. Paired objects have the same regional CellID, coordinates, and stored reference ID and label, and the reference label maps to the 25-label vocabulary (Section 2.2 and Table S1). Reference-majority labels were assigned separately for each condition using the pooled matched objects included in the evaluation. Changes are after minus before compensation, in F1 units. Distances use each input dataset's coordinates, without a verified common conversion to pixels. Regions are subsamples of B004 and do not establish transfer across donors. F1 is the harmonic mean of precision and recall. Δ means after minus before compensation. CellID is the source cell identifier.",
       "native_notebook": "notebooks/final_figures/figure_s03_matching_and_compensation.ipynb",
-      "renderer": "figures/current_manuscript/render_figure_s5.py"
+      "renderer": "figures/current_manuscript/render_figure_s5.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S6": {
       "source_figure_id": "S4",
@@ -213,12 +221,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "4845facf3bd05f3bf1d7f758aae4de00d438b531fc4665f2ed3aa1ee05a7ae7a",
+          "sha256": "62ce95b0a1a5baf21ad60c362118f8d5f6ee547ac1cc4055eba9352a0221b3db",
           "part": null
         }
       ],
       "caption": "Figure S6. Reference cell types and clustering performance. (A) The x-axis lists all 47 protein markers. Rows show the 25 reference cell types across 209,587 evaluated B004 cells. Dot color shows the mean stored value, normalized per marker for display. Dot size shows the percentage of cells with a stored value above zero. (B) Cell counts by reference label in the 25-label vocabulary for the 50 largest clusters per method, ordered by eligible cell count. Cell-type colors in panels B–C follow Figure 3E. (C) Regional adjusted Rand index (ARI) and adjusted mutual information (AMI) scores, cluster-level Shannon diversity and purity, and cell-type F1 and recall after assigning one global reference-majority label per cluster. Points represent regions, clusters, or cell types according to the metric. In panel C, colors identify the cell type for F1 and recall and the cluster’s reference-majority label for Shannon diversity and purity. ARI and AMI use neutral points.",
-      "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb"
+      "native_notebook": "notebooks/final_figures/figure_s04_reference_and_clustering_diagnostics.ipynb",
+      "renderer": "figures/current_manuscript/render_print_figures.py"
     },
     "S7": {
       "source_figure_id": "S7",
@@ -226,7 +235,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "6fab447fc63bc1ba28be7c1023442a814060f664abdceb9e6e99ab3589d6c7a0",
+          "sha256": "9f255cebe1ecdae3e993a11a8109bd62918eb9fd80e654b7d1c67193a0da4b42",
           "part": null
         }
       ],
@@ -235,7 +244,8 @@
       "scored_inputs": "data/frozen/annotation47_results_20261111/manifest.json",
       "agreement_components": "figures/current_manuscript/figure_s7_agreement_components.csv",
       "renderer": "figures/current_manuscript/render_print_figures.py",
-      "table_builder": "scripts/b004_figure_tables.py"
+      "table_builder": "scripts/b004_figure_tables.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S8": {
       "source_figure_id": "S8",
@@ -269,7 +279,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S9.png",
-          "sha256": "47ceb81440803a5e719672b815205f9c3be440b2e34d8d7582d6638de4842323",
+          "sha256": "06a0949ad8c88e264ccbb7ba8754e4a47180336b120901e61740b2e6e1babb3d",
           "part": null
         }
       ],
@@ -278,7 +288,9 @@
         "title_weight": "bold",
         "panel_description_weight": "regular",
         "model_descriptor_weight": "regular"
-      }
+      },
+      "renderer": "figures/current_manuscript/render_figure_s9.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S10": {
       "source_figure_id": null,
@@ -289,13 +301,14 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "19a0f96416fb280b781327b566d029596166f9c46d6e7b0527f3585c3970a0ad",
+          "sha256": "fa23a6699282f004af945e741268688046ce5a813ae86e9f43499141b1652224",
           "part": null
         }
       ],
       "caption": "Figure S10. CODEX tissue sections and spatial maps of reference labels. (A) Cell-centroid maps of 64 intestinal regions from eight HuBMAP donors. Rows show the anatomical locations of the eight tissue regions, and columns show donors. Colors show the reference labels in the 25-label vocabulary for 2,103,663 cells. The remaining 54,492 cells appear in faint gray. Scale bar, 0.75 mm. (B) CODEX fluorescence and reference-label maps of the same 604-µm-square crops from B004-A-404 (mid-jejunum) and B004-A-104 (transverse colon). Fluorescence shows Hoechst1 (blue), cytokeratin (teal), and collagen IV (orange), with matched intensity scaling for each channel across both crops. Scale bars, 200 µm.",
       "earlier_renderer": "figures/current_manuscript/map_style/render_vocabulary_labels.py",
-      "renderer": "figures/current_manuscript/render_figure_s10_legend.py"
+      "renderer": "figures/current_manuscript/render_print_figures.py",
+      "earlier_legend_renderer": "figures/current_manuscript/render_figure_s10_legend.py"
     },
     "S11": {
       "source_figure_id": null,
@@ -306,7 +319,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "69ba66c96d345913148e1032966308db76ee3b24a1ddb5f27363da5dcd852564",
+          "sha256": "60ead26f1f12a8294599df3dd3ea4a3d20d75e0f64119787a64b1464b46d36c8",
           "part": null,
           "alt_text": "The equal-donor mean and eight donor plots show reference agreement across cluster counts for B004, B005, B006, B008, B009, B010, B011, and B012. Two lower plots show macro-F1 and rare-label recall."
         }
@@ -316,7 +329,9 @@
         "title_weight": "bold",
         "panel_description_weight": "regular",
         "model_descriptor_weight": "regular"
-      }
+      },
+      "renderer": "figures/current_manuscript/render_print_figures.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     },
     "S12": {
       "source_figure_id": null,
@@ -324,7 +339,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "6030155d1d627522f7fa253ee24b73909aa3bdc9e6939a4d65eb296b69a8ea9f",
+          "sha256": "dc73634591006d0f91bbfe455e22d17351ef1df6c853be702130c3cceab26f07",
           "part": null,
           "alt_text": "Reference agreement for three annotation runs across eight HuBMAP donors. The plotted markers identify the three runs, and the adjacent columns give each donor’s percentage scores."
         }
@@ -333,7 +348,9 @@
       "caption_format": {
         "title_weight": "bold",
         "model_descriptor_weight": "regular"
-      }
+      },
+      "renderer": "figures/current_manuscript/render_print_figures.py",
+      "chart_source": "figures/current_manuscript/supplement_charts.py"
     }
   },
   "display_revision_date": "2026-12-19"

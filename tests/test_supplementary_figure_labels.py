@@ -14,7 +14,8 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
         directory = ROOT / "figures/current_manuscript"
         manifest = json.loads((directory / "Figure_manifest.json").read_text())
         self.assertEqual(manifest["typography"], {
-            "family": "Arial", "regular_pt": 5, "bold_panel_letter_pt": 8,
+            "family": "Arial", "regular_pt": 6, "bold_panel_letter_pt": 8,
+            "regular_5pt": ["1", "2", "3", "S8", "S6A cell-type names", "S6C angled method names"],
         })
         # Read constants without requiring the optional plotting environment.
         tree = ast.parse((directory / "render_print_figures.py").read_text())
@@ -25,6 +26,14 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
             for row in manifest["files"]
         })
         self.assertTrue(all(width > 0 for width in widths.values()))
+        for row in manifest["files"]:
+            image = directory / row["filename"]
+            self.assertEqual(image.stat().st_size, row["bytes"])
+            with image.open("rb") as handle:
+                header = handle.read(24)
+            self.assertEqual(header[12:16], b"IHDR")
+            self.assertEqual([int.from_bytes(header[i:i + 4], "big") for i in (16, 20)],
+                             row["dimensions_px"])
         assembled = manifest["assembled_figures"]["4"]
         self.assertEqual(hashlib.sha256((directory / assembled["filename"]).read_bytes()).hexdigest(),
                          assembled["sha256"])

@@ -1,7 +1,7 @@
 """Typeset the manuscript figures at their final widths, measured in PDF points.
 
-Coordinates on existing raster panels use an 800-unit-wide grid. The legends
-in 1B, S2 and S5A use the existing margins outside the plotting area.
+Coordinates on existing raster panels use an 800-unit-wide grid. Data plots in
+the supplement are rendered from source tables by supplement_charts.py.
 Use the figure map for sources, dependencies and reproduction instructions.
 """
 
@@ -74,6 +74,16 @@ def font(bold, px):
     )
 
 
+# Add whitespace only in clear horizontal bands. Expand the side margins
+# proportionally so that replacements fit the original Google Docs frames.
+GUTTERS = {
+    "S4": [(50, 2.3), (378, 6), (425, 2.3)],
+    "S6": [(511, 3.8), (842, 2.5)],
+    "S10": [(20, 2.4)] + [(86.3 + 66.23 * i, 1.4) for i in range(7)]
+    + [(626, 5), (675, 2.2)],
+}
+
+
 class Artwork:
     def __init__(self, n):
         self.n = n
@@ -82,6 +92,12 @@ class Artwork:
         self.image = im.convert("RGB")
         self.scale = im.width / 800
         self.width = WIDTHS[n]
+        self.gaps = [
+            (round(y * self.scale), round(gap * im.width / self.width))
+            for y, gap in GUTTERS.get(n, [])
+        ]
+        self.final_height = im.height + sum(g for _, g in self.gaps)
+        self.final_width = round(im.width * self.final_height / im.height)
         self.labels = []
         self.issues = []
         self.used = Image.new("L", im.size)
@@ -116,10 +132,19 @@ class Artwork:
     def text(self, x, y, s, align="c", angle=0, bold=False, color="black"):
         # Fourfold supersampling keeps subpixel sizes at the requested physical scale.
         s = str(s)
-        pt = 8 if bold else 5
+        pt = 8 if bold else 6
+        if self.n in {"1", "2", "3"} and not bold:
+            pt = 5
+        elif self.n == "S6" and (angle == 27 or (x == 131 and 50 < y < 310)):
+            pt = 5
+        if self.n in {"4", "4_Continuation", "S4", "S6", "S10"}:
+            if color in {"black", "#172321"}:
+                color = "#10222e" if bold else "#172934"
+            if bold:
+                x, align = 13.5, "c"
         if bold and (len(s) != 1 or s not in "ABCDEFGH"):
             raise ValueError(s)
-        size = pt * self.image.width / self.width
+        size = pt * self.final_width / self.width
         f = font(bold, 4 * size)
         box = f.getbbox(s)
         mask = Image.new("L", (box[2] - box[0] + 10, box[3] - box[1] + 10))
@@ -190,6 +215,17 @@ class Artwork:
             self.used.paste(255, box, mask.point(lambda v: 255 if v > 10 else 0))
             self.image.paste(color, box, mask)
             self.labels.append(dict(text=s, pt=pt, box=box))
+        if self.gaps:
+            page = Image.new("RGB", (self.final_width, self.final_height), "white")
+            left = (page.width - self.image.width) // 2
+            top = offset = 0
+            for cut, gap in self.gaps + [(self.image.height, 0)]:
+                if gap and self.image.crop((0, cut-1, self.image.width, cut+1)).convert("L").getextrema()[0] < 230:
+                    raise ValueError(f"Figure {self.n}: nonblank panel boundary at {cut}")
+                page.paste(self.image.crop((0, top, self.image.width, cut)), (left, top + offset))
+                top = cut
+                offset += gap
+            self.image = page
         self.image.save(output / f"Figure_{self.n}.png", dpi=self.dpi)
         return self.labels, self.issues
 
@@ -580,66 +616,6 @@ def fig4_Continuation(p):
     p.key([666], 37, 12.82, 25)
 
 
-def figS2(p):
-    t, c = p.text, p.clear
-    c(18, 16, 76.4, 402)
-    c(65, 379.6, 780, 430)
-    t(46, 217, "Reference agreement (%)", angle=90)
-    p.down(74, np.linspace(36.3, 375.8, 9), [f"{80-2.5*i:.1f}" for i in range(9)])
-    p.across(np.linspace(80, 712.4, 6), 386, range(0, 51, 10))
-    t(434, 400, "Evaluated cells excluded (%)")
-    # Keep the 80% gridline intact between the two original keys.
-    p.legend_entry((85, 24, 108, 35), 201, 345, 421, "Transverse colon")
-    p.legend_entry((85, 38, 108, 50.5), 187, 463, 421, "Mid-jejunum")
-    for row in rows(HERE / "figure_s2_coverage.csv"):
-        x = 80 + 12.646 * float(row["excluded_pct"])
-        y = 375.8 - 16.97 * (float(row["agreement"]) - 60)
-        c(x - 5, y - 17, x + 5, y - 4.5, check=False)
-        blue = row["region"] == "Transverse colon"
-        t(x, y - 11, row["votes"], color="#165bbb" if blue else "#d7450c")
-
-
-def figS3(p):
-    t, c = p.text, p.clear
-    for x, x1, s in [
-        (240, 334, "Before REDSEA"),
-        (351, 428, "After REDSEA"),
-        (456, 560, "Paired tissue region"),
-        (583, 686, "Regional mean"),
-    ]:
-        c(x, 10, x1, 35)
-        t(x + 2, 22, s, "l")
-    for letter, y, title, ys, labels in [
-        (
-            "A",
-            47,
-            "Silhouette score",
-            np.linspace(65, 153.5, 4),
-            ["0.05", "0.00", "−0.05", "−0.10"],
-        ),
-        (
-            "B",
-            200,
-            "Davies–Bouldin index",
-            np.linspace(226, 333, 5),
-            ["2.5", "2.3", "2.1", "1.9", "1.7"],
-        ),
-        (
-            "C",
-            354,
-            "Calinski–Harabasz index",
-            np.linspace(366, 486.5, 6),
-            range(1250, -1, -250),
-        ),
-    ]:
-        c(0, y - 9, 91, y + 137)
-        p.panel(15, y, letter)
-        t(47, y + 72, title, angle=90)
-        p.down(87.5, ys, labels)
-    c(100, 492, 799, 519)
-    p.across(np.linspace(154.5, 732.2, 6), 500, MASKS)
-
-
 def figS4(p):
     t, c = p.text, p.clear
     for i, heading in enumerate(["Dendritic cells", "CD8+ T cells"]):
@@ -647,6 +623,7 @@ def figS4(p):
         c(0, off + 4, 187, off + 25)
         p.panel(12, off + 14, "AB"[i])
         t(40, off + 14, heading, "l")
+        t(770, off + 14, "Scale bar, 2,000 source-coordinate units", "r")
         c(8, off + 33, 777, off + 50)
         p.across(
             [88, 319.5, 507, 694.5],
@@ -660,41 +637,13 @@ def figS4(p):
             t(226, off + y, s, "r")
 
 
-def figS5_part_A(p):
-    t, c = p.text, p.clear
-    c(0, 0, 43, 34)
-    p.panel(16, 13, "A")
-    c(68, 18, 139.5, 249)
-    t(104, 131, "Shared objects retained (%)", angle=90)
-    p.down(135.5, np.linspace(28.5, 239.3, 6), range(100, -1, -20))
-    c(140, 245, 799, 276)
-    p.across(np.linspace(198, 730, 6), 253, MASKS)
-    legend = [
-        (281, 56, "Directed 5"),
-        (355, 60, "Directed 10"),
-        (435, 60, "Directed 15"),
-        (515, 52, "Mutual 10"),
-        (588, 82, "Regional mean"),
-    ]
-    # The original key occupies the blank band between the 20% and 40% gridlines.
-    # Move its symbols as a group, keeping the plot and the print width intact.
-    for x, w, _ in legend:
-        c(x, 167, x + w, 185)
-    symbols = p.image.crop(p.xy(265, 167, 588, 185))
-    c(265, 167, 588, 185)
-    offset = round(93.5 * p.scale) / p.scale
-    p.image.paste(symbols, p.xy(265, 167 + offset))
-    for x, _, label in legend:
-        t(x + 1, 175.5 + offset, label, "l")
-
-
 def figS6(p):
     t, c = p.text, p.clear
     for y, s in [(13, "A"), (381, "B"), (672, "C")]:
         c(0, y - 10, 34, y + 10)
         p.panel(13, y, s)
     c(210, 6, 370, 24)
-    t(284, 17, "Marker means")
+    t(284, 12, "Marker means")
     c(190, 34, 390, 47)
     p.across([203.5, 364], 40, ["0", "1"])
     c(445, 3, 680, 19)
@@ -751,11 +700,12 @@ def figS6(p):
     ):
         c(x - 62, y - 90, x - 3, y + 6)
         p.down(x - 6, ys, ticks)
-        t(x - 44, y - 40, "Cell count", angle=90)
+        t(x - 50, y - 40, "Cell count", angle=90)
         c(x + 80, y - 96, x + 232, y - 80)
         t(x + 156, y - 88, METHODS[i])
         c(x + 92, y + 1.5, x + 230, y + 16)
-        t(x + 156, y + 9, "Cluster")
+        if i >= 2:
+            t(x + 156, y + 9, "Cluster")
     for j, (xs, title, values, ys) in enumerate(
         [
             (
@@ -789,40 +739,6 @@ def figS6(p):
         c(xs - 4, y + 3.4, xs + 195, y + 36)
         for x, s in zip(np.linspace(xs + 24.6, xs + 172.6, 4), METHODS):
             t(x + 10, y + 17, s, "r", 27)
-
-
-def figS7(p):
-    t, c = p.text, p.clear
-    for x, right, s in [
-        (218, 325, "Reference agreement"),
-        (352, 451, "Gap to upper bound"),
-        (480, 608, "Minimum disagreement"),
-    ]:
-        c(x, 22, right, 41)
-        t(x + 2, 33.5, s, "l")
-    c(0, 43, 187, 531)
-    c(187, 43, 784, 531, check=False)
-    for i, row in enumerate(rows(HERE / "figure_s7_agreement_components.csv")):
-        y = 61.5 + i * 30.32
-        model = next(name for name in MODELS if name in row["model"])
-        t(184, y, row["method"] + " · " + model, "r")
-        left = 188
-        for field, fill in [
-            ("reference_agreement_pct", "#80b9a7"),
-            ("gap_to_upper_bound_pct", "#edb693"),
-            ("minimum_disagreement_pct", "#e3e9ed"),
-        ]:
-            value = float(row[field])
-            width = 5.936 * value
-            c(left, y - 11.2, left + width, y + 11.2, fill, False)
-            t(left + width / 2, y, f"{value:.1f}")
-            left += width
-        assert abs(left - 781.6) < 1e-7
-        tick = 188 + 5.936 * float(row["cluster_majority_upper_bound_pct"])
-        c(tick - 0.36, y - 11.5, tick + 0.36, y + 11.5, "#222222", False)
-    c(165, 532, 800, 570)
-    p.across(np.linspace(188, 781.6, 6), 539, range(0, 101, 20))
-    t(485, 553, "Evaluated cells (%)")
 
 
 def figS10(p):
@@ -860,75 +776,8 @@ def figS10(p):
     p.across(
         [200, 600], 649, ["B004-A-404 · Mid-jejunum", "B004-A-104 · Transverse colon"]
     )
-    p.across([104, 295, 504, 695], 672, ["CODEX", "Reference"] * 2)
-
-
-def figS11(p):
-    c, t = p.clear, p.text
-    clusters = [30, 50, 75, 100, 150, 200, 250, 300]
-    c(0, 0, 42, 38)
-    p.panel(15, 21, "A")
-    for j in range(3):
-        y = 190.35 + j * 185.86
-        for i in range(3):
-            x = 73.8 + 246.4 * i
-            c(x - 30, y - 148, x + 147, y - 131)
-            t(x, y - 139, (DONORS + ["Mean"])[3 * j + i], "l")
-            c(x - (40 if not i else 25), y - 130, x - 3, y + 2)
-            if not i:
-                t(x - 28, y - 65, "Agreement (%)", angle=90)
-            p.down(x - 5, np.linspace(y - 125.5, y - 4, 7), range(75, 44, -5))
-            c(x - 1, y + 3.4, x + 210, y + 26)
-            p.across(np.linspace(x + 9.4, x + 197.1, 8), y + 9, clusters)
-            if j == 2:
-                t(x + 103, y + 20, "Clusters (K)")
-    c(0, 605, 50, 634)
-    p.panel(15, 616, "B")
-    for i, (title, labs, ys) in enumerate(
-        [
-            (
-                "Mean regional macro-F1",
-                ["0.46", "0.44", "0.42", "0.40", "0.38"],
-                np.linspace(661, 744, 5),
-            ),
-            (
-                "Mean rare-label recall (%)",
-                ["62.5", "60.0", "57.5", "55.0"],
-                np.linspace(667.5, 733.6, 4),
-            ),
-        ]
-    ):
-        x = 73.8 + i * 374.5
-        c(x - 9, 630, x + 211, 649)
-        t(x, 641, title, "l")
-        c(x - 40, 650, x - 3, 749)
-        p.down(x - 5, ys, labs)
-        c(x, 749, x + 319, 787)
-        p.across(np.linspace(x + 14.2, x + 299, 8), 754, clusters)
-        t(x + 156.5, 765, "Clusters (K)")
-
-
-def figS12(p):
-    c, t = p.clear, p.text
-    results = {
-        (r["donor"], r["arm"]): float(r["agreement"])
-        for r in rows(ROOT / "docs/hubmap25/astra_donors.csv")
-    }
-    ys = np.linspace(56.8, 276.5, 8)
-    c(37, 44, 80, 285)
-    p.down(78, ys, DONORS)
-    c(506, 0, 800, 289)
-    for i, arm in enumerate(["primary", "rep2", "rep3"]):
-        x = 559 + 95.3 * i
-        name = f"Run {i+1}"
-        t(x, 23, name)
-        p.down(x, ys, [f"{results[d,arm]:.2f}" for d in DONORS], "c")
-        x = 222.5 + i * 66.35
-        c(x - 5, 326, x + 36, 343)
-        t(x, 334.5, name, "l")
-    c(67, 291, 486, 316)
-    p.across(np.linspace(81.7, 455.4, 9), 298, range(60, 69))
-    t(289, 309, "Reference agreement (%)")
+    t(400, 649, "Scale bars, 200 µm")
+    p.across([104, 295, 504, 695], 668, ["CODEX", "Reference"] * 2)
 
 
 def render(n, output, *args):
@@ -966,18 +815,14 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     output = parser.parse_args().output
     render_four(output)
-    for n in WIDTHS:
-        if n in {"4", "4_Continuation", "S5_part_C"}:
-            continue
-        if n in {"S1", "S5_part_B", "S8", "S9"}:
-            target = output if n == "S5_part_B" else output / f"Figure_{n}.png"
-            name = {"S5_part_B": "s5", "S8": "s8_retained_scores"}.get(n, n.lower())
-            subprocess.run(
-                [sys.executable, HERE / f"render_figure_{name}.py", "--output", target],
-                check=True,
-            )
-        else:
-            render(n, output)
+    for n in ("1", "2", "3", "S4", "S6", "S10"):
+        render(n, output)
+    subprocess.run(
+        [sys.executable, HERE / "render_figure_s8_retained_scores.py", "--output", output / "Figure_S8.png"],
+        check=True,
+    )
+    from supplement_charts import render_charts
+    render_charts(output)
 
 
 if __name__ == "__main__":
