@@ -33,19 +33,17 @@ Figures 3B–E and S7 use the December 2, 2026 DeepSeek V4.1 Flash 1017 rerun on
 
 [Native exports](../figures/publication) and [reproduction instructions](manuscript_reproduction.md) describe earlier scoring and artwork snapshots.
 
-## Figure 3A and S6A labels
+## Final manuscript typography
 
-The [label renderer](../figures/current_manuscript/render_marker_labels.swift) uses the original plots from commit `7d736af`. It checks the source hashes before typesetting the workflow labels in Figure 3A and the color key and x-axis in Figure S6A. The axis follows the [47 marker names](../data/frozen/clustering47_primary_20261108/marker_columns.json) in the order recorded for each cell type in the [B004 profiles](hubmap25/profiles.csv). Run `swift figures/current_manuscript/render_marker_labels.swift outputs/labels` on macOS with Arial installed and the source commit available locally.
+[The print renderer](../figures/current_manuscript/render_print_figures.py) uses the width of each image in the manuscript PDF. All labels use 5 pt Arial regular, including model names, ticks and numeric annotations. Only panel letters use 8 pt Arial bold. The [manifest](../figures/current_manuscript/Figure_manifest.json) records each target width in points. Changing a placement width changes the effective type sizes proportionally.
 
-## Supplementary figure headings
-
-Only panel letters use bold type. The [heading renderer](../figures/current_manuscript/render_regular_headings.py) sets the cell types in S4, tissue headings in S10, donor and metric headings in S11, and run headings in S12 in regular DejaVu Sans. It checks the source images at commit `bc050f7` and verifies that all pixels outside the heading boxes stay unchanged. The S8 renderer below sets the model names directly from the plot source.
-
-With that commit available locally, use Python 3.12, Matplotlib 3.11.2, NumPy 2.5.5 and Pillow 13.0.0 from the repository root.
+Run from a checkout with commit `194d0fb4b4a3fc1897bf65a504a65ea7382bc701` available. This commit supplies the pre-typesetting plots, maps and schematics. Use Python 3.12, Pillow 13.0.0, NumPy 2.5.5, pandas 3.1.2 and Matplotlib 3.11.2. Set `FIGURE_FONT_DIR` to the folder containing `Arial.ttf` and `Arial Bold.ttf` if they are outside the macOS Supplemental fonts folder.
 
 ```sh
-python figures/current_manuscript/render_regular_headings.py --output outputs/labels
+python figures/current_manuscript/render_print_figures.py --output outputs/print
 ```
+
+The command writes the 19 placements, the assembled Figure 4 and a crop of Figure 4B. The renderer checks clipping and collisions using rendered glyph masks on fixed artwork and text bounds on Matplotlib plots. Inspect the final PDF after inserting the images. S6A follows the [47 marker names](../data/frozen/clustering47_primary_20261108/marker_columns.json) in the order recorded for each cell type in the [B004 profiles](hubmap25/profiles.csv).
 
 ## Earlier notebook sources
 
@@ -55,7 +53,7 @@ The following links use current figure numbers. The notebooks retain their origi
 
 ## Rendering S1, S5 and S8
 
-Run these commands from the repository root with Python 3.12, NumPy, pandas and Matplotlib. The plots use DejaVu Sans.
+Run these commands from the repository root in the print environment above.
 
 ```sh
 python figures/current_manuscript/render_figure_s1.py --output outputs/Figure_S1.png
