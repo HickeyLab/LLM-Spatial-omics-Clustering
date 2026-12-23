@@ -2,31 +2,30 @@
 
 GPT-6.3 Astra achieved **63.48%** mean reference agreement across eight donors. The cluster-majority upper bound was 74.94%. Across the seven donors held out of supervised training, Astra averaged 63.78% and Seurat 74.19%. The [benchmark table](../figures/current_manuscript/Figure_4_benchmark_scores.csv) retains all 23 external cohorts under their original protocols.
 
-## Which labels change?
+## How the 28 reference categories map to 25 labels
 
-Start with the 28 HuBMAP reference categories. Exclude only cells labeled Noise. Combine CD36 high Endothelial and CD36 low Endothelial as Endothelial, and combine CD49a+ Smooth muscle and Smooth muscle as Smooth muscle. The resulting 25 labels preserve **ITLN+ Epithelial** and **PDPN+ Stromal** as separate categories. These names retain the source annotations without assuming a more specific cell identity.
+We excluded cells labeled Noise, combined CD36 high Endothelial and CD36 low Endothelial as Endothelial, and combined CD49a+ Smooth muscle and Smooth muscle as Smooth muscle. The [crosswalk](hubmap25/labels.json) applies to both reference labels and saved predictions. It keeps M1 macrophages, M2 macrophages and NK cells distinct and retains ITLN+ Epithelial and PDPN+ Stromal as separate categories.
 
-The analysis uses the [existing crosswalk](../data/frozen/donor47_results_20261114/scientific_inputs/protocol.json) for the other 23 labels. The same mapping applies to reference labels and saved predictions. M1 macrophages, M2 macrophages and NK cells remain distinct.
+| Reference population | Eligible cells | ITLN+ Epithelial | PDPN+ Stromal |
+| --- | ---: | ---: | ---: |
+| B004 test regions | 63,862 | 824 | 669 |
+| All B004 regions | 209,587 | 3,664 | 2,703 |
+| Eight HuBMAP donors | 2,103,663 | 24,540 | 32,818 |
 
-| Reference population | 23 labels | ITLN+ Epithelial added | PDPN+ Stromal added | 25 labels |
-| --- | ---: | ---: | ---: | ---: |
-| B004 test regions | 62,369 | 824 | 669 | 63,862 |
-| All B004 regions | 203,220 | 3,664 | 2,703 | 209,587 |
-| Eight HuBMAP donors | 2,046,305 | 24,540 | 32,818 | 2,103,663 |
-
-The populations overlap. Counts use the original reference labels before filtering predictions. Across the eight donors, 54,492 of the 2,158,155 cells have the reference label Noise. Both restored categories occur in all 64 regions.
+The [B004 counts](hubmap25/b004/reference_counts.csv) are included in the eight-donor totals. The last two columns count cells within each eligible population before filtering predictions. Across the eight donors, 54,492 of the 2,158,155 cells had the reference label Noise. Both ITLN+ Epithelial and PDPN+ Stromal occurred in all 64 regions.
 
 ## Reproduce the results offline
 
-Run these commands from the repository root with Python 3.12. The first two use the standard library. The B004 analyses also require NumPy, pandas, SciPy and scikit-learn. The compensation replay requires h5py and the before/after Leiden H5ADs plus the reference H5AD with area measurements.
+Run these commands from the repository root with Python 3.12. The verification script uses only the standard library. The B004 analyses also require NumPy, pandas, SciPy and scikit-learn. The compensation replay requires h5py and the before/after Leiden H5ADs plus the reference H5AD with area measurements.
 
 ```sh
 python3 scripts/verify_hubmap25.py
-python3 scripts/preview_hubmap25.py > comparison.csv
 python3 scripts/rescore_b004.py results/b004
 python3 scripts/hubmap25_tables.py results/b004 results/tables
 python3 scripts/rescore_compensation.py /path/to/h5ads results/compensation
 ```
+
+For the manuscript results, use the files in `results/b004/25/` and `results/tables/25/`. In the compensation CSVs, select rows with `n = 25`.
 
 The [standard-library replay](../scripts/verify_hubmap25.py) uses [aggregate reference counts](hubmap25/cluster_reference_counts.csv.gz), [Ward merges](hubmap25/ward.csv), [label mappings](hubmap25/labels.json) and [cluster predictions](hubmap25/astra_clusters.csv). It verifies regional scores, the weighted bound, the vocabulary comparison, the cluster-count sweep, repeatability and all [supervised field scores](hubmap25/supervised_fields.csv). The [supervised protocol](../figures/current_manuscript/hubmap_benchmark/README.md) describes the training directions. Raw measurements, provider receipts and private credentials are not distributed here.
 
@@ -45,4 +44,4 @@ Original B004 prompts offered 28 labels. The [B004 analyses](hubmap25/b004) resc
 
 The [Opus sensitivity test](tables/current_manuscript/opus_method_name_regions.csv) averages the four paired method differences within each test region. The mean difference with the method name was −3.85 percentage points. The two-sided sign-flip test gave p = 0.50 across four sign assignments. Two regions cannot establish equivalence. The separate [clustering tests](tables/current_manuscript/Figure_2_paired_tests.csv) use all eight regions and adjust across 12 comparisons.
 
-For [compensation](hubmap25/compensation), Figure 1C uses directed matches within 15 units. Figures 1D–F compare regional estimates at 10 units. Figure S5B–C requires the same segmented object and matched reference in both conditions. The [figure index](figure_map.md) and [table index](supplementary_table_numbering.md) give the current display order. The [previous release](https://github.com/HickeyLab/LLM-Spatial-omics-Clustering/tree/7a3e833) preserves the 23-label results.
+For [compensation](hubmap25/compensation), Figure 1C uses directed matches within 15 units. Figures 1D–F compare regional estimates at 10 units. Figure S5B–C requires the same segmented object and matched reference in both conditions. The [figure index](figure_map.md) and [table index](supplementary_table_numbering.md) give the current display order.
