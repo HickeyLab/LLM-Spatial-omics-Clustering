@@ -1,0 +1,62 @@
+{
+  "model": "gpt-6.3-astra",
+  "reasoning_effort": "max",
+  "endpoint": "/v1/responses",
+  "primary_transport": "batch",
+  "sensitivity_transport": "synchronous",
+  "shared_labels": [
+    "Endothelial",
+    "Innate",
+    "Nerve",
+    "PDPN",
+    "Plasma",
+    "SmoothMuscle",
+    "Squamous_epithelial",
+    "Stroma",
+    "T"
+  ],
+  "cohorts": {
+    "stellar_paper_barrett": {
+      "primary_vocabulary": [
+        "Endothelial",
+        "Glandular_epi",
+        "Innate",
+        "Nerve",
+        "PDPN",
+        "Paneth",
+        "Plasma",
+        "Secretory_epithelial",
+        "SmoothMuscle",
+        "Squamous_epithelial",
+        "Stroma",
+        "T"
+      ],
+      "original_batch_custom_id": "ext_2a00d33103a339978d",
+      "request_sha256": "1781defbb66ff962894c098d4a7401e059bf882868a814d620ef92f3405dd45e",
+      "response_sha256": "2fa5b589b05170513914a80063bab2ecbed3d95e2b4a26d35bebbf9b3204731c",
+      "input_tokens": 4152,
+      "output_tokens": 18886,
+      "status": "completed"
+    },
+    "stellar_paper_tonsil": {
+      "primary_vocabulary": [
+        "B",
+        "Endothelial",
+        "Innate",
+        "Nerve",
+        "PDPN",
+        "Plasma",
+        "SmoothMuscle",
+        "Squamous_epithelial",
+        "Stroma",
+        "T"
+      ],
+      "original_batch_custom_id": "ext_409e447eb9e30a658a",
+      "request_sha256": "d695176dc95bab8529c7d9809110dbec7def6a0e7254e5bbd9f3dba6738fd3cb",
+      "response_sha256": "8168cc078e89f73acaee1e361f4b18eaaae74b1ab73d3926e9a5710fe4694cb0",
+      "input_tokens": 4160,
+      "output_tokens": 28311,
+      "status": "completed"
+    }
+  }
+}

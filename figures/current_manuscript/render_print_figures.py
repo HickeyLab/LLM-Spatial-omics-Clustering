@@ -58,6 +58,10 @@ def rows(path):
 
 
 def original(n):
+    if n == "4_Continuation":
+        # The historical base predates the median-region map. Rebuild its
+        # scientific layers separately with render_median_region.py.
+        return Image.open(HERE / "PNG/Figure_4_Continuation.png")
     path = f"figures/current_manuscript/PNG/Figure_{n}.png"
     data = subprocess.check_output(["git", "show", f"{BASE}:{path}"], cwd=ROOT)
     return Image.open(io.BytesIO(data))

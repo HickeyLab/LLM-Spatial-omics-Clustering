@@ -1,10 +1,12 @@
 # HuBMAP annotation with 25 labels
 
-GPT-6.3 Astra achieved **63.48%** mean reference agreement across eight donors. The cluster-majority upper bound was 74.94%. Across the seven held-out HuBMAP donors, Astra averaged 63.78% and Seurat 74.19%. The [benchmark table](../figures/current_manuscript/Figure_4_benchmark_scores.csv) retains all 23 external cohorts under their original protocols.
+GPT-6.3 Astra achieved **63.48%** mean reference agreement across eight donors. The cluster-majority upper bound was 74.94%. Across the seven additional HuBMAP donors, Astra averaged 63.78% and Seurat 74.19%. The [benchmark table](../figures/current_manuscript/Figure_4_benchmark_scores.csv) retains all 23 external cohorts under their original protocols.
 
 ## How the 28 reference categories map to 25 labels
 
-We excluded cells labeled Noise, combined CD36 high Endothelial and CD36 low Endothelial as Endothelial, and combined CD49a+ Smooth muscle and Smooth muscle as Smooth muscle. The [crosswalk](hubmap25/labels.json) applies to both reference labels and original predictions. It keeps M1 macrophages, M2 macrophages and NK cells distinct and retains ITLN+ Epithelial and PDPN+ Stromal as separate categories.
+We selected Leiden–Astra on B004 and compared four marker representations across all eight donors before choosing the means of all 47 markers for Figure 4B. The seven additional donors were independent of supervised training for this comparison but contributed to marker representation selection.
+
+We excluded cells labeled Noise, combined CD36 high Endothelial and CD36 low Endothelial as Endothelial, and combined CD49a+ Smooth muscle and Smooth muscle as Smooth muscle. These groupings evaluate broader cell types and no longer distinguish the CD36 and CD49a subtypes. [Figure S9](hubmap25/Figure_S9.csv) compares the original and revised vocabularies across the same eight donors. The [crosswalk](hubmap25/labels.json) applies to both reference labels and original predictions. It keeps M1 macrophages, M2 macrophages and NK cells distinct and retains ITLN+ Epithelial and PDPN+ Stromal as separate categories.
 
 | Reference population | Eligible cells | ITLN+ Epithelial | PDPN+ Stromal |
 | --- | ---: | ---: | ---: |

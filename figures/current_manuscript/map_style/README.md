@@ -1,5 +1,7 @@
 # Map borders and scale bars
 
+These instructions describe the earlier artwork. For the current Figure 4C, use the [B006 map renderer and scale calibration](../Figure_4_benchmark.md#rendering-the-artwork).
+
 The five map updates use the figure PNGs from commit `9d072e9`. The images retain their raster dimensions and map orientations. The 3E lower row and legend shift down 25 artwork pixels to make room for the shared scale. Elements outside the edited areas, including the Figure 3C unit-scale plot, retain their original pixels.
 
 Figures 2C and 3E show B004-A-404. The same field appears in the Figure S10B companion crops. Its nominal acquisition calibration is 0.37744 µm per source pixel, so 1 mm spans approximately 2,649.43 source pixels. Registration of source centroids to each placed map gives artwork lengths of 70.94 pixels in 2C and 62.69 in 3E. The bars use the nearest whole-pixel widths, 71 and 63 pixels. The different lengths reflect the panels' different raster magnifications. The S10 atlas calibration verification used the HuBMAP raw image accession HBM934.KLGL.584.
