@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v2",
-  "created_utc": "2026-12-23T18:12:00.202981+00:00",
+  "created_utc": "2026-12-23T23:23:41.852563+00:00",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "1–4 and S1–S12",
@@ -57,8 +57,8 @@
       "current_figure": "4",
       "part": "A–B",
       "filename": "PNG/Figure_4.png",
-      "sha256": "5bc874fa50d2523a31423de63b60f0e3bd6aa9a7d2954cc49082d2405237bce6",
-      "bytes": 2103403,
+      "sha256": "9d1e15978d2d01964792c856b642b48990b78510d899479845a109f835d6a91b",
+      "bytes": 2515958,
       "dimensions_px": [
         3810,
         3472
@@ -73,8 +73,8 @@
       "current_figure": "4",
       "part": "C",
       "filename": "PNG/Figure_4_Continuation.png",
-      "sha256": "acea931443f8c05cec0ae9750cb9dd7d91319747eee5cd6f2b4bf5539993c217",
-      "bytes": 4305494,
+      "sha256": "b963751c7d0b1a7add9b6194bac024aa4aa8177b6baba26f4a533a330c2abb9e",
+      "bytes": 4366977,
       "dimensions_px": [
         3960,
         1864
@@ -89,15 +89,15 @@
       "current_figure": "S1",
       "part": null,
       "filename": "PNG/Figure_S1.png",
-      "sha256": "4e8a8ffd35f86d864a5caa73c02b9e8eacbf1ef5d0214ac1fa4e61fa8cdfa366",
-      "bytes": 524660,
+      "sha256": "4aa5bb71c111245af157aa19dab8f2f7fb5acae35ff3d21823506b723b6ca6c2",
+      "bytes": 363354,
       "dimensions_px": [
         3960,
         2376
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        695.0201999999999,
+        695.0201999999999
       ],
       "manuscript_width_pt": 410.24
     },
@@ -105,15 +105,15 @@
       "current_figure": "S2",
       "part": null,
       "filename": "PNG/Figure_S2.png",
-      "sha256": "c590c3ab99b937a3cf8e91e654a7facf058d898781f23fa7dda91e19a120226e",
-      "bytes": 221460,
+      "sha256": "fc4cdc224aac17de2d3dd0b8cc5e790b9eea58e5f18c6ce4c6cc774369c8aeda",
+      "bytes": 151601,
       "dimensions_px": [
         3960,
         2162
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        695.6551999999999,
+        695.6551999999999
       ],
       "manuscript_width_pt": 409.86
     },
@@ -121,15 +121,15 @@
       "current_figure": "S3",
       "part": null,
       "filename": "PNG/Figure_S3.png",
-      "sha256": "ee3d46f4282222a8ef56ac76e280afec8bdda121e9c7944af0ae8b90bccc8ad3",
-      "bytes": 591192,
+      "sha256": "b1e015841084e01edca0775e6bfd5c25345d8e8d8e050435f3455c13971f60e9",
+      "bytes": 437998,
       "dimensions_px": [
         3432,
         2247
       ],
       "dpi": [
-        599.9988,
-        599.9988
+        600.1258,
+        600.1258
       ],
       "manuscript_width_pt": 411.76
     },
@@ -137,11 +137,11 @@
       "current_figure": "S4",
       "part": null,
       "filename": "PNG/Figure_S4.png",
-      "sha256": "e82af643444d5fe7add46a007dc2696ad2a28e39c6b630addeef58e921bb5775",
-      "bytes": 2174194,
+      "sha256": "f8127ab955ceac46115b62e949cc74747ed566de4e1a79b152fe4d912eb204d5",
+      "bytes": 2287516,
       "dimensions_px": [
-        3960,
-        3801
+        4053,
+        3890
       ],
       "dpi": [
         440.00419999999997,
@@ -153,8 +153,8 @@
       "current_figure": "S5",
       "part": "A",
       "filename": "PNG/Figure_S5_part_A.png",
-      "sha256": "bd7af438ea889551c933694012d298d837cfa620586fa7e0fc1996671f19f497",
-      "bytes": 186190,
+      "sha256": "4e90c5ab78b93cf252a563fe24a1cd50f0e2d67e516e95b17a1930a55acefc78",
+      "bytes": 142135,
       "dimensions_px": [
         3375,
         1183
@@ -169,15 +169,15 @@
       "current_figure": "S5",
       "part": "B",
       "filename": "PNG/Figure_S5_part_B.png",
-      "sha256": "ad310aff761c18d200170cb71b6349242bc08856e6e34fbbf54b8ded8e0a2dba",
-      "bytes": 141318,
+      "sha256": "fb49fa3df152e2d0380ca326cf46637cd1b40faba068422513dc6646325b60c1",
+      "bytes": 139352,
       "dimensions_px": [
         3960,
         1365
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        704.0118,
+        704.0118
       ],
       "manuscript_width_pt": 405
     },
@@ -185,15 +185,15 @@
       "current_figure": "S5",
       "part": "C",
       "filename": "PNG/Figure_S5_part_C.png",
-      "sha256": "5c4ca7c377c802095d66e392a3c7432c14833d511d1d7878ac1ebdc586dd9f78",
-      "bytes": 520858,
+      "sha256": "50c7893e0602876322ee09c9e42a0e7298ce067f75bd71b4bbb2b529abe2e7e7",
+      "bytes": 495087,
       "dimensions_px": [
         3960,
         2808
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        704.0118,
+        704.0118
       ],
       "manuscript_width_pt": 405
     },
@@ -201,11 +201,11 @@
       "current_figure": "S6",
       "part": null,
       "filename": "PNG/Figure_S6.png",
-      "sha256": "4845facf3bd05f3bf1d7f758aae4de00d438b531fc4665f2ed3aa1ee05a7ae7a",
-      "bytes": 1762258,
+      "sha256": "62ce95b0a1a5baf21ad60c362118f8d5f6ee547ac1cc4055eba9352a0221b3db",
+      "bytes": 1967823,
       "dimensions_px": [
-        3960,
-        5031
+        4007,
+        5091
       ],
       "dpi": [
         440.00419999999997,
@@ -217,15 +217,15 @@
       "current_figure": "S7",
       "part": null,
       "filename": "PNG/Figure_S7.png",
-      "sha256": "6fab447fc63bc1ba28be7c1023442a814060f664abdceb9e6e99ab3589d6c7a0",
-      "bytes": 493090,
+      "sha256": "9f255cebe1ecdae3e993a11a8109bd62918eb9fd80e654b7d1c67193a0da4b42",
+      "bytes": 344956,
       "dimensions_px": [
         3960,
         2880
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        668.0962,
+        668.0962
       ],
       "manuscript_width_pt": 426.76
     },
@@ -249,15 +249,15 @@
       "current_figure": "S9",
       "part": null,
       "filename": "PNG/Figure_S9.png",
-      "sha256": "47ceb81440803a5e719672b815205f9c3be440b2e34d8d7582d6638de4842323",
-      "bytes": 403173,
+      "sha256": "06a0949ad8c88e264ccbb7ba8754e4a47180336b120901e61740b2e6e1babb3d",
+      "bytes": 361540,
       "dimensions_px": [
         3960,
         1474
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        609.2189999999999,
+        609.2189999999999
       ],
       "manuscript_width_pt": 468
     },
@@ -265,11 +265,11 @@
       "current_figure": "S10",
       "part": null,
       "filename": "PNG/Figure_S10.png",
-      "sha256": "19a0f96416fb280b781327b566d029596166f9c46d6e7b0527f3585c3970a0ad",
-      "bytes": 14824303,
+      "sha256": "fa23a6699282f004af945e741268688046ce5a813ae86e9f43499141b1652224",
+      "bytes": 14968755,
       "dimensions_px": [
-        3960,
-        4260
+        4113,
+        4425
       ],
       "dpi": [
         440.00419999999997,
@@ -281,15 +281,15 @@
       "current_figure": "S11",
       "part": null,
       "filename": "PNG/Figure_S11.png",
-      "sha256": "69ba66c96d345913148e1032966308db76ee3b24a1ddb5f27363da5dcd852564",
-      "bytes": 537729,
+      "sha256": "60ead26f1f12a8294599df3dd3ea4a3d20d75e0f64119787a64b1464b46d36c8",
+      "bytes": 371603,
       "dimensions_px": [
         3960,
         3898
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        677.4688,
+        677.4688
       ],
       "manuscript_width_pt": 420.86
     },
@@ -297,15 +297,15 @@
       "current_figure": "S12",
       "part": null,
       "filename": "PNG/Figure_S12.png",
-      "sha256": "6030155d1d627522f7fa253ee24b73909aa3bdc9e6939a4d65eb296b69a8ea9f",
-      "bytes": 214137,
+      "sha256": "dc73634591006d0f91bbfe455e22d17351ef1df6c853be702130c3cceab26f07",
+      "bytes": 157167,
       "dimensions_px": [
         3960,
         1700
       ],
       "dpi": [
-        440.00419999999997,
-        440.00419999999997
+        608.5332,
+        608.5332
       ],
       "manuscript_width_pt": 468.54
     }
@@ -314,7 +314,7 @@
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",
-      "sha256": "03d3ac5124ed0f99afd98d27438d43eea6127137724c92a153a35a9a2576c26c",
+      "sha256": "f38e7e08ed73d3099f75b0334689b529c8d5cd8bac2b7480f5d59b6ee566a3f0",
       "dimensions_px": [
         3810,
         5294
@@ -331,7 +331,15 @@
   ],
   "typography": {
     "family": "Arial",
-    "regular_pt": 5,
-    "bold_panel_letter_pt": 8
+    "regular_pt": 6,
+    "bold_panel_letter_pt": 8,
+    "regular_5pt": [
+      "1",
+      "2",
+      "3",
+      "S8",
+      "S6A cell-type names",
+      "S6C angled method names"
+    ]
   }
 }

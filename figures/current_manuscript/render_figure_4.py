@@ -28,7 +28,7 @@ DONORS = ("B004", "B005", "B006", "B008", "B009", "B010", "B011", "B012")
 B004_RECIPROCAL_SPLIT = "Frozen B005 labeled training fields to development donor"
 STELLAR_TEST = {"stellar_paper_barrett", "schurch_crc_native", "zhang_merfish_cortex"}
 STELLAR_TRAIN = "stellar_paper_tonsil"
-RAMP = ("#c86b70", "#fffdfa", "#60a487")
+RAMP = ("#d86b71", "#f8f9f7", "#6db19b")
 MISSING = "#eff1f1"
 INK = "#172321"
 SUBTLE_INK = "#4a5854"
@@ -96,7 +96,7 @@ def block(draw, top, title, rows, font):
         label = row["name"]
         if draw.textlength(label, font=font) > GRID_LEFT - 230:
             raise ValueError(f"Benchmark row label is too wide: {label}.")
-        draw.text((GRID_LEFT - 32, row_middle), label, font=font, fill=INK, anchor="rm")
+        draw.text((GRID_LEFT - 22, row_middle), label, font=font, fill=INK, anchor="rm")
         if row["key"] in STELLAR_TEST or row["key"] == STELLAR_TRAIN:
             marker(draw, "test" if row["key"] in STELLAR_TEST else "reference", 278, row_middle)
         for column, (key, _) in enumerate(METHODS):
@@ -117,7 +117,7 @@ def legend(draw, top, font, show_missing):
         ("test", "STELLAR paper test cohort"),
         ("reference", "STELLAR paper training reference"),
     )):
-        x = 283 if index == 0 else 930
+        x = 283 if index == 0 else 1020
         marker(draw, role, x, top + 29)
         draw.text((x + 25, top + 29), text, font=font, fill=INK, anchor="lm")
     if show_missing:
