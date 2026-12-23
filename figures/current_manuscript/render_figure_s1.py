@@ -29,7 +29,7 @@ def main():
     args = parser.parse_args()
     counts = read_counts(args.counts)
     fractions = 100 * counts.div(counts.sum(axis=1), axis=0)
-    fig = canvas(2376)
+    fig = canvas(2376, "S1")
     for j, (table, title) in enumerate([(counts, "Cell count"), (fractions, "Row fraction (%)")]):
         panel(fig, .006 + j * .498, .01, "AB"[j])
         x = .143 + .495 * j
@@ -38,7 +38,7 @@ def main():
                           vmax=100 if j else counts.to_numpy().max())
         ax.set_xticks(range(len(table.columns)), table.columns, rotation=90)
         ax.set_yticks(range(len(table)), table.index)
-        ax.tick_params(length=0, labelsize=5.8)
+        ax.tick_params(length=0)
         ax.set_frame_on(False)
         ax.set_xlabel("Predicted label")
         ax.set_ylabel("Reference label")

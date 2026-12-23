@@ -28,7 +28,7 @@ def load_panels(args):
 
 
 def draw_b(regions, intervals):
-    fig = canvas(9 * 440 * 1164 / 3375)
+    fig = canvas(9 * 440 * 1164 / 3375, "S5_part_B")
     panel(fig, .012, .02, "B")
     ax = axes(fig, .115, .14, .87, .74)
     for i, method in enumerate(METHODS):
@@ -49,7 +49,7 @@ def draw_b(regions, intervals):
 
 
 def draw_c(types):
-    fig = canvas(9 * 440 * 2394 / 3375)
+    fig = canvas(9 * 440 * 2394 / 3375, "S5_part_C")
     panel(fig, .012, .018, "C")
     ranked = types.loc[types.mean(axis=1).sort_values(ascending=False).index]
     limit = max(.1, np.ceil(abs(ranked.to_numpy()).max() * 10) / 10)

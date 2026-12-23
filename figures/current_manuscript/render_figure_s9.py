@@ -20,7 +20,7 @@ def draw(scores):
     if not rows.index.is_unique or not rows.index.sort_values().equals(expected.sort_values()):
         raise ValueError("Expected one measurement per donor and anatomical site")
     # Retain the original panel positions and colorbar spacing at 440 dpi.
-    fig = canvas(9 * 440 * 1452 / 3900)
+    fig = canvas(9 * 440 * 1452 / 3900, "S9")
     for letter, left, x, column, first, second in [
         ("A", .008, .157, "mapping_pp", "mapped28", "native28"),
         ("B", .504, .581, "prompt_pp", "primary", "mapped28"),
@@ -32,7 +32,7 @@ def draw(scores):
         panel(fig, left, .024, letter)
         heatmap(fig, (x, .142109, .406, .635), table, 40,
                 "Difference in reference agreement (percentage points)", "+.1f",
-                minimum=-40, gap=.035, size=6, show_rows=letter == "A",
+                minimum=-40, gap=.035, show_rows=letter == "A",
                 column_pad=3.05, bar_pad=2.05, label_pad=2.077)
     return fig
 

@@ -42,7 +42,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True, help="Output PNG pathname")
     args = parser.parse_args()
     scores = read_scores(args.scores)
-    fig = canvas(2388)
+    fig = canvas(2388, "S8")
     for col, (metric, title, limit) in enumerate([
         ("fixed", "Agreement, all eligible cells (%)", 80),
         ("retained", "Agreement, retained cells (%)", 80),
@@ -50,7 +50,7 @@ def main():
     ]):
         x = .165 + .277 * col
         width = .255
-        fig.text(x + width / 2, .988, title, weight="normal", ha="center", va="top", fontsize=6.4)
+        fig.text(x + width / 2, .988, title, weight="normal", ha="center", va="top")
         tables = scores.pivot(index=["model", "method"], columns="arm", values=metric)
         for row, (model, name) in enumerate(MODELS.items()):
             y = .114 + row * .200
@@ -63,17 +63,16 @@ def main():
             ax.set_xticks(range(4), list(ARMS.values()) if row == 0 else [""] * 4)
             ax.xaxis.tick_top()
             ax.set_yticks(range(4), list(METHODS.values()) if col == 0 else [""] * 4)
-            ax.tick_params(length=0, labelsize=6.2, pad=2)
+            ax.tick_params(length=0, pad=2)
             ax.set_xticks(np.arange(5) - .5, minor=True)
             ax.set_yticks(np.arange(5) - .5, minor=True)
             ax.tick_params(which="minor", length=0)
             ax.grid(which="minor", color="white", lw=.9)
             ax.set_frame_on(False)
             for (i, j), value in np.ndenumerate(values):
-                ax.text(j, i, f"{value:.1f}", ha="center", va="center", fontsize=6.5)
+                ax.text(j, i, f"{value:.1f}", ha="center", va="center")
         bar = axes(fig, x, .91, width, .015)
         fig.colorbar(image, cax=bar, orientation="horizontal", ticks=np.arange(0, limit + 1, 20)).outline.set_visible(False)
-        bar.tick_params(labelsize=6.2)
     save(fig, args.output)
 
 

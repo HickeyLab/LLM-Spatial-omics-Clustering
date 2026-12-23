@@ -2,21 +2,12 @@
 
 import argparse
 import csv
-from hashlib import sha256
-from io import BytesIO
 from pathlib import Path
-import subprocess
 
-from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFont
-
-import figure_4_typography as typography
+from PIL import Image, ImageColor, ImageDraw, ImageFont
 
 
 PACKAGE = Path(__file__).resolve().parent
-BASELINE_REF = "d5f0ab33623fb79b9106555dc406117a17fe6e2e"
-TYPOGRAPHY_SOURCE_REF = "1d79d5206b2886e266efc675176710122a3823de"
-TYPOGRAPHY_SOURCE_A_B_SHA256 = "8d34173b5002e18323b1de09b6129e2dad655231e8e49b358358167f6806b642"
-CONTINUATION_SHA256 = "5bb9ad43bcdcb330350800499152d35b8b7b3749449ae3012be69fee5cc10f15"
 WIDTH, HEIGHT = 3810, 3472
 DPI = 599.9988, 599.9988
 MAP_HEIGHT, ASSEMBLY_GAP = 1794, 28
@@ -43,17 +34,6 @@ INK = "#172321"
 SUBTLE_INK = "#4a5854"
 DIVIDER = "#65746e"
 ROLE_MARKER = "#9b501f"
-
-
-def baseline_image(file, expected_sha256, ref=BASELINE_REF):
-    relative_path = f"figures/current_manuscript/PNG/{file}"
-    data = subprocess.check_output(
-        ["git", "show", f"{ref}:{relative_path}"], cwd=PACKAGE
-    )
-    if sha256(data).hexdigest() != expected_sha256:
-        raise ValueError(f"Unexpected baseline checksum for {file}.")
-    with Image.open(BytesIO(data)) as image:
-        return image.copy()
 
 
 def score_rows(path):
@@ -154,15 +134,21 @@ def legend(draw, top, font, show_missing):
         draw.text((x, ramp_top + 57), str(value), font=font, fill=INK, anchor="mm")
 
 
-def paint_heatmap(workflow, hubmap, external, font_dir):
+def paint_heatmap(workflow, hubmap, external, font_dir, artwork):
     canvas = Image.new("RGB", (WIDTH, HEIGHT), "white")
     top_band = workflow.crop((0, 0, WIDTH, WORKFLOW_BOTTOM))
     canvas.paste(top_band, (0, 0))
     draw = ImageDraw.Draw(canvas)
     regular_path, bold_path = font_dir / "Arial.ttf", font_dir / "Arial Bold.ttf"
-    font = ImageFont.truetype(regular_path, 46)
-    flag = ImageFont.truetype(bold_path, 67)
-    legend_font = ImageFont.truetype(regular_path, 46)
+    font = ImageFont.truetype(regular_path, 5 * WIDTH / artwork.width)
+    flag = ImageFont.truetype(bold_path, 8 * WIDTH / artwork.width)
+    legend_font = font
+
+    def place(xy, text, font, fill, anchor):
+        artwork.text(xy[0] / artwork.scale, xy[1] / artwork.scale, text,
+                     {"lm": "l", "rm": "r", "mm": "c"}[anchor],
+                     bold=font is flag, color=fill)
+    draw.text = place
     draw.text((285, 733), "B", font=flag, fill="black", anchor="lm")
     for index, (_, lines) in enumerate(METHODS):
         for line_index, line in enumerate(lines):
@@ -179,61 +165,15 @@ def paint_heatmap(workflow, hubmap, external, font_dir):
     return canvas
 
 
-def relabel_map(baseline, font_dir):
-    old_letter = (280, 31, 322, 70)
-    old_heading = (2000, 116, 2559, 167)
-    scale_suffix = (593, 1688, 810, 1730)
-    result = baseline.copy()
-    draw = ImageDraw.Draw(result)
-    draw.rectangle(old_letter, fill="white")
-    draw.rectangle(old_heading, fill="white")
-    draw.rectangle(scale_suffix, fill="white")
-    font = ImageFont.truetype(font_dir / "Arial Bold.ttf", 43)
-    draw.text((284, 35), "C", font=font, fill="black", anchor="lt")
-    heading_font = ImageFont.truetype(font_dir / "Arial.ttf", 42)
-    draw.text((2280, 141), "Leiden–Astra", font=heading_font, fill="black", anchor="mm")
-    difference = ImageChops.difference(baseline.convert("RGB"), result.convert("RGB"))
-    for box in (old_letter, old_heading, scale_suffix):
-        if not difference.crop(box).getbbox():
-            raise ValueError("A requested map label change is missing.")
-        ImageDraw.Draw(difference).rectangle(box, fill="black")
-    if difference.getbbox() or baseline.getchannel("A").tobytes() != result.getchannel("A").tobytes():
-        raise ValueError("The map relabeling changed pixels outside its text labels.")
-    return result
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scores", type=Path, default=PACKAGE / "Figure_4_benchmark_scores.csv")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--font-dir", type=Path, default=Path("/System/Library/Fonts/Supplemental"))
     args = parser.parse_args()
-    hubmap, external = score_rows(args.scores)
-    workflow_image = Image.open(PACKAGE / "PNG" / "Figure_4.png").convert("RGB")
-    map_path = PACKAGE / "PNG" / "Figure_4_Continuation.png"
-    map_bytes = map_path.read_bytes()
-    if sha256(map_bytes).hexdigest() != CONTINUATION_SHA256:
-        raise ValueError("Unexpected Figure 4C artwork.")
-    map_image = Image.open(BytesIO(map_bytes))
-    if workflow_image.size != (WIDTH, HEIGHT) or map_image.size != (3960, 1864):
-        raise ValueError("Unexpected dimensions for existing Figure 4 artwork.")
-
-    workflow = workflow_image.crop((0, 0, WIDTH, WORKFLOW_BOTTOM))
-    figure = paint_heatmap(workflow, hubmap, external, args.font_dir)
-    continuation = map_image.convert("RGB").resize((WIDTH, MAP_HEIGHT), Image.Resampling.LANCZOS)
-    combined = Image.new("RGB", (WIDTH, HEIGHT + ASSEMBLY_GAP + MAP_HEIGHT), "white")
-    combined.paste(figure, (0, 0))
-    combined.paste(continuation, (0, HEIGHT + ASSEMBLY_GAP))
-
-    args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / map_path.name).write_bytes(map_bytes)
-    outputs = {
-        "Figure_4.png": figure,
-        "Figure_4_Complete.png": combined,
-        "Figure_4B.png": figure.crop((0, WORKFLOW_BOTTOM, WIDTH, HEIGHT)),
-    }
-    for filename, image in outputs.items():
-        image.save(args.output / filename, dpi=DPI, optimize=True)
+    import render_print_figures
+    render_print_figures.FONT_DIR = args.font_dir
+    render_print_figures.render_four(args.output, args.scores)
 
 
 if __name__ == "__main__":

@@ -9,6 +9,26 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class SupplementaryFigureLabelTests(unittest.TestCase):
+    def test_print_sizes_and_widths_cover_every_placement(self):
+        import ast
+        directory = ROOT / "figures/current_manuscript"
+        manifest = json.loads((directory / "Figure_manifest.json").read_text())
+        self.assertEqual(manifest["typography"], {
+            "family": "Arial", "regular_pt": 5, "bold_panel_letter_pt": 8,
+        })
+        # Read constants without requiring the optional plotting environment.
+        tree = ast.parse((directory / "render_print_figures.py").read_text())
+        widths = next(ast.literal_eval(node.value) for node in tree.body
+                      if isinstance(node, ast.Assign) and node.targets[0].id == "WIDTHS")
+        self.assertEqual(widths, {
+            Path(row["filename"]).stem.removeprefix("Figure_"): row["manuscript_width_pt"]
+            for row in manifest["files"]
+        })
+        self.assertTrue(all(width > 0 for width in widths.values()))
+        assembled = manifest["assembled_figures"]["4"]
+        self.assertEqual(hashlib.sha256((directory / assembled["filename"]).read_bytes()).hexdigest(),
+                         assembled["sha256"])
+
     def test_native_inventory_has_the_expected_supplementary_notebooks(self):
         records = json.loads((ROOT / 'configs/manuscript_inventory.json').read_text())['figures']
         paths = []
