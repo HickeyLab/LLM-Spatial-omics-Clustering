@@ -1,4 +1,4 @@
-"""Tabulate the B004 25-label analyses and replay the corresponding 23-label tables."""
+"""Build B004 manuscript tables from saved scores for each label set."""
 from pathlib import Path
 import csv,itertools,argparse
 import pandas as pd

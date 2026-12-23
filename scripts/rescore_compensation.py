@@ -1,4 +1,4 @@
-"""Replay B004 compensation using stored Leiden clusters, H5AD centroids and 23/25 labels."""
+"""Replay B004 compensation using stored Leiden clusters and H5AD centroids."""
 from rescore_b004 import P, counts, confusion
 import argparse, h5py, pandas as pd, numpy as np
 from pathlib import Path
