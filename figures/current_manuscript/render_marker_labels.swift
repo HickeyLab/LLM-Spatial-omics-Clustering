@@ -1,4 +1,4 @@
-// Typeset the Figure 3A workflow and Figure S6A color key on macOS.
+// Typeset the Figure 3A workflow and Figure S6A color key and marker axis on macOS.
 // Run from the repository root with Swift and a checkout containing the source commit.
 // swift figures/current_manuscript/render_marker_labels.swift OUTPUT_DIRECTORY
 import AppKit
@@ -19,6 +19,30 @@ struct Label {
         self.text = text
         self.size = size
         self.baseline = baseline
+    }
+}
+
+// The frozen dot plot has one column per marker in the B004 profile order.
+func drawMarkerAxis(_ canvas: CGContext) throws {
+    let path = "data/frozen/clustering47_primary_20261108/marker_columns.json"
+    let markers = try JSONDecoder().decode([String].self, from: Data(contentsOf: URL(fileURLWithPath: path)))
+    precondition(markers.count == 47 && Set(markers).count == 47)
+    let font = NSFont(name: "Arial", size: 45)!
+    let top = CGFloat(canvas.height) - 1550
+    let pitch: CGFloat = 68.256
+    canvas.setFillColor(gray: 1, alpha: 1)
+    canvas.fill(CGRect(x: 665, y: top - 195, width: 3210, height: 200))
+    for (index, marker) in markers.enumerated() {
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: marker,
+            attributes: [.font: font, .foregroundColor: NSColor.black]))
+        let bounds = CTLineGetBoundsWithOptions(line, [.useGlyphPathBounds])
+        precondition(bounds.height < pitch - 8 && bounds.width < 360)
+        canvas.saveGState()
+        canvas.translateBy(x: (699.5 + CGFloat(index) * pitch).rounded(), y: top)
+        canvas.rotate(by: .pi / 2)
+        canvas.textPosition = CGPoint(x: -bounds.maxX, y: -bounds.midY)
+        CTLineDraw(line, canvas)
+        canvas.restoreGState()
     }
 }
 
@@ -54,6 +78,7 @@ func render(_ number: String, _ hash: String, _ labels: [Label]) throws {
         canvas.textPosition = origin
         CTLineDraw(line, canvas)
     }
+    if number == "S6" { try drawMarkerAxis(canvas) }
     let target = CGImageDestinationCreateWithURL(output.appendingPathComponent(name) as CFURL, "public.png" as CFString, 1, nil)!
     CGImageDestinationAddImage(target, canvas.makeImage()!, [kCGImagePropertyDPIWidth: 440, kCGImagePropertyDPIHeight: 440] as CFDictionary)
     precondition(CGImageDestinationFinalize(target))
