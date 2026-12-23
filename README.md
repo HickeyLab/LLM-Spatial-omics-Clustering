@@ -29,7 +29,7 @@ python -m pip install -r requirements-reviewer47.txt
 python -B scripts/replay_completed_reviewer47.py --output outputs/manuscript_replay/reviewer47_completed_replay
 ```
 
-Use a fresh output directory. The new `verification.json` should record **71 completed sets**, **284 accepted logical requests**, and **20,076 cluster predictions**. The [reproduction guide](docs/manuscript_reproduction.md) explains how this replay relates to the current 23-label evidence. The [environment guide](docs/environments.md) maps each workflow to its dependencies.
+Use a fresh output directory. The new `verification.json` should record **71 completed sets**, **284 accepted logical requests**, and **20,076 cluster predictions**. The [reproduction guide](docs/manuscript_reproduction.md) explains how this replay relates to the current 25-label results. The [environment guide](docs/environments.md) maps each workflow to its dependencies.
 
 <a name="annotate-your-dataset"></a>
 
