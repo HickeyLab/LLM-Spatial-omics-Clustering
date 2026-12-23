@@ -20,7 +20,7 @@ later Claude results or newly generated predictions.
 The [replay contract](../configs/figure_04_historical_claude.json) pins the
 cluster table, count audit, compressed assignments, decompressed assignment
 identity and reference H5AD. Every cluster is independently checked against
-the reference under both the historical 21-label vocabulary and original 28
+the reference under both the historical 21-label vocabulary and the 28
 labels. The 220,082 keys must be unique and match exactly across inputs.
 All eight tissue regions come from donor B004.
 
@@ -35,8 +35,8 @@ For the historical vocabulary, the replay must recover:
 | Minority-label matches retained | 7,486 |
 
 Historical harmonization includes Paneth to Neuroendocrine, M1 to M2
-macrophage and NK to CD7+ Immune. The original-28 comparison uses exactly the
-same original predictions and is a vocabulary-mismatch diagnostic. These
+macrophage and NK to CD7+ Immune. The 28-label comparison uses exactly the
+same predictions and is a vocabulary-mismatch diagnostic. These
 historical results are descriptive reference-agreement measurements on a
 retrospectively selected partition. They do not establish biological
 correctness or causal attribution of errors to pipeline stages.

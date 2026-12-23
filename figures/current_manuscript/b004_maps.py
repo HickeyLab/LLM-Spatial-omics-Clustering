@@ -1,4 +1,4 @@
-"""Render Figure 3E from the original predictions, with a shared physical scale."""
+"""Render Figure 3E from the B004 predictions, with a shared physical scale."""
 
 import csv
 import gzip

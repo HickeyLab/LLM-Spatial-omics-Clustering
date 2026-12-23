@@ -1,4 +1,4 @@
-"""Keep all current B004 comparisons tied to the same original DeepSeek calls."""
+"""Keep all current B004 comparisons tied to the same DeepSeek calls."""
 
 import csv
 import gzip

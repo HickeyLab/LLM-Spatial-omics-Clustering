@@ -33,7 +33,7 @@ python scripts/render_figure_s07.py --pdf /tmp/Figure_S7.pdf
 
 This renderer only reads the frozen table. It does not call models, fit
 classifiers, select parameters or rescore predictions. The original builder's
-human-facing labels and palette are aligned, while original saved results and
+human-facing labels and palette are aligned, while saved results and
 protocol keys are preserved. See `figure_s07_source_audit.json` for source hashes
 and a denominator check using an invalid prediction.
 

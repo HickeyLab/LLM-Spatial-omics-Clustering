@@ -1,4 +1,4 @@
-"""Draw Figure S8 using the original B004 predictions rescored with 25 labels."""
+"""Draw Figure S8 using the B004 predictions rescored with 25 labels."""
 
 import argparse
 from pathlib import Path

@@ -31,9 +31,9 @@ The canonical benchmark method names are unchanged.
 All declared grids and selected numbers are retained. Grid cardinalities are
 1,152 for FlowSOM and 960 each for Leiden, SpatialSort and the legacy PIXIE-style
 export. The caption describes declared grids and recorded selections. It does
-not assert that these selected export settings were used for the original benchmark.
+not assert that these selected export settings were used for the benchmark.
 
-## Archived original prompts
+## Archived prompts
 
 All 179 contributing request records were read from their recorded response or
 failure-evidence files and matched against the stored source-file and prompt
@@ -46,7 +46,7 @@ verifies their contributing prompt contents without reexecuting any model.
 
 These records do not support the artwork statement “Selected V3 parameters used
 for benchmark.” It is replaced by “Recorded marker-name-list export parameters.”
-A claim about a particular export setting being used in the original benchmark
+A claim about a particular export setting being used in the benchmark
 would require a verified link from that setting to the archived model-visible
 request. No such link is asserted here. The separate controlled revision's
 marker-choice experiments are outside the scope of Table S3 and are unchanged.
