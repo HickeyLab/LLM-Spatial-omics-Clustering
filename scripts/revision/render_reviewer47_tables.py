@@ -60,7 +60,7 @@ TABLE_NOTES = {
         "configurations are reported separately for PIXIE."
     ),
     "S6a": (
-        "Means are the transformed and standardized cluster-level marker-expression means defined in "
+        "Marker means are standardized cluster averages of transformed expression as defined in "
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Values are single-run outcomes averaged equally across the two B004 test regions. "
         "Paired changes subtract agreement using all-marker means from agreement using all-marker means "
@@ -75,10 +75,10 @@ TABLE_NOTES = {
         "OpenAI and OpenRouter bindings, routes, attempt status, usage and confirmed charges for each "
         "physical generation. Requests and recoveries are linked to prompt, parser and source hashes. "
         "Requested output ceilings are distinct from observed token use, and recoveries do not provide "
-        "independent repetitions."
+        "independent runs."
     ),
     "S8": (
-        "Means are the transformed and standardized cluster-level marker-expression means defined in "
+        "Marker means are standardized cluster averages of transformed expression as defined in "
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Reference agreement and macro-F1 calculated using the original 28-label vocabulary "
         "average the two B004 test regions equally. All planned cluster predictions were delivered. Each "
@@ -94,7 +94,7 @@ TABLE_NOTES = {
         "5.5 is Claude Opus 5.5, and Astra is GPT-6 Astra."
     ),
     "S10": (
-        "Means are the transformed and standardized cluster-level marker-expression means defined in "
+        "Marker means are standardized cluster averages of transformed expression as defined in "
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Classifiers used cell-level reference labels from the B004 training regions, "
         "providing richer supervision than the LLM prompts. Hyperparameters were selected in the "
@@ -278,7 +278,7 @@ def table_specs():
             for arm in ["all_means", "all_means_fractions"]:
                 r = data[data.method.eq(method) & data.classifier.eq(classifier) & data.arm.eq(arm)].iloc[0]
                 rows.append([METHOD_LABELS[method], label, ARM_LABELS[arm], number(r.reference_agreement, scale=100, digits=2), number(r.macro_f1)])
-    add("S10", "Conventional B004 annotation classifiers", rows, [18, 22, 27, 18, 15],
+    add("S10", "Supervised classifiers for B004 annotation", rows, [18, 22, 27, 18, 15],
         [3, 4], [path], TABLE_NOTES["S10"])
 
     path = checked_path(REVIEWER, "granularity/equal_test_region_metrics.csv")

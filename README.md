@@ -1,9 +1,9 @@
 # Evaluation of Clustering Methods and Large Language Models for Spatial Proteomic Cell Type Annotation
 
-This repository accompanies the Hickey Lab study of cell type annotation in spatial proteomics. The study compares unsupervised clustering methods, tests how large language models label clusters from marker profiles, and evaluates the resulting labels against expert references. The manuscript evidence includes the B004 benchmark, HuBMAP donor transfer, and 23 external cohorts.
+This repository accompanies the Hickey Lab study of cell type annotation in spatial proteomics. The study compares unsupervised clustering methods, tests how large language models label clusters using marker representations, and evaluates the resulting labels against expert references. The manuscript evidence includes the B004 benchmark, HuBMAP donor transfer, and 23 external cohorts.
 
 - **[Replay the B004 benchmark](#replay-the-b004-benchmark)** to reproduce scores from saved 28-label results and write `verification.json`.
-- **[Annotate your clusters](docs/annotation.md)** to preview a run locally from a cluster-profile CSV or clustered AnnData, then submit it to populate `annotations.csv` with labels and statuses.
+- **[Annotate your clusters](docs/annotation.md)** to preview a run locally from a CSV of marker representations or clustered AnnData, then submit it to populate `annotations.csv` with labels and statuses.
 
 [Reproduce the 25-label HuBMAP results](docs/hubmap25.md) for 2,103,663 eligible cells across eight donors. The original 28-label B004 benchmark remains available below.
 
@@ -35,7 +35,7 @@ Use a fresh output directory. The new `verification.json` should record **71 com
 
 ## Annotate your clusters
 
-Use the [annotation quickstart](docs/annotation.md) to label existing clusters from a marker-profile CSV or clustered AnnData. Install the command from a versioned checkout, then prepare and inspect a run locally. Submit it to the OpenAI Responses API when ready. The [paired synthetic example](examples/annotation/) shows how both formats produce the same cluster profiles.
+Use the [annotation quickstart](docs/annotation.md) to label existing clusters from a CSV of marker representations or clustered AnnData. Install the command from a versioned checkout, then prepare and inspect a run locally. Submit it to the OpenAI Responses API when ready. The [paired synthetic example](examples/annotation/) shows how both formats produce the same marker representations.
 
 ## Current manuscript figures
 

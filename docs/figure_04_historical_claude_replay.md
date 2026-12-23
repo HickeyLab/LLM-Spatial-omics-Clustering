@@ -36,7 +36,7 @@ For the historical vocabulary, the replay must recover:
 
 Historical harmonization includes Paneth to Neuroendocrine, M1 to M2
 macrophage and NK to CD7+ Immune. The original-28 comparison uses exactly the
-same historical predictions and is a vocabulary-mismatch diagnostic. These
+same original predictions and is a vocabulary-mismatch diagnostic. These
 historical results are descriptive reference-agreement measurements on a
 retrospectively selected partition. They do not establish biological
 correctness or causal attribution of errors to pipeline stages.

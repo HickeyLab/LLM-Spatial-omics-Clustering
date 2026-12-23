@@ -12,7 +12,7 @@ def _parser():
     parser = ArgumentParser(prog="cell-masks", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     plan = commands.add_parser("prepare", help="validate input and create a local preview")
-    plan.add_argument("input", type=Path, help="cluster-profile CSV or clustered H5AD")
+    plan.add_argument("input", type=Path, help="CSV of marker representations or clustered H5AD")
     plan.add_argument("--labels", type=Path, required=True, help="JSON file of allowed label names")
     plan.add_argument("--output", type=Path, required=True, help="new local run directory")
     plan.add_argument("--scale", required=True, help="measurement scale of the processed values")

@@ -62,7 +62,7 @@ def main():
     noise = pd.read_csv(SOURCE / 'repeat_disagreement_summary.csv')
     label_share = abs(receipt['overall_equal_comparison_mean']['label_contribution_pp'] / receipt['overall_equal_comparison_mean']['total_change_pp'])
     lines = [
-        'Offline decomposition of the paired representation experiment', '',
+        'Offline decomposition of paired comparisons of marker representations', '',
         'Across 16 equally weighted model-partition comparisons, mean reference agreement changed by -9.72 percentage points. The exact accounting is -7.67 points from changes on cells where both arms returned valid labels and -2.05 points from net differences in delivery. The label term accounts for approximately ' + f'{label_share:.1%}' + ' of that net average decline. This is an accounting share, not an estimate of what repairing missing responses would recover.', '',
         'The original metric is preserved: equal means over two test regions, followed by three runs. It is not a pooled-cell decomposition. The label and delivery terms reconcile for every region, run and comparison.', '',
         'Per model, averaged equally over the four clustering partitions:',
@@ -74,7 +74,7 @@ def main():
         'Raw failure diagnosis: Claude means-plus-fractions has 12 malformed-JSON batches, losing all 75 scheduled cluster annotations in each. Its other missing outputs are invalid label codes, missing IDs and a duplicate ID. No response was flagged with a non-stop finish reason: all 384 have finish_reason=stop. Therefore the saved metadata do not support a claim of reported output-token-limit truncation.', '',
         'Mean prompt-token counts grew by approximately 66% to 86% depending on model. A longer and numerically different input is an observed change, but attention overload, semantic confusion and over-weighting of fractions remain hypotheses, not established mechanisms.', '',
         'On the same cells with all six labels available, cross-representation disagreement exceeds within-representation disagreement in all 16 comparisons. This supports a representation-associated shift beyond ordinary repeat disagreement in this sample, but three repeats do not establish a general causal mechanism.', '',
-        'Fraction values are processed X>0 numerical summaries. They are not validated biological marker-positive fractions. The saved outputs do not establish whether models misread their scale, over-weighted them, or applied different biological heuristics.', '',
+        'Fraction values are processed X>0 numerical summaries. They are not validated measures of biological marker positivity. The saved outputs do not establish whether models misread their scale, over-weighted them, or applied different biological heuristics.', '',
         'Conditional both-valid agreement is reported on the same paired cells, but that is a selected delivered subset. Delivery accounting does not reveal the predictions that would have appeared in failed responses. Agreement is with the existing reference, not independently validated biological correctness. The study uses one previously examined donor.', '',
         'No new inference, retries, fitting or network access was used. Original experiment files remain unchanged.',
     ]

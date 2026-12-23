@@ -38,7 +38,7 @@ Calculate the fraction of processed measurements strictly above zero before tran
 | `all_means` | All 47 training-standardized marker means |
 | `all_means_fractions` | Exactly the same means plus the 47 fractions |
 
-Within each pair, preserve memberships, opaque query IDs, marker and cluster order, batch boundaries, ontology, means, prompt, parser, provider and generation settings. Only the fractions matrix changes. Prompts contain no reference labels or profiles, clustering-method names, neighborhood summaries, tools or web access. Full-cohort cluster profiles include training and evaluation cells, making this a transductive study of previously examined B004 data.
+Within each pair, preserve memberships, opaque query IDs, marker and cluster order, batch boundaries, ontology, means, prompt, parser, provider and generation settings. Only the fractions matrix changes. Prompts contain no reference labels or profiles, clustering-method names, neighborhood summaries, tools or web access. Full-cohort marker representations include training and evaluation cells, making this a transductive study of previously examined B004 data.
 
 ## Models, transport and request counts
 

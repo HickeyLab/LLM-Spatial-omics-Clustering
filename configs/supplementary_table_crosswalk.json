@@ -1,6 +1,6 @@
 {
   "schema": "manuscript.current_supplementary_table_crosswalk.v2",
-  "updated_date": "2026-12-19",
+  "updated_date": "2026-12-23",
   "policy": "Tables S1–S8 and the two file-only Table S9 companions are listed by path and SHA-256. Source Data lists files moved out of the manuscript. Frozen inputs and release snapshots preserve their source labels.",
   "archive_crosswalk": "data/historical/annotation47_pre_scoring_20261110/configs/supplementary_table_crosswalk.json",
   "tables": [
@@ -14,7 +14,7 @@
       "current_label": "S2",
       "filename": "Table_S2.csv",
       "path": "docs/tables/current_manuscript/Table_S2.csv",
-      "sha256": "8e65503d48bd630ae43be3724a8506a0f945d73d0030fdec3faba7cd8dd960ae"
+      "sha256": "509b4dd57b3164e9bc4f14a8c20f9dabe03d9567a19de6e21220239d6bacd53c"
     },
     {
       "current_label": "S3",
@@ -38,13 +38,13 @@
       "current_label": "S6",
       "filename": "Table_S6.csv",
       "path": "docs/tables/current_manuscript/Table_S6.csv",
-      "sha256": "a3e10959c06f81845d373be6c1bdab9102c353b87acb32b22009a1cb1996bb16"
+      "sha256": "7ec77b2f246318475356e121a4ed3a17a641dbc5dd7b28273e9d295bd25baec0"
     },
     {
       "current_label": "S7",
       "filename": "Table_S7.csv",
       "path": "docs/tables/current_manuscript/Table_S7.csv",
-      "sha256": "23c914fd4e7c67dcafd592d77100cebb6a4c8d4b96f99e6f1884ff19889adbc5"
+      "sha256": "dfaf817d995cd5d86d0732f010a483b3ab28bb5e96dcf4a65d5b0e4c528c3b54"
     },
     {
       "current_label": "S8",

@@ -12,4 +12,4 @@ The classical runs used XGBoost 3.4.1 and scikit-learn 1.9.1 with seed 20261123.
 
 The [expansion screening record](Figure_4C_external_screen.csv) lists all 14 candidates considered for the four added rows. Four reached the 70% reference-agreement cutoff in the archived screening run, and nine had agreement below it. Meyer TNBC was screened out at its cluster-majority upper bound of 36.82%, so its model agreement is blank.
 
-The archived scNym compatibility checks found that the released workflow expects nonnegative log1p(CPM) values, while the normalized marker matrices contain signed values. The expansion ran the six supervised methods shown in Figure 4B.
+The archived scNym compatibility checks found that the released workflow expects nonnegative log1p(CPM) values, while the normalized marker matrices contain signed values. The expansion ran the six supervised classifiers shown in Figure 4B.

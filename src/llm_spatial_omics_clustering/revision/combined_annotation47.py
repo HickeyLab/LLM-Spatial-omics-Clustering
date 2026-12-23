@@ -105,7 +105,7 @@ def validate_paired_evidence(protocol, means_arm, fractions_arm):
 
 
 def validate_request_ids(requests):
-    """Independent repetitions and arms cannot share a request record."""
+    """Independent runs and arms cannot share a request record."""
     seen_ids, seen_observations = set(), set()
     for r in requests:
         observation = tuple(r[k] for k in ['method', 'model_family', 'arm', 'repeat', 'batch'])

@@ -1,10 +1,10 @@
 # HuBMAP annotation with 25 labels
 
-GPT-6.3 Astra achieved **63.48%** mean reference agreement across eight donors. The cluster-majority upper bound was 74.94%. Across the seven donors held out of supervised training, Astra averaged 63.78% and Seurat 74.19%. The [benchmark table](../figures/current_manuscript/Figure_4_benchmark_scores.csv) retains all 23 external cohorts under their original protocols.
+GPT-6.3 Astra achieved **63.48%** mean reference agreement across eight donors. The cluster-majority upper bound was 74.94%. Across the seven held-out HuBMAP donors, Astra averaged 63.78% and Seurat 74.19%. The [benchmark table](../figures/current_manuscript/Figure_4_benchmark_scores.csv) retains all 23 external cohorts under their original protocols.
 
 ## How the 28 reference categories map to 25 labels
 
-We excluded cells labeled Noise, combined CD36 high Endothelial and CD36 low Endothelial as Endothelial, and combined CD49a+ Smooth muscle and Smooth muscle as Smooth muscle. The [crosswalk](hubmap25/labels.json) applies to both reference labels and saved predictions. It keeps M1 macrophages, M2 macrophages and NK cells distinct and retains ITLN+ Epithelial and PDPN+ Stromal as separate categories.
+We excluded cells labeled Noise, combined CD36 high Endothelial and CD36 low Endothelial as Endothelial, and combined CD49a+ Smooth muscle and Smooth muscle as Smooth muscle. The [crosswalk](hubmap25/labels.json) applies to both reference labels and original predictions. It keeps M1 macrophages, M2 macrophages and NK cells distinct and retains ITLN+ Epithelial and PDPN+ Stromal as separate categories.
 
 | Reference population | Eligible cells | ITLN+ Epithelial | PDPN+ Stromal |
 | --- | ---: | ---: | ---: |

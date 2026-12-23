@@ -195,7 +195,7 @@ def figure_s4(out):
     plt.setp(a.get_xticklabels(),rotation=90)
     a.tick_params(length=0)
     for edge in a.spines.values():edge.set_visible(False)
-    colorbar(f,dots,(73,17,1.7,25),"Mean marker expression\nScaled per marker",ticks=[0,1],orientation="vertical")
+    colorbar(f,dots,(73,17,1.7,25),"Marker means\nScaled per marker",ticks=[0,1],orientation="vertical")
     leg=axes(f,71,53,10,15);leg.set_axis_off();leg.set(xlim=(0,1),ylim=(0,1))
     for y,v in zip([.8,.5,.2],[25,50,75]):leg.scatter([.25],[y],s=.02+3*v/100,color="#aaaaaa");leg.text(.55,y,str(v),fontsize=5.5,va="center")
     text(f,72,72,"Cells with stored\nmarker value > 0 (%)",size=5.5)

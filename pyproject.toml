@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "llm-spatial-omics-clustering"
 version = "0.1.0"
-description = "Annotate spatial-omics cluster profiles with the OpenAI Responses API"
+description = "Annotate spatial-omics clusters from marker representations with the OpenAI Responses API"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = ["openai>=2,<3"]

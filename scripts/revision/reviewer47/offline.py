@@ -136,7 +136,7 @@ def load_bundle(path: Path | str, *, include_reference_labels=True) -> Bundle:
         if list(frame.columns) != ["method", "cluster_id", "n_cells", *markers]:
             raise ValueError(f"Missing or reordered markers in {filename}")
         if frame[["method", "cluster_id"]].duplicated().any():
-            raise ValueError("Duplicate cluster profiles")
+            raise ValueError("Duplicate marker representations for clusters")
         if set(frame.method) != set(METHODS) or not np.isfinite(frame[markers].to_numpy()).all():
             raise ValueError("Incorrect profile method coverage or nonfinite values")
         if name == "fractions" and not frame[markers].apply(lambda x: x.between(0, 1)).all().all():

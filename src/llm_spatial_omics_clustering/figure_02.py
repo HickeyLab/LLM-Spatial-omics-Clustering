@@ -2,7 +2,7 @@
 
 Panel B reports the raw non-Noise B004 reference-label distribution. Panel D
 uses one B004 embedding and colors it by either the H5AD reference label or
-each method's cluster-majority reference label. It deliberately keeps
+each method's reference-majority label. It deliberately keeps
 method-specific clustering assignments separate from the visual UMAP.
 
 Panel E evaluates the same method assignments region by region.  It maps a
@@ -110,7 +110,7 @@ class PanelGData:
 
 @dataclass(frozen=True)
 class PanelIData:
-    """Marker summaries and selected-cell totals for Panel I's CD8+ T groups."""
+    """Marker representations and selected-cell totals for Panel I's CD8+ T groups."""
 
     summaries: pd.DataFrame
     marker_names: tuple[str, ...]
@@ -905,7 +905,7 @@ def _weighted_f1_by_reference_class(
     )
     predicted = region[cluster_column].map(majority_by_cluster)
     if predicted.isna().any():
-        raise Figure02ValidationError("A Panel E cluster could not be assigned a majority reference label")
+        raise Figure02ValidationError("A Panel E cluster could not be assigned a reference-majority label")
 
     weighted_sum = 0.0
     weight_total = 0
@@ -1364,7 +1364,7 @@ def _majority_predictions(
     )
     predicted = cells[method_key].map(majority_by_cluster)
     if predicted.isna().any():
-        raise Figure02ValidationError(f"No majority reference label for a {method_key} cluster")
+        raise Figure02ValidationError(f"No reference-majority label for a {method_key} cluster")
     return predicted.astype(str)
 
 
@@ -1984,7 +1984,7 @@ def render_panel_c(
     fig.text(
         float(style.get("title_x", 0.55)),
         float(style.get("title_y", 0.93)),
-        str(style.get("title", "Reference annotations")),
+        str(style.get("title", "Reference labels")),
         fontsize=float(style.get("title_fontsize", 20)),
         ha="center",
         va="top",
@@ -2549,7 +2549,7 @@ def render_panel_j(
                 spine.set_linewidth(float(style.get("frame_linewidth", 0.5)))
             if row_index == 0:
                 axis.set_title(
-                    "Reference annotations" if label_column == "Ground Truth" else label_column,
+                    "Reference labels" if label_column == "Ground Truth" else label_column,
                     fontsize=float(style.get("column_title_fontsize", 10)),
                     pad=float(style.get("column_title_pad", 7)),
                 )
@@ -2617,7 +2617,7 @@ def render_panel_d(
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     panel_order = ["Ground Truth", "leiden", "flowsom", "spatialsort", "pixie"]
-    panel_titles = ["Reference annotations", "Leiden", "FlowSOM", "SpatialSort", "PIXIE"]
+    panel_titles = ["Reference labels", "Leiden", "FlowSOM", "SpatialSort", "PIXIE"]
     colors = dict(color_map or default_color_map(panel_table["Ground Truth"].astype(str)))
     colors.setdefault("Unassigned", "#808080")
     fig, axes = plt.subplots(1, len(panel_order), figsize=(16.4, 6.7))
