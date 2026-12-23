@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v2",
-  "created_utc": "2026-12-23T17:35:44.327903+00:00",
+  "created_utc": "2026-12-23T18:12:00.202981+00:00",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "1–4 and S1–S12",
@@ -41,8 +41,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "9edb7de3c11ca8233ae72d690e23d567f84733c29cd19a37e0c3a2654ddc0a59",
-      "bytes": 3370055,
+      "sha256": "2b9a037cda3b119ab1f5be9adbb4caf5125cc0c8fad2e52d94136f81d5fb77e9",
+      "bytes": 3202407,
       "dimensions_px": [
         3960,
         3684
@@ -217,8 +217,8 @@
       "current_figure": "S7",
       "part": null,
       "filename": "PNG/Figure_S7.png",
-      "sha256": "baf68349c4e94d5e4ef3d5da03e50c9751ba927d6da8a573a24138cf765eb56b",
-      "bytes": 493509,
+      "sha256": "6fab447fc63bc1ba28be7c1023442a814060f664abdceb9e6e99ab3589d6c7a0",
+      "bytes": 493090,
       "dimensions_px": [
         3960,
         2880
@@ -310,7 +310,7 @@
       "manuscript_width_pt": 468.54
     }
   ],
-  "captions_sha256": "940fba60315efda12339502bef524d5b24c7a41869db8975c1a701c93a71e332",
+  "captions_sha256": "5b0befb6fac56cc1b744fed1b51fd594a4bfa0b80697e315e98c935d67ed29a0",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",

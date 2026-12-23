@@ -39,9 +39,6 @@ def load_preds():
   pred[r.method,r.classifier,r.arm][r.cluster_id]=r.pred_label_code
  for r in pd.read_csv(F/'b004_astra_noise_20261120/cluster_predictions.csv',dtype={'cluster_id':str}).itertuples():
   pred['leiden',r.call_id,r.arm][r.cluster_id]=r.label_code
- for r in pd.read_csv(ROOT/'docs/hubmap25/DeepSeek_20261202.csv',dtype={'cluster_id':str}).itertuples():
-  assert pred[r.method,'deepseek',MF][r.cluster_id]==r.archived_label_code
-  pred[r.method,'deepseek_dec02',MF][r.cluster_id]=r.pred_label_code
  return pred
 def run(n,o):
  o.mkdir(exist_ok=True,parents=True)
@@ -93,7 +90,7 @@ def run(n,o):
     result=dict(fixed=u['agreement'],macro_f1=u['macro_f1'],retained=w['agreement'],retained_macro_f1=w['macro_f1'],bound=bound[f])
     reg.append(result);regann.append(dict(**desc,field=f,cells=len(ix),retained_cells=len(keepix),**result))
    rows.append(dict(**desc,cells=len(truth),retained_cells=int(keep.sum()),correct=int((truth==p).sum()),**pd.DataFrame(reg).mean().to_dict()))
-   if arm==MF and fam in FAMILIES+['deepseek_dec02']:
+   if arm==MF and fam in FAMILIES:
     mat=confusion(truth,p,n)
     if m=='leiden' and fam=='anthropic':
      pd.DataFrame(mat,index=names,columns=names+['Noise']).to_csv(o/'opus_confusion.csv')
