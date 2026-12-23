@@ -60,7 +60,7 @@ TABLE_NOTES = {
         "configurations are reported separately for PIXIE."
     ),
     "S6a": (
-        "Marker means are transformed and standardized at the cluster level as described in "
+        "Marker means are standardized cluster averages of transformed expression as defined in "
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Values are single-run outcomes averaged equally across the two B004 test regions. "
         "Paired changes subtract agreement using all-marker means from agreement using all-marker means "
@@ -78,7 +78,7 @@ TABLE_NOTES = {
         "independent runs."
     ),
     "S8": (
-        "Marker means are transformed and standardized at the cluster level as described in "
+        "Marker means are standardized cluster averages of transformed expression as defined in "
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Reference agreement and macro-F1 calculated using the original 28-label vocabulary "
         "average the two B004 test regions equally. All planned cluster predictions were delivered. Each "
@@ -94,7 +94,7 @@ TABLE_NOTES = {
         "5.5 is Claude Opus 5.5, and Astra is GPT-6 Astra."
     ),
     "S10": (
-        "Marker means are transformed and standardized at the cluster level as described in "
+        "Marker means are standardized cluster averages of transformed expression as defined in "
         "Section 2.4. Positive fractions are the per-marker proportions of cells with positive processed "
         "expression. Classifiers used cell-level reference labels from the B004 training regions, "
         "providing richer supervision than the LLM prompts. Hyperparameters were selected in the "
