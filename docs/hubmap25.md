@@ -24,8 +24,11 @@ Run these commands from the repository root with Python 3.12. The verification s
 python3 scripts/verify_hubmap25.py
 python3 scripts/rescore_b004.py results/b004
 python3 scripts/hubmap25_tables.py results/b004 results/tables
+python3 scripts/b004_figure_tables.py results/b004/25 results/figure_tables
 python3 scripts/rescore_compensation.py /path/to/h5ads results/compensation
 ```
+
+The [figure table builder](../scripts/b004_figure_tables.py) reproduces six score and recall files for Figures 3 and S7 in `results/figure_tables/`. The [print renderer](figure_map.md) reads the corresponding files in `figures/current_manuscript/`.
 
 For the manuscript results, use the files in `results/b004/25/` and `results/tables/25/`. In the compensation CSVs, select rows with `n = 25`.
 
@@ -42,7 +45,7 @@ The [prompt](hubmap25/prompt.json) supplied 47 standardized marker means rounded
 
 ## Archived B004 predictions and controls
 
-Original B004 prompts offered 28 labels. The [B004 analyses](hubmap25/b004) rescore saved assignments. Figures 3 and S7 use the [December 2 DeepSeek rerun](hubmap25/DeepSeek_20261202.csv). Figure S8 and Table S3 use the original DeepSeek predictions. We excluded 5,714 cells with the reference label Noise. For [Figure 3B–D](../figures/current_manuscript/figure_3_retained_scores.csv) and Tables S3, S5 and S6, we then excluded predictions of Noise separately for each condition. The number of cells retained depends on the predictions. We calculated reference agreement and macro-F1 within each test region and averaged the two regions equally. Leiden–Astra ranked first on both measures, with 66.87% agreement and 0.4731 macro-F1 among 58,935 retained cells (92.28% of 63,862).
+Original B004 prompts offered 28 labels. The [B004 analyses](hubmap25/b004) rescore saved assignments. For means and positive fractions, the [original DeepSeek predictions](../data/frozen/annotation47_results_20261111/cluster_predictions.csv) supply all four clustering methods in the main comparison (Figure 3), the upper-bound analysis (Figure S7) and the marker representation comparison (Figure S8 and Table S3). We excluded 5,714 cells with the reference label Noise. For [Figure 3B–D](../figures/current_manuscript/figure_3_retained_scores.csv) and Tables S3, S5 and S6, we then excluded predictions of Noise separately for each condition. The number of cells retained depends on the predictions. We calculated reference agreement and macro-F1 within each test region and averaged the two regions equally. Across the 16 combinations, 30,289 to 62,851 cells were retained. Reference agreement ranged from 23.92% to 66.87% and macro-F1 from 0.1486 to 0.4731. Leiden–Astra ranked first on both measures, with 66.87% agreement and 0.4731 macro-F1 among 58,935 retained cells (92.28% of 63,862).
 
 [Figure S8](../figures/current_manuscript/figure_s8_retained_scores.csv) reports agreement among retained cells (`retained`), the percentage retained (100 × `retained_cells` / `cells`), and a sensitivity analysis across all eligible cells (`fixed`). Adding positive fractions increased agreement in nine of 16 comparisons among retained cells. For the sensitivity analysis in Figures S7 and S8, predictions of Noise count as disagreements. Under this rule, Leiden–Astra reached 61.69% agreement and 0.4621 macro-F1, and adding positive fractions improved agreement in eight of 16 comparisons. The [confusion matrices](../figures/current_manuscript/figure_s1_source_data.md) show the excluded predictions of Noise separately. [Counts and scores](hubmap25/b004/annotations.csv) are available for all conditions.
 

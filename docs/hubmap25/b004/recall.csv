@@ -99,31 +99,6 @@ leiden,deepseek,all_means_fractions,Plasma,5141,4769,3589,0.7525686726777102
 leiden,deepseek,all_means_fractions,Smooth muscle,10133,6376,5197,0.8150878293601004
 leiden,deepseek,all_means_fractions,Stroma,8560,4164,1190,0.28578290105667625
 leiden,deepseek,all_means_fractions,TA,1500,1362,0,0.0
-leiden,deepseek_dec02,all_means_fractions,B,394,83,6,0.07228915662650602
-leiden,deepseek_dec02,all_means_fractions,CD4+ T cell,1754,1646,1062,0.6452004860267315
-leiden,deepseek_dec02,all_means_fractions,CD57+ Enterocyte,21,15,0,0.0
-leiden,deepseek_dec02,all_means_fractions,CD66+ Enterocyte,3334,3322,2249,0.677001806140879
-leiden,deepseek_dec02,all_means_fractions,CD8+ T,4076,3575,2542,0.711048951048951
-leiden,deepseek_dec02,all_means_fractions,Cycling TA,658,631,204,0.3232963549920761
-leiden,deepseek_dec02,all_means_fractions,DC,1132,1060,539,0.5084905660377359
-leiden,deepseek_dec02,all_means_fractions,Endothelial,3951,3910,3631,0.9286445012787724
-leiden,deepseek_dec02,all_means_fractions,Enterocyte,9339,7915,2839,0.3586860391661402
-leiden,deepseek_dec02,all_means_fractions,Goblet,2109,2065,204,0.09878934624697337
-leiden,deepseek_dec02,all_means_fractions,ICC,217,214,210,0.9813084112149533
-leiden,deepseek_dec02,all_means_fractions,ITLN+ Epithelial,824,788,499,0.633248730964467
-leiden,deepseek_dec02,all_means_fractions,M1 Macrophage,356,355,36,0.10140845070422536
-leiden,deepseek_dec02,all_means_fractions,M2 Macrophage,3960,3572,2987,0.8362262038073908
-leiden,deepseek_dec02,all_means_fractions,MUC1+ Enterocyte,1463,1433,469,0.3272854152128402
-leiden,deepseek_dec02,all_means_fractions,NK,43,17,1,0.058823529411764705
-leiden,deepseek_dec02,all_means_fractions,Nerve,3211,2918,1991,0.6823166552433173
-leiden,deepseek_dec02,all_means_fractions,Neuroendocrine,288,281,239,0.8505338078291815
-leiden,deepseek_dec02,all_means_fractions,Neutrophil,377,376,296,0.7872340425531915
-leiden,deepseek_dec02,all_means_fractions,PDPN+ Stromal,669,616,522,0.8474025974025974
-leiden,deepseek_dec02,all_means_fractions,Paneth,352,349,281,0.8051575931232091
-leiden,deepseek_dec02,all_means_fractions,Plasma,5141,4988,3699,0.7415797914995991
-leiden,deepseek_dec02,all_means_fractions,Smooth muscle,10133,7714,6804,0.8820326678765881
-leiden,deepseek_dec02,all_means_fractions,Stroma,8560,5704,1526,0.26753155680224405
-leiden,deepseek_dec02,all_means_fractions,TA,1500,1453,76,0.05230557467309016
 flowsom,openai,all_means_fractions,B,394,370,45,0.12162162162162163
 flowsom,openai,all_means_fractions,CD4+ T cell,1754,1391,159,0.11430625449317038
 flowsom,openai,all_means_fractions,CD57+ Enterocyte,21,21,0,0.0
@@ -224,31 +199,6 @@ flowsom,deepseek,all_means_fractions,Plasma,5141,3477,2273,0.6537244751222319
 flowsom,deepseek,all_means_fractions,Smooth muscle,10133,2581,2040,0.7903913211933359
 flowsom,deepseek,all_means_fractions,Stroma,8560,1037,0,0.0
 flowsom,deepseek,all_means_fractions,TA,1500,980,284,0.2897959183673469
-flowsom,deepseek_dec02,all_means_fractions,B,394,362,32,0.08839779005524862
-flowsom,deepseek_dec02,all_means_fractions,CD4+ T cell,1754,1401,57,0.04068522483940043
-flowsom,deepseek_dec02,all_means_fractions,CD57+ Enterocyte,21,15,0,0.0
-flowsom,deepseek_dec02,all_means_fractions,CD66+ Enterocyte,3334,3173,1073,0.3381657737157264
-flowsom,deepseek_dec02,all_means_fractions,CD8+ T,4076,3745,2116,0.5650200267022697
-flowsom,deepseek_dec02,all_means_fractions,Cycling TA,658,582,43,0.07388316151202749
-flowsom,deepseek_dec02,all_means_fractions,DC,1132,834,0,0.0
-flowsom,deepseek_dec02,all_means_fractions,Endothelial,3951,3805,2913,0.7655716162943496
-flowsom,deepseek_dec02,all_means_fractions,Enterocyte,9339,8011,0,0.0
-flowsom,deepseek_dec02,all_means_fractions,Goblet,2109,1727,1406,0.814128546612623
-flowsom,deepseek_dec02,all_means_fractions,ICC,217,204,128,0.6274509803921569
-flowsom,deepseek_dec02,all_means_fractions,ITLN+ Epithelial,824,751,34,0.045272969374167776
-flowsom,deepseek_dec02,all_means_fractions,M1 Macrophage,356,325,0,0.0
-flowsom,deepseek_dec02,all_means_fractions,M2 Macrophage,3960,3474,709,0.2040875071963155
-flowsom,deepseek_dec02,all_means_fractions,MUC1+ Enterocyte,1463,1256,62,0.04936305732484077
-flowsom,deepseek_dec02,all_means_fractions,NK,43,38,9,0.23684210526315788
-flowsom,deepseek_dec02,all_means_fractions,Nerve,3211,2581,788,0.30530802014722974
-flowsom,deepseek_dec02,all_means_fractions,Neuroendocrine,288,271,257,0.948339483394834
-flowsom,deepseek_dec02,all_means_fractions,Neutrophil,377,377,333,0.883289124668435
-flowsom,deepseek_dec02,all_means_fractions,PDPN+ Stromal,669,445,118,0.2651685393258427
-flowsom,deepseek_dec02,all_means_fractions,Paneth,352,347,333,0.9596541786743515
-flowsom,deepseek_dec02,all_means_fractions,Plasma,5141,3609,1904,0.5275699639789415
-flowsom,deepseek_dec02,all_means_fractions,Smooth muscle,10133,5858,1976,0.3373164902697166
-flowsom,deepseek_dec02,all_means_fractions,Stroma,8560,7066,0,0.0
-flowsom,deepseek_dec02,all_means_fractions,TA,1500,1199,169,0.1409507923269391
 spatialsort,openai,all_means_fractions,B,394,376,0,0.0
 spatialsort,openai,all_means_fractions,CD4+ T cell,1754,1754,633,0.36088939566704675
 spatialsort,openai,all_means_fractions,CD57+ Enterocyte,21,21,3,0.14285714285714285
@@ -349,31 +299,6 @@ spatialsort,deepseek,all_means_fractions,Plasma,5141,3737,1830,0.489697618410489
 spatialsort,deepseek,all_means_fractions,Smooth muscle,10133,5327,1716,0.32213253238220385
 spatialsort,deepseek,all_means_fractions,Stroma,8560,4837,242,0.05003101095720488
 spatialsort,deepseek,all_means_fractions,TA,1500,1358,4,0.0029455081001472753
-spatialsort,deepseek_dec02,all_means_fractions,B,394,324,0,0.0
-spatialsort,deepseek_dec02,all_means_fractions,CD4+ T cell,1754,1440,130,0.09027777777777778
-spatialsort,deepseek_dec02,all_means_fractions,CD57+ Enterocyte,21,20,0,0.0
-spatialsort,deepseek_dec02,all_means_fractions,CD66+ Enterocyte,3334,3042,1411,0.4638395792241946
-spatialsort,deepseek_dec02,all_means_fractions,CD8+ T,4076,3863,2056,0.5322288376909138
-spatialsort,deepseek_dec02,all_means_fractions,Cycling TA,658,622,2,0.003215434083601286
-spatialsort,deepseek_dec02,all_means_fractions,DC,1132,642,98,0.1526479750778816
-spatialsort,deepseek_dec02,all_means_fractions,Endothelial,3951,3513,1803,0.5132365499573015
-spatialsort,deepseek_dec02,all_means_fractions,Enterocyte,9339,8165,1217,0.1490508266993264
-spatialsort,deepseek_dec02,all_means_fractions,Goblet,2109,2022,363,0.1795252225519288
-spatialsort,deepseek_dec02,all_means_fractions,ICC,217,206,10,0.04854368932038835
-spatialsort,deepseek_dec02,all_means_fractions,ITLN+ Epithelial,824,694,107,0.15417867435158503
-spatialsort,deepseek_dec02,all_means_fractions,M1 Macrophage,356,275,12,0.04363636363636364
-spatialsort,deepseek_dec02,all_means_fractions,M2 Macrophage,3960,3123,1163,0.372398334934358
-spatialsort,deepseek_dec02,all_means_fractions,MUC1+ Enterocyte,1463,1156,9,0.007785467128027681
-spatialsort,deepseek_dec02,all_means_fractions,NK,43,40,18,0.45
-spatialsort,deepseek_dec02,all_means_fractions,Nerve,3211,2604,382,0.14669738863287252
-spatialsort,deepseek_dec02,all_means_fractions,Neuroendocrine,288,279,15,0.053763440860215055
-spatialsort,deepseek_dec02,all_means_fractions,Neutrophil,377,340,155,0.45588235294117646
-spatialsort,deepseek_dec02,all_means_fractions,PDPN+ Stromal,669,429,61,0.14219114219114218
-spatialsort,deepseek_dec02,all_means_fractions,Paneth,352,245,71,0.2897959183673469
-spatialsort,deepseek_dec02,all_means_fractions,Plasma,5141,4013,1388,0.34587590331422874
-spatialsort,deepseek_dec02,all_means_fractions,Smooth muscle,10133,5550,1794,0.3232432432432432
-spatialsort,deepseek_dec02,all_means_fractions,Stroma,8560,5146,192,0.03731053245239021
-spatialsort,deepseek_dec02,all_means_fractions,TA,1500,1415,127,0.08975265017667844
 pixie_tiff,openai,all_means_fractions,B,394,391,14,0.03580562659846547
 pixie_tiff,openai,all_means_fractions,CD4+ T cell,1754,1754,1094,0.6237172177879133
 pixie_tiff,openai,all_means_fractions,CD57+ Enterocyte,21,21,0,0.0
@@ -474,28 +399,3 @@ pixie_tiff,deepseek,all_means_fractions,Plasma,5141,4926,2939,0.596630125862769
 pixie_tiff,deepseek,all_means_fractions,Smooth muscle,10133,10031,8781,0.8753863024623667
 pixie_tiff,deepseek,all_means_fractions,Stroma,8560,7518,374,0.04974727321096036
 pixie_tiff,deepseek,all_means_fractions,TA,1500,1464,51,0.03483606557377049
-pixie_tiff,deepseek_dec02,all_means_fractions,B,394,394,3,0.007614213197969543
-pixie_tiff,deepseek_dec02,all_means_fractions,CD4+ T cell,1754,1739,964,0.5543415756181713
-pixie_tiff,deepseek_dec02,all_means_fractions,CD57+ Enterocyte,21,21,0,0.0
-pixie_tiff,deepseek_dec02,all_means_fractions,CD66+ Enterocyte,3334,2955,1386,0.46903553299492384
-pixie_tiff,deepseek_dec02,all_means_fractions,CD8+ T,4076,4005,293,0.0731585518102372
-pixie_tiff,deepseek_dec02,all_means_fractions,Cycling TA,658,631,110,0.17432646592709986
-pixie_tiff,deepseek_dec02,all_means_fractions,DC,1132,1129,19,0.01682905225863596
-pixie_tiff,deepseek_dec02,all_means_fractions,Endothelial,3951,3946,3288,0.833248859604663
-pixie_tiff,deepseek_dec02,all_means_fractions,Enterocyte,9339,8869,1,0.00011275228323373548
-pixie_tiff,deepseek_dec02,all_means_fractions,Goblet,2109,1703,228,0.13388138578978273
-pixie_tiff,deepseek_dec02,all_means_fractions,ICC,217,211,17,0.08056872037914692
-pixie_tiff,deepseek_dec02,all_means_fractions,ITLN+ Epithelial,824,775,63,0.08129032258064516
-pixie_tiff,deepseek_dec02,all_means_fractions,M1 Macrophage,356,355,154,0.43380281690140843
-pixie_tiff,deepseek_dec02,all_means_fractions,M2 Macrophage,3960,3871,1720,0.4443296305864118
-pixie_tiff,deepseek_dec02,all_means_fractions,MUC1+ Enterocyte,1463,1104,193,0.17481884057971014
-pixie_tiff,deepseek_dec02,all_means_fractions,NK,43,43,4,0.09302325581395349
-pixie_tiff,deepseek_dec02,all_means_fractions,Nerve,3211,3179,785,0.2469329977980497
-pixie_tiff,deepseek_dec02,all_means_fractions,Neuroendocrine,288,283,2,0.007067137809187279
-pixie_tiff,deepseek_dec02,all_means_fractions,Neutrophil,377,374,41,0.10962566844919786
-pixie_tiff,deepseek_dec02,all_means_fractions,PDPN+ Stromal,669,645,109,0.16899224806201552
-pixie_tiff,deepseek_dec02,all_means_fractions,Paneth,352,351,295,0.8404558404558404
-pixie_tiff,deepseek_dec02,all_means_fractions,Plasma,5141,5123,3133,0.611555729065001
-pixie_tiff,deepseek_dec02,all_means_fractions,Smooth muscle,10133,10074,8916,0.8850506253722454
-pixie_tiff,deepseek_dec02,all_means_fractions,Stroma,8560,7841,308,0.03928070399183778
-pixie_tiff,deepseek_dec02,all_means_fractions,TA,1500,1376,96,0.06976744186046512

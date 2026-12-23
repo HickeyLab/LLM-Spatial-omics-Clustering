@@ -462,6 +462,9 @@ def fig2(p):
 
 
 def fig3(p):
+    from b004_maps import maps
+
+    maps(p, CELLS, rows(HERE / "figure_3_retained_scores_by_region.csv"))
     t, c = p.text, p.clear
     c(0, 0, 800, 21)
     p.panel(14, 12, "A")
@@ -495,6 +498,8 @@ def fig3(p):
         c(x - 88, 177, x - 2, 287)
         c(x, 158, x + 276, 176)
         centers = np.linspace(x + 34.5, x + 241.5, 4)
+        # Repaint the full heatmap from the current scores using its printed key.
+        c(x, 177.5, x + 276, 287, check=False)
         p.across(centers, 168, METHODS)
         for i, model in enumerate(MODELS):
             y = 191 + i * 27.3
@@ -506,8 +511,10 @@ def fig3(p):
                     if j
                     else f"{float(r['retained']):.1f}"
                 )
-                fill = p.image.getpixel(p.xy(u - 23, y - 8))
-                c(u - 20, y - 9, u + 20, y + 9, fill, False)
+                frac = float(r["retained_macro_f1"]) / 0.8 if j else float(r["retained"]) / 80
+                assert 0 <= frac <= 1
+                fill = p.image.getpixel(p.xy(x + 0.5 + 274.5 * frac, 302))
+                c(u - 33.95, y - 13.1, u + 33.95, y + 13.1, fill, False)
                 t(u, y, label)
         c(x - 12, 311, x + 293, 340)
         p.across(
@@ -518,19 +525,16 @@ def fig3(p):
         t(x + 138, 330, ["Reference agreement (%)", "Macro-F1"][j])
     c(25, 376, 121, 694)
     c(122, 360, 348, 379)
-    recall = rows(HERE / "figure_3d_retained_recall.csv")
-    order = sorted(
-        CELLS,
-        key=lambda label: np.mean(
-            [
-                float(r["recall_pct"])
-                for r in recall
-                if r["label"] == label and r["recall_pct"]
-            ]
-        ),
-        reverse=True,
-    )
-    p.down(119, np.linspace(386.3, 683.3, 25), order)
+    recalled = rows(HERE / "figure_3d_leiden_recall.csv")
+    assert len(recalled) == 25 and set(CELLS) == {r["label"] for r in recalled}
+    c(122, 380, 340, 690, check=False)
+    for y, row in zip(np.linspace(386.3, 683.3, 25), recalled, strict=True):
+        t(119, y, row["label"], "r")
+        for x, model in zip(np.linspace(149.5, 312.5, 4), MODELS, strict=True):
+            value = float(row[model])
+            assert 0 <= value <= 100
+            fill = p.image.getpixel(p.xy(123 + 2.155 * value, 705))
+            c(x-26.65, y-5.62, x+26.65, y+5.62, fill, False)
     p.across(np.linspace(149.5, 312.5, 4), 371, MODELS)
     c(103, 713, 355, 743)
     p.across(np.linspace(123, 339, 6), 719, range(0, 101, 20))
@@ -797,23 +801,25 @@ def figS7(p):
         c(x, 22, right, 41)
         t(x + 2, 33.5, s, "l")
     c(0, 43, 187, 531)
+    c(187, 43, 784, 531, check=False)
     for i, row in enumerate(rows(HERE / "figure_s7_agreement_components.csv")):
         y = 61.5 + i * 30.32
         model = next(name for name in MODELS if name in row["model"])
         t(184, y, row["method"] + " · " + model, "r")
         left = 188
-        for field in [
-            "reference_agreement_pct",
-            "gap_to_upper_bound_pct",
-            "minimum_disagreement_pct",
+        for field, fill in [
+            ("reference_agreement_pct", "#80b9a7"),
+            ("gap_to_upper_bound_pct", "#edb693"),
+            ("minimum_disagreement_pct", "#e3e9ed"),
         ]:
             value = float(row[field])
             width = 5.936 * value
-            x = left + width / 2
-            fill = p.image.getpixel(p.xy(x, y - 8))
-            c(x - 15, y - 7, x + 15, y + 7, fill, False)
-            t(x, y, f"{value:.1f}")
+            c(left, y - 11.2, left + width, y + 11.2, fill, False)
+            t(left + width / 2, y, f"{value:.1f}")
             left += width
+        assert abs(left - 781.6) < 1e-7
+        tick = 188 + 5.936 * float(row["cluster_majority_upper_bound_pct"])
+        c(tick - 0.36, y - 11.5, tick + 0.36, y + 11.5, "#222222", False)
     c(165, 532, 800, 570)
     p.across(np.linspace(188, 781.6, 6), 539, range(0, 101, 20))
     t(485, 553, "Evaluated cells (%)")

@@ -1,6 +1,6 @@
 # Map borders and scale bars
 
-These instructions describe the earlier artwork. For the current Figure 4C, use the [B006 map renderer and scale calibration](../Figure_4_benchmark.md#rendering-the-artwork).
+These instructions describe the earlier artwork. The [current Figure 3E renderer](../b004_maps.py) uses a 553-pixel horizontal centroid span and a 147-pixel scale bar for 1 mm in the 3,960-pixel print artwork. For the current Figure 4C, use the [B006 map renderer and scale calibration](../Figure_4_benchmark.md#rendering-the-artwork).
 
 The five map updates use the figure PNGs from commit `9d072e9`. The images retain their raster dimensions and map orientations. The 3E lower row and legend shift down 25 artwork pixels to make room for the shared scale. Elements outside the edited areas, including the Figure 3C unit-scale plot, retain their original pixels.
 

@@ -74,28 +74,28 @@ leiden,Argon,all_means_fractions,Plasma,5141,5047,3775,0.7479690905488409,74.796
 leiden,Argon,all_means_fractions,Smooth muscle,10133,9905,5734,0.5788995456839979,57.889954568399794
 leiden,Argon,all_means_fractions,Stroma,8560,6415,1997,0.3113016367887763,31.130163678877633
 leiden,Argon,all_means_fractions,TA,1500,1498,1,0.0006675567423230974,0.06675567423230974
-leiden,DeepSeek,all_means_fractions,B,394,83,6,0.07228915662650602,7.228915662650602
-leiden,DeepSeek,all_means_fractions,CD4+ T cell,1754,1646,1062,0.6452004860267315,64.52004860267316
-leiden,DeepSeek,all_means_fractions,CD57+ Enterocyte,21,15,0,0.0,0.0
-leiden,DeepSeek,all_means_fractions,CD66+ Enterocyte,3334,3322,2249,0.677001806140879,67.7001806140879
-leiden,DeepSeek,all_means_fractions,CD8+ T,4076,3575,2542,0.711048951048951,71.1048951048951
-leiden,DeepSeek,all_means_fractions,Cycling TA,658,631,204,0.3232963549920761,32.32963549920761
-leiden,DeepSeek,all_means_fractions,DC,1132,1060,539,0.5084905660377359,50.84905660377359
-leiden,DeepSeek,all_means_fractions,Endothelial,3951,3910,3631,0.9286445012787724,92.86445012787723
-leiden,DeepSeek,all_means_fractions,Enterocyte,9339,7915,2839,0.3586860391661402,35.86860391661402
-leiden,DeepSeek,all_means_fractions,Goblet,2109,2065,204,0.09878934624697337,9.878934624697337
+leiden,DeepSeek,all_means_fractions,B,394,173,5,0.028901734104046242,2.8901734104046244
+leiden,DeepSeek,all_means_fractions,CD4+ T cell,1754,1635,923,0.5645259938837921,56.45259938837921
+leiden,DeepSeek,all_means_fractions,CD57+ Enterocyte,21,16,1,0.0625,6.25
+leiden,DeepSeek,all_means_fractions,CD66+ Enterocyte,3334,2927,2199,0.7512811752647762,75.12811752647762
+leiden,DeepSeek,all_means_fractions,CD8+ T,4076,2887,1887,0.6536196744024939,65.36196744024939
+leiden,DeepSeek,all_means_fractions,Cycling TA,658,621,4,0.00644122383252818,0.644122383252818
+leiden,DeepSeek,all_means_fractions,DC,1132,1032,104,0.10077519379844961,10.077519379844961
+leiden,DeepSeek,all_means_fractions,Endothelial,3951,3903,3383,0.8667691519344094,86.67691519344093
+leiden,DeepSeek,all_means_fractions,Enterocyte,9339,7281,2437,0.33470677104793295,33.470677104793296
+leiden,DeepSeek,all_means_fractions,Goblet,2109,2081,218,0.10475732820759251,10.475732820759251
 leiden,DeepSeek,all_means_fractions,ICC,217,214,210,0.9813084112149533,98.13084112149532
-leiden,DeepSeek,all_means_fractions,ITLN+ Epithelial,824,788,499,0.633248730964467,63.3248730964467
-leiden,DeepSeek,all_means_fractions,M1 Macrophage,356,355,36,0.10140845070422536,10.140845070422536
-leiden,DeepSeek,all_means_fractions,M2 Macrophage,3960,3572,2987,0.8362262038073908,83.62262038073908
-leiden,DeepSeek,all_means_fractions,MUC1+ Enterocyte,1463,1433,469,0.3272854152128402,32.72854152128402
-leiden,DeepSeek,all_means_fractions,NK,43,17,1,0.058823529411764705,5.88235294117647
-leiden,DeepSeek,all_means_fractions,Nerve,3211,2918,1991,0.6823166552433173,68.23166552433173
-leiden,DeepSeek,all_means_fractions,Neuroendocrine,288,281,239,0.8505338078291815,85.05338078291815
-leiden,DeepSeek,all_means_fractions,Neutrophil,377,376,296,0.7872340425531915,78.72340425531915
-leiden,DeepSeek,all_means_fractions,PDPN+ Stromal,669,616,522,0.8474025974025974,84.74025974025975
-leiden,DeepSeek,all_means_fractions,Paneth,352,349,281,0.8051575931232091,80.51575931232091
-leiden,DeepSeek,all_means_fractions,Plasma,5141,4988,3699,0.7415797914995991,74.15797914995991
-leiden,DeepSeek,all_means_fractions,Smooth muscle,10133,7714,6804,0.8820326678765881,88.2032667876588
-leiden,DeepSeek,all_means_fractions,Stroma,8560,5704,1526,0.26753155680224405,26.753155680224406
-leiden,DeepSeek,all_means_fractions,TA,1500,1453,76,0.05230557467309016,5.230557467309016
+leiden,DeepSeek,all_means_fractions,ITLN+ Epithelial,824,770,500,0.6493506493506493,64.93506493506493
+leiden,DeepSeek,all_means_fractions,M1 Macrophage,356,355,8,0.022535211267605635,2.2535211267605635
+leiden,DeepSeek,all_means_fractions,M2 Macrophage,3960,3486,3033,0.8700516351118761,87.00516351118762
+leiden,DeepSeek,all_means_fractions,MUC1+ Enterocyte,1463,1101,208,0.18891916439600362,18.89191643960036
+leiden,DeepSeek,all_means_fractions,NK,43,18,1,0.05555555555555555,5.555555555555555
+leiden,DeepSeek,all_means_fractions,Nerve,3211,2868,1218,0.4246861924686193,42.46861924686193
+leiden,DeepSeek,all_means_fractions,Neuroendocrine,288,276,239,0.8659420289855072,86.59420289855072
+leiden,DeepSeek,all_means_fractions,Neutrophil,377,376,83,0.22074468085106383,22.074468085106382
+leiden,DeepSeek,all_means_fractions,PDPN+ Stromal,669,595,533,0.8957983193277311,89.57983193277312
+leiden,DeepSeek,all_means_fractions,Paneth,352,347,278,0.8011527377521613,80.11527377521614
+leiden,DeepSeek,all_means_fractions,Plasma,5141,4769,3589,0.7525686726777102,75.25686726777103
+leiden,DeepSeek,all_means_fractions,Smooth muscle,10133,6376,5197,0.8150878293601004,81.50878293601004
+leiden,DeepSeek,all_means_fractions,Stroma,8560,4164,1190,0.28578290105667625,28.578290105667627
+leiden,DeepSeek,all_means_fractions,TA,1500,1362,0,0.0,0.0
