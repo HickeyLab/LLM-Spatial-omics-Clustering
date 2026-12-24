@@ -68,8 +68,8 @@ class NoiseScoringTests(unittest.TestCase):
 
 
 class Astra63Tests(unittest.TestCase):
-    def test_accepted_answers_reproduce_both_arms(self):
-        from scripts.b004_astra63 import assignments
+    def test_accepted_answers_reproduce_all_astra_conditions(self):
+        from scripts.b004_astra63 import assignments, control_assignments
         import gzip
         from collections import Counter
         from statistics import mean
@@ -80,7 +80,10 @@ class Astra63Tests(unittest.TestCase):
         with gzip.open(ROOT / 'data/frozen/annotation47_results_20261111/reference_cells.csv.gz', 'rt') as f:
             cells = [r for r in csv.DictReader(f) if r['split'] == 'test' and mapping[r['truth_label']]]
         self.assertEqual(len(cells), 63862)
-        for (method, arm), labels in assignments().items():
+        groups = assignments() | control_assignments()
+        self.assertEqual(len(groups), 18)
+        self.assertEqual(sum(map(len, groups.values())), 5112)
+        for (method, arm), labels in groups.items():
             score, = [r for r in scores if (r['model'], r['method'], r['arm']) == ('openai', method, arm)]
             kept, correct = Counter(), Counter()
             for cell in cells:
@@ -90,9 +93,19 @@ class Astra63Tests(unittest.TestCase):
                     correct[cell['File_ID']] += label == mapping[cell['truth_label']]
             self.assertEqual(sum(kept.values()), int(score['retained_cells']))
             self.assertAlmostEqual(mean(100 * correct[f] / kept[f] for f in kept), float(score['retained']))
-        baseline, = [r for r in scores if r['arm'] == 'control_baseline']
-        self.assertEqual(int(baseline['retained_cells']), 58935)
-        self.assertAlmostEqual(float(baseline['retained']), 66.87, places=2)
+        baseline = groups['leiden', 'all_means_fractions']
+        table = rows(ROOT / 'docs/tables/current_manuscript/Table_S5.csv')
+        controls = [r for r in table if r['Clustering method–LLM'] == 'Leiden–Astra']
+        self.assertEqual(len(controls), 2)
+        for row, arm, expected in zip(controls, ('method_named', 'neighborhood'), (10, 18)):
+            control = groups['leiden', arm]
+            self.assertEqual(set(control), set(baseline))
+            changed = sum(mapping[vocab['original'][control[c]]] != mapping[vocab['original'][baseline[c]]]
+                          for c in baseline)
+            self.assertEqual(changed, expected)
+            self.assertEqual(int(row['Clusters with changed mapped predictions']), changed)
+            self.assertEqual(row['Blinded (%)'], '69.26')
+            self.assertEqual(row['Control (%)'], '70.33' if arm == 'method_named' else '69.18')
 
     def test_vote_cutoffs(self):
         records = rows(ROOT / 'docs/hubmap25/b004/coverage.csv')

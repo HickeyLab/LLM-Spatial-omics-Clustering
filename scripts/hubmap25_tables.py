@@ -31,8 +31,7 @@ def tables(folder,out,n):
             elif q==5:
                 model='openai' if 'Astra' in r[0] else 'anthropic'
                 arm='method_named' if r[1]=='Method name' else 'neighborhood'
-                baseline='control_baseline' if model=='openai' and n==25 else BOTH
-                u,v=[a.loc[(method,model,x),score] for x in (baseline,arm)]
+                u,v=[a.loc[(method,model,x),score] for x in (BOTH,arm)]
                 t=[f'{u:.2f}',f'{v:.2f}',f'{v-u:+.2f}',str(c.loc[(method,model,arm),'changed'])]
             elif q==6:
                 row=a.loc[(method,MODELS[r[1]],BOTH if 'fractions' in r[2] else MEANS)]
@@ -40,7 +39,10 @@ def tables(folder,out,n):
             else:
                 t=[f'{v:.4f}' for v in k.loc[(method,int(r[1])),['purity','ARI','NMI']]]
             if n==25:assert r[-len(t):]==t,(q,r,t)
-            if n!=25 and q==3 and model=='openai':r[1]='GPT-6 Astra'
+            if n!=25 and q==3 and model=='openai':
+                bank=ROOT/'data/frozen/reviewer47_results_20261111/set_inventory.csv'
+                with bank.open(newline='') as stream:
+                    r[1]=next(v['model'] for v in csv.DictReader(stream) if v['family']==model)
             result.append(r[:-len(t)]+t)
         with (out/file).open('w',newline='') as h:csv.writer(h,lineterminator='\n').writerows(result)
     # Keep the four methods paired within each tissue region. No cell-level independence assumption.

@@ -5,7 +5,7 @@ This repository accompanies the Hickey Lab study of cell type annotation in spat
 - **[Replay the B004 benchmark](#replay-the-b004-benchmark)** to reproduce scores from saved 28-label results and write `verification.json`.
 - **[Annotate your clusters](docs/annotation.md)** to preview a run locally from a CSV of marker representations or clustered AnnData, then submit it to populate `annotations.csv` with labels and statuses.
 
-[Reproduce the 25-label HuBMAP results](docs/hubmap25.md) for 2,103,663 eligible cells across eight donors. The [GPT-6.3 Astra rerun](docs/hubmap25/b004/astra63) uses the 28-label B004 prompts and 25-label scoring for Figures 3, S2, S7 and S8 and Tables S3–S4. The earlier 28-label replay remains available below.
+[Reproduce the 25-label HuBMAP results](docs/hubmap25.md) for 2,103,663 eligible cells across eight donors. The [GPT-6.3 Astra rerun](docs/hubmap25/b004/astra63) uses the 28-label B004 prompts and 25-label scoring for Figures 3, S2, S7 and S8 and Tables S3–S5. The earlier 28-label replay remains available below.
 
 [Figure map](docs/figure_map.md) · [Source Data](data/source_data/README.md) · [Data access](data/README.md)
 

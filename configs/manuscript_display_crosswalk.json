@@ -261,11 +261,11 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S8.png",
-          "sha256": "e66baf362e010acbe72a3cbc0355046348d532673538af4ec95822ea0db32f9b",
+          "sha256": "21de664a33b89fe2e6b6d773b887e552b5cfeefea4acdb00b36068f13b83f3b2",
           "part": null
         }
       ],
-      "caption": "Figure S8. Comparison of four marker representations for LLM annotation of B004 clusters. Panels show (A) Argon, (B) Opus, (C) Astra, and (D) DeepSeek. Panel C uses GPT-6 Astra for selected markers and GPT-6.3 Astra for all 47 markers. The 64 annotation sets compare selected marker names, selected marker means, means for all 47 markers, and means and positive fractions for all 47 markers. Each panel shows reference agreement across all 63,862 eligible cells, agreement after excluding predictions of Noise, and the percentage of eligible cells retained. Agreement gives equal weight to the two B004 test regions. The percentage retained uses pooled cell counts.",
+      "caption": "Figure S8. Comparison of four marker representations for LLM annotation of B004 clusters. Panels show (A) Argon, (B) Opus, (C) Astra, and (D) DeepSeek. Panel C uses GPT-6.3 Astra at maximum reasoning for all four inputs. The 64 annotation sets compare selected marker names, selected marker means, means for all 47 markers, and means and positive fractions for all 47 markers. Each panel shows reference agreement across all 63,862 eligible cells, agreement after excluding predictions of Noise, and the percentage of eligible cells retained. Agreement gives equal weight to the two B004 test regions. The percentage retained uses pooled cell counts.",
       "native_notebook": "notebooks/final_figures/figure_s08_marker_representation_controls.ipynb",
       "renderer": "figures/current_manuscript/render_figure_s8_retained_scores.py",
       "replay": "scripts/rescore_b004.py",
@@ -273,7 +273,8 @@
       "earlier_renderer": "scripts/render_reviewer47_figures.py",
       "scores": "figures/current_manuscript/figure_s8_retained_scores.csv",
       "astra_all_markers": "docs/hubmap25/b004/astra63/responses.json",
-      "earlier_replay": "scripts/replay_completed_reviewer47.py"
+      "earlier_replay": "scripts/replay_completed_reviewer47.py",
+      "astra_selected_markers": "docs/hubmap25/b004/astra63/control_responses.json"
     },
     "S9": {
       "source_figure_id": null,
