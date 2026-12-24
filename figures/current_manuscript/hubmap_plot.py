@@ -20,17 +20,19 @@ def canvas(height, number):
     for filename in ["Arial.ttf", "Arial Bold.ttf"]:
         font_manager.fontManager.addfont(FONT_DIR / filename)
     scale = 648 / WIDTHS[number]
+    regular_pt = 6 if number == "S8" else 5
     # Use the same nine-inch layout and type sizes as the manuscript PNGs.
     mpl.rcParams.update({
-        "font.family": "Arial", "font.size": 5 * scale,
+        "font.family": "Arial", "font.size": regular_pt * scale,
         "axes.spines.top": False, "axes.spines.right": False,
-        "axes.linewidth": .5, "axes.titlepad": 5, "axes.titlesize": 5 * scale,
+        "axes.linewidth": .5, "axes.titlepad": 5, "axes.titlesize": regular_pt * scale,
         "xtick.major.size": 2, "ytick.major.size": 2,
         "xtick.major.width": .4, "ytick.major.width": .4,
         "xtick.major.pad": 2, "ytick.major.pad": 2, "axes.labelpad": 2,
     })
     fig = Figure(figsize=(9, height / 440), dpi=440, facecolor="white")
     fig.print_scale = scale
+    fig.regular_pt = regular_pt
     return fig
 
 
@@ -50,7 +52,7 @@ def save(fig, path):
     canvas.draw()
     for item in fig.findobj(Text):
         panel_letter = item.get_gid() == "panel"
-        item.set_fontsize((8 if panel_letter else 5) * fig.print_scale)
+        item.set_fontsize((8 if panel_letter else fig.regular_pt) * fig.print_scale)
         item.set_weight("bold" if panel_letter else "normal")
     canvas.draw()
     renderer = canvas.get_renderer()
@@ -62,7 +64,7 @@ def save(fig, path):
         is_panel = item.get_gid() == "panel"
         if is_panel and (len(s) != 1 or s not in "ABCD"):
             raise ValueError(f"Unknown panel letter {s}")
-        if not np.isclose(item.get_fontsize() / fig.print_scale, 8 if is_panel else 5):
+        if not np.isclose(item.get_fontsize() / fig.print_scale, 8 if is_panel else fig.regular_pt):
             raise ValueError(f"Unexpected print size for {s}")
         rect = item.get_window_extent(renderer)
         if not (fig.bbox.contains(*rect.p0) and fig.bbox.contains(*rect.p1)):

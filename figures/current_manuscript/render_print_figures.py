@@ -133,9 +133,7 @@ class Artwork:
         # Fourfold supersampling keeps subpixel sizes at the requested physical scale.
         s = str(s)
         pt = 8 if bold else 6
-        if self.n in {"1", "2", "3"} and not bold:
-            pt = 5
-        elif self.n == "S6" and (angle == 27 or (x == 131 and 50 < y < 310)):
+        if self.n == "S6" and (angle == 27 or (x == 131 and 50 < y < 310)):
             pt = 5
         if self.n in {"4", "4_Continuation", "S4", "S6", "S10"}:
             if color in {"black", "#172321"}:
@@ -353,8 +351,8 @@ def fig2(p):
     c(0, 0, 800, 44)
     p.panel(15, 9, "A")
     p.across(
-        [54, 203, 347, 457, 600, 743],
-        24,
+        [66, 203, 347, 457, 600, 743],
+        11,
         [
             "CODEX images",
             "Cell-level features",
@@ -364,7 +362,7 @@ def fig2(p):
             "Evaluation",
         ],
     )
-    t(600, 36, "cluster labels")
+    t(600, 24, "cluster labels")
     workflow_table(
         p, [526, 698, 760, 820, 1073, 1324, 1474], [353, 427, 500, 574, 647, 720]
     )
@@ -480,11 +478,9 @@ def fig2(p):
         p.across(np.linspace(dx + 125, dx + 338, 4), 666, METHODS)
         c(dx + 25, 714, dx + 123, 931)
         centers = np.linspace(719.6, 926.8, 25)
-        # Leave room for the descender in Macrophage immediately above ITLN+.
-        centers[23] += 0.55
         p.down(dx + 121, centers, [CELLS[i] for i in order])
         c(dx + 116, 700, dx + 316, 714)
-        p.across(np.linspace(dx + 148, dx + 289.5, 4), 706, METHODS)
+        p.across([dx + u for u in [148, 190, 237.5, 295]], 706, METHODS)
         c(dx + 313.7, 934, dx + 387, 957)
         p.across([dx + 319, dx + 365.6], 940, ["0", "25k"])
         t(dx + 345, 951, "Cells")
@@ -495,6 +491,73 @@ def fig2(p):
             [f"{v/5:.1f}" if j == 0 else str(v * 20) for v in range(6)],
         )
         t(dx + 219, 975, ["F1", "Recall (%)"][j])
+
+    space_figure_two_rows(p)
+
+
+def space_figure_two_rows(p):
+    # Use the same physical frame. Move original chart bands intact.
+    src = p.image
+    layer = Image.new("RGB", src.size, "white")
+
+    def px(value):
+        return round(value * p.scale)
+
+    def shift(lo, hi, delta):
+        layer.paste(src.crop((0, px(lo), src.width, px(hi))), (0, px(lo) + px(delta)))
+
+    shift(44, 168, -21.5)
+    shift(191, 374, -30)
+    shift(401, 548, -39)
+    shift(577, 660, -47)
+    top, bottom = 649, 942
+    original_top, original_bottom = 715.3, 931.1
+    # Duplicate the middle scan line of each flat cell and count bar to make
+    # room for 6 pt row labels. No color interpolation or changes to bar lengths.
+    y0, y1 = px(original_top), px(original_bottom)
+    grid = np.asarray(src)[y0:y1]
+    new_centers = []
+    for i in range(25):
+        i0, i1 = [round(j * (y1 - y0) / 25) for j in (i, i + 1)]
+        j0, j1 = [px(top + (bottom - top) * j / 25) for j in (i, i + 1)]
+        row = grid[i0:i1]
+        reps = np.ones(len(row), dtype=int)
+        reps[len(row) // 2] += j1 - j0 - len(row)
+        out = np.repeat(row, reps, axis=0)
+        assert len(out) == j1 - j0
+        assert np.array_equal(out[len(out) // 2], row[len(row) // 2])
+        layer.paste(Image.fromarray(out), (0, j0))
+        new_centers.append((j0 + j1) // 2)
+    layer.paste(src.crop((0, y0 - 6, src.width, y0)), (0, px(top) - 6))
+    layer.paste(src.crop((0, y1, src.width, px(936))), (0, px(bottom)))
+    shift(941, 957, 5)
+    p.image = layer
+    # Apply the same band offsets to the labels, with separate baselines
+    # for panel letters, the column headers and the two scales.
+    pending = []
+    for text, pt, x, y, mask, color in p.pending:
+        old = (y + mask.height / 2) / p.scale
+        if old < 45:
+            pass
+        elif old < 180:
+            y -= px(21.5)
+        elif old < 380:
+            y -= px(30)
+        elif old < 565:
+            y -= px(39)
+        elif old < 680:
+            y -= px(37 if pt == 8 else 47)
+        elif old < 715:
+            y += px(-53 if pt == 8 else -66)
+        elif old < 930:
+            i = round((old - 719.6) / 8.6333)
+            y = new_centers[i] - mask.height // 2
+        elif old < 956:
+            y += px(11)
+        else:
+            y += px(6)
+        pending.append((text, pt, x, y, mask, color))
+    p.pending = pending
 
 
 def fig3(p):
@@ -581,7 +644,18 @@ def fig3(p):
     p.across([447, 585, 722], 379, ["Reference", "Argon", "Opus"])
     p.across([447, 585], 519, ["Astra", "DeepSeek"])
     t(420, 498, "1 mm", "l")
-    p.key([398, 535, 672], 650.6, 10.2, 9)
+    # Give the key more leading. Retain each original swatch and its label.
+    for col, x in enumerate([398, 535, 672]):
+        entries = []
+        for i, name in enumerate(CELLS[col * 9 : col * 9 + 9]):
+            old_y = 650.6 + 10.2 * i
+            mark = p.image.crop(p.xy(x - 14, old_y - 4, x - 4, old_y + 4))
+            entries.append((name, mark))
+        p.clear(x - 15, 642, x + 112, 741)
+        for i, (name, mark) in enumerate(entries):
+            y = 644 + 11.38 * i
+            p.image.paste(mark, p.xy(x - 14, y - 4))
+            t(x, y, name, "l")
 
 
 def fig4(p, scores=HERE / "Figure_4_benchmark_scores.csv"):

@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v2",
-  "created_utc": "2026-12-23T23:39:48.154278+00:00",
+  "created_utc": "2026-12-24T00:04:30.618536+00:00",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "1–4 and S1–S12",
@@ -9,8 +9,8 @@
       "current_figure": "1",
       "part": null,
       "filename": "PNG/Figure_1.png",
-      "sha256": "a536ffaf5529330cce22b842bab6d13042e7e05c159ade2bdd4438a2c7df41da",
-      "bytes": 1593282,
+      "sha256": "c589a8296cfc72fdc72fd36644cd34747e4a81dd120f74a4d0daa471f630bf68",
+      "bytes": 1749468,
       "dimensions_px": [
         3960,
         4114
@@ -25,8 +25,8 @@
       "current_figure": "2",
       "part": null,
       "filename": "PNG/Figure_2.png",
-      "sha256": "afcdc88e5de16045e89ff186a44a0008e06da1bbaac7f0c0d297a366f7b3c4e1",
-      "bytes": 4482331,
+      "sha256": "77d2da0fe99efd34515c0abc181fa2bbb05d944373b518cdec5e7cb2cc5331f7",
+      "bytes": 4655555,
       "dimensions_px": [
         3960,
         4898
@@ -41,8 +41,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "cb51bfd5383f4a941ff9b8dab5f54699871d8233f18534776d7251ab8b9b39d0",
-      "bytes": 3184783,
+      "sha256": "78581fef991f2829f5dd34eab29cd160804a4e9aa013ff0ed2756feea56aca91",
+      "bytes": 3341675,
       "dimensions_px": [
         3960,
         3684
@@ -233,8 +233,8 @@
       "current_figure": "S8",
       "part": null,
       "filename": "PNG/Figure_S8.png",
-      "sha256": "d00deb2669db4438013957124ac1fbe4cba6810b1b1fa3b878998e7bacfbd972",
-      "bytes": 674480,
+      "sha256": "e66baf362e010acbe72a3cbc0355046348d532673538af4ec95822ea0db32f9b",
+      "bytes": 771412,
       "dimensions_px": [
         3960,
         2388
@@ -334,10 +334,6 @@
     "regular_pt": 6,
     "bold_panel_letter_pt": 8,
     "regular_5pt": [
-      "1",
-      "2",
-      "3",
-      "S8",
       "S6A cell-type names",
       "S6C angled method names"
     ]
