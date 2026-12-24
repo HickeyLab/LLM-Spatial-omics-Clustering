@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v2",
-  "created_utc": "2026-12-24T00:04:30.618536+00:00",
+  "created_utc": "2026-12-24T00:20:47.619866+00:00",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "1–4 and S1–S12",
@@ -201,8 +201,8 @@
       "current_figure": "S6",
       "part": null,
       "filename": "PNG/Figure_S6.png",
-      "sha256": "62ce95b0a1a5baf21ad60c362118f8d5f6ee547ac1cc4055eba9352a0221b3db",
-      "bytes": 1967823,
+      "sha256": "03998c20243cf4a5643fa5963eb666fed032a181d6581113824e2d786a7f611e",
+      "bytes": 2043943,
       "dimensions_px": [
         4007,
         5091
@@ -332,10 +332,6 @@
   "typography": {
     "family": "Arial",
     "regular_pt": 6,
-    "bold_panel_letter_pt": 8,
-    "regular_5pt": [
-      "S6A cell-type names",
-      "S6C angled method names"
-    ]
+    "bold_panel_letter_pt": 8
   }
 }

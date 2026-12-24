@@ -78,7 +78,7 @@ def font(bold, px):
 # proportionally so that replacements fit the original Google Docs frames.
 GUTTERS = {
     "S4": [(50, 2.3), (378, 6), (425, 2.3)],
-    "S6": [(511, 3.8), (842, 2.5)],
+    "S6": [(549, 3.8), (842, 2.5)],
     "S10": [(20, 2.4)] + [(86.3 + 66.23 * i, 1.4) for i in range(7)]
     + [(626, 5), (675, 2.2)],
 }
@@ -133,8 +133,6 @@ class Artwork:
         # Fourfold supersampling keeps subpixel sizes at the requested physical scale.
         s = str(s)
         pt = 8 if bold else 6
-        if self.n == "S6" and (angle == 27 or (x == 131 and 50 < y < 310)):
-            pt = 5
         if self.n in {"4", "4_Continuation", "S4", "S6", "S10"}:
             if color in {"black", "#172321"}:
                 color = "#10222e" if bold else "#172934"
@@ -812,7 +810,53 @@ def figS6(p):
         t(xs + 98.6, y - 102, title)
         c(xs - 4, y + 3.4, xs + 195, y + 36)
         for x, s in zip(np.linspace(xs + 24.6, xs + 172.6, 4), METHODS):
+            # Place the top of every angled name the same distance below the axis.
             t(x + 10, y + 17, s, "r", 27)
+            text, pt, left, _, mask, color = p.pending[-1]
+            p.pending[-1] = (text, pt, left, round((y + 8) * p.scale), mask, color)
+    space_s6_rows(p)
+
+
+def space_s6_rows(p):
+    """Move whole dot rows and panel B into whitespace, keeping data pixels intact."""
+    src = p.image
+    layer = Image.new("RGB", src.size, "white")
+    centers = np.linspace(53.7, 305.3, 25)
+    offsets = [round((54 + i * 12.5 - y) * p.scale) for i, y in enumerate(centers)]
+    edges = (
+        [0, 48.5]
+        + list((centers[:-1] + centers[1:]) / 2)
+        + [311, 380, 511, 643, src.height / p.scale]
+    )
+    shifts = [0, *offsets, offsets[-1], round(42 * p.scale), round(34 * p.scale), 0]
+    cuts = [min(src.height, round(y * p.scale)) for y in edges]
+    previous_bottom = 0
+    for y0, y1, delta in zip(cuts[:-1], cuts[1:], shifts, strict=True):
+        band = src.crop((0, y0, src.width, y1))
+        bounds = ImageOps.invert(band).getbbox()
+        if bounds is None:
+            continue
+        left, top, right, bottom = bounds
+        if top == 0 or bottom == band.height:
+            raise ValueError("S6 band boundary crosses content")
+        if y0 + top + delta < previous_bottom or y0 + bottom + delta > src.height:
+            raise ValueError("S6 rows overlap or exceed the image frame")
+        layer.paste(band.crop(bounds), (left, y0 + top + delta))
+        previous_bottom = y0 + bottom + delta
+    p.image = layer
+    pending = []
+    for text, pt, x, y, mask, color in p.pending:
+        center = (y + mask.height / 2) / p.scale
+        if pt == 8:
+            dy = round({"A": 0, "B": 62, "C": 6}[text] * p.scale)
+        elif x + mask.width == round(131 * p.scale) and 49 < center < 310:
+            dy = offsets[np.argmin(abs(centers - center))]
+        elif 310 <= center < 400:
+            dy = offsets[-1]
+        else:
+            dy = shifts[np.searchsorted(edges, center) - 1]
+        pending.append((text, pt, x, y + dy, mask, color))
+    p.pending = pending
 
 
 def figS10(p):
