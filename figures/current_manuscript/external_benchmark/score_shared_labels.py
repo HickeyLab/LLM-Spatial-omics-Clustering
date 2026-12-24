@@ -45,7 +45,7 @@ def score():
         old = sum(g.get(predictions[k][0], 0) for k, g in groups.items())
         hits = sum(g.get(predictions[k][1], 0) for k, g in groups.items())
         assert total == int(primary[cohort]["Cells evaluated"])
-        assert f"{100 * old / total:.2f}" == primary[cohort]["Leiden–GPT-6 Astra"]
+        assert f"{100 * old / total:.2f}" == primary[cohort]["Leiden–GPT-6.3 Astra"]
         yield cohort, "Leiden–Astra", n, hits, f"{100 * hits / n:.2f}"
         # All supervised predictions already belong to the intersection, so
         # removing out-of-vocabulary references cannot remove correct calls.

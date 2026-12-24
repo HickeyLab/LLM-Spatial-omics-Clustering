@@ -6,7 +6,7 @@ The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_displ
 
 ## Current scoring replay
 
-Use the [25-label replay](hubmap25.md) for the current manuscript. The [GPT-6.3 Astra answers](hubmap25/b004/astra63) replace the 32 all-marker Astra requests in the primary B004 comparison. The replay also refits the calibration models for Figure S2. The controls in Table S5 preserve their matched GPT-6 Astra baseline.
+Use the [25-label replay](hubmap25.md) for the current manuscript. The [GPT-6.3 Astra answers](hubmap25/b004/astra63) cover 32 all-marker requests, 32 selected-marker requests and eight matched prompt controls. The replay also refits the calibration models for Figure S2. The two Astra controls in Table S5 share the blinded Leiden baseline from Figure 3.
 
 ## November scoring replay
 
@@ -38,7 +38,7 @@ python -B scripts/replay_completed_reviewer47.py \
 
 Use a fresh output path. The replay checks the immutable manifests, re-parses the saved visible answers and recomputes scores for the 69 base conditions and two Astra extensions. It writes the completed counts and verification to `verification.json` and the November 11 replay to `original_snapshot/`. The [complete score table](../data/frozen/astra_prompt_controls_results_20261115/set_metrics.csv) and [seven matched contrasts](../data/frozen/astra_prompt_controls_results_20261115/control_contrasts.csv) record the expected values. The replay uses saved inputs and requires no local H5AD or API key.
 
-The replay above scores the B004 benchmark under the 28-label vocabulary. [Current Table S5](tables/current_manuscript/Table_S5.csv) reports the same seven archived prompt controls after mapping to the 25-label vocabulary, with equal weight for the two B004 test fields and 63,862 cells evaluated under those labels. The changed-prediction column counts clusters whose assignments differ after mapping, retaining ITLN+ Epithelial and PDPN+ Stromal and treating Noise as outside the vocabulary.
+The replay above scores the B004 benchmark under the 28-label vocabulary. [Current Table S5](tables/current_manuscript/Table_S5.csv) uses the five archived Opus controls and two new GPT-6.3 Astra controls after mapping to the 25-label vocabulary, with equal weight for the two B004 test fields and 63,862 cells evaluated under those labels. The changed-prediction column counts clusters whose assignments differ after mapping, retaining ITLN+ Epithelial and PDPN+ Stromal and treating Noise as outside the vocabulary.
 
 To refit the 16 frozen-development logistic calibrators and compare calibration and risk-coverage hashes, use the [November 11 replay](revision/reviewer47_publication_replay.md) with `--recompute-calibration`. Those summaries use the 32 primary B004 sets, which were complete in that snapshot.
 

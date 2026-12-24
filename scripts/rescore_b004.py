@@ -40,10 +40,8 @@ def load_preds(n=25):
  for r in pd.read_csv(F/'b004_astra_noise_20261120/cluster_predictions.csv',dtype={'cluster_id':str}).itertuples():
   pred['leiden',r.call_id,r.arm][r.cluster_id]=r.label_code
  if n==25:
-  from b004_astra63 import assignments
-  # Preserve the contemporaneous baseline for the two matched Table S5 controls.
-  pred['leiden','openai','control_baseline']=pred['leiden','openai',MF]
-  for (method,arm),values in assignments().items():
+  from b004_astra63 import assignments, control_assignments
+  for (method,arm),values in (assignments() | control_assignments()).items():
    assert set(values)==set(pred[method,'openai',arm])
    pred[method,'openai',arm]=values
  return pred
@@ -105,8 +103,7 @@ def run(n,o):
      labelrows.append(dict(**desc,label=l,cells=mat[i].sum(),kept=mat[i,:n].sum(),correct=mat[i,i],recall=mat[i,i]/max(1,mat[i,:n].sum())))
   for (fam,arm),codes in by.items():
    if arm in ('method_named','neighborhood'):
-    baseline='control_baseline' if fam=='openai' and n==25 else MF
-    contr.append(dict(method=m,model=fam,arm=arm,changed=int(sum(codes!=by[fam,baseline]))))
+    contr.append(dict(method=m,model=fam,arm=arm,changed=int(sum(codes!=by[fam,MF]))))
   for model in FAMILIES:
    split=pd.read_csv(F/'reviewer47_offline_20261110/calibration_current_bank/calibration_cluster_split.csv',dtype={'cluster_id':str})
    split=split[split.method==m].set_index('cluster_id').partition
