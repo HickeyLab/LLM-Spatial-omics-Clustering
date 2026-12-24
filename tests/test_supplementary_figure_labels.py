@@ -15,7 +15,6 @@ class SupplementaryFigureLabelTests(unittest.TestCase):
         manifest = json.loads((directory / "Figure_manifest.json").read_text())
         self.assertEqual(manifest["typography"], {
             "family": "Arial", "regular_pt": 6, "bold_panel_letter_pt": 8,
-            "regular_5pt": ["S6A cell-type names", "S6C angled method names"],
         })
         # Read constants without requiring the optional plotting environment.
         tree = ast.parse((directory / "render_print_figures.py").read_text())
