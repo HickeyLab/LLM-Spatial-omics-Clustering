@@ -135,8 +135,6 @@ class Artwork:
         s = str(s)
         pt = 8 if bold else 6
         if self.n in {"4", "4_Continuation", "S4", "S6", "S10"}:
-            if color in {"black", "#172321"}:
-                color = "#10222e" if bold else "#172934"
             if bold:
                 x, align = 13.5, "c"
         if bold and (len(s) != 1 or s not in "ABCDEFGH"):

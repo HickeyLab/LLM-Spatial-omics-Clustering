@@ -40,6 +40,7 @@ SLOTS = {
     "S11": (3960, 3898),
     "S12": (3960, 1700),
 }
+text_color = "#000000"
 ink = "#172934"
 axis = "#81919D"
 grid = "#DBE3E7"
@@ -113,7 +114,7 @@ class Chart:
         self.canvas.setFillColor(color(col))
         self.canvas.rect(x, self.height - y - b, a, b, fill=1, stroke=0)
 
-    def text(self, x, y, s, a="c", col=ink, rot=False, *, panel_letter=False):
+    def text(self, x, y, s, a="c", col=text_color, rot=False, *, panel_letter=False):
         y *= self.ratio
         if panel_letter and s not in ("A", "B", "C"):
             raise ValueError(s)
@@ -297,7 +298,7 @@ def s11(output):
 
     def plot(x, y, wd, ht, vals, title, lims, ticks, fmt, avg=False, labels=True):
         cc = teal if avg else blue
-        chart.text(x, y - 9, title, "l", cc if avg else ink)
+        chart.text(x, y - 9, title, "l", cc if avg else text_color)
         Y = chart.frame(x, y, wd, ht, *lims, ticks, fmt, 5.9)
         xs = np.linspace(x + 5, x + wd - 5, 8)
         for j, (xx, val) in enumerate(zip(xs, vals)):
