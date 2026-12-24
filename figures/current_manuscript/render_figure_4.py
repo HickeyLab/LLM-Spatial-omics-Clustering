@@ -30,7 +30,7 @@ STELLAR_TEST = {"stellar_paper_barrett", "schurch_crc_native", "zhang_merfish_co
 STELLAR_TRAIN = "stellar_paper_tonsil"
 RAMP = ("#d86b71", "#f8f9f7", "#6db19b")
 MISSING = "#eff1f1"
-INK = "#172321"
+INK = "#000000"
 SUBTLE_INK = "#4a5854"
 DIVIDER = "#65746e"
 ROLE_MARKER = "#9b501f"
@@ -130,7 +130,7 @@ def legend(draw, top, font, show_missing):
         draw.line(((x, ramp_top), (x, ramp_top + 21)), fill=color_at(100 * (x - left) / (right - left)))
     for value in range(0, 101, 25):
         x = left + round((right - left) * value / 100)
-        draw.line(((x, ramp_top + 22), (x, ramp_top + 32)), fill=INK, width=2)
+        draw.line(((x, ramp_top + 22), (x, ramp_top + 32)), fill="#172321", width=2)
         draw.text((x, ramp_top + 57), str(value), font=font, fill=INK, anchor="mm")
 
 

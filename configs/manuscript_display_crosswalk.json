@@ -87,13 +87,13 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_4.png",
-          "sha256": "9d1e15978d2d01964792c856b642b48990b78510d899479845a109f835d6a91b",
+          "sha256": "61638903c57bb1059f1e3d66dd4e6b19d0d927ea816faab65e5b8279f5385888",
           "part": "A–B",
           "alt_text": "CODEX-to-Leiden–GPT-6.3 Astra workflow and a reference-agreement heatmap for eight HuBMAP donors and 23 external cohorts. The B004 development row shows six supervised scores from B005 training fields. The seven-donor averages exclude that row. The Barrett’s esophagus and tonsil supervised scores use the released marker values."
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_4_Continuation.png",
-          "sha256": "b963751c7d0b1a7add9b6194bac024aa4aa8177b6baba26f4a533a330c2abb9e",
+          "sha256": "ec0792bcb4113091c7187fcfa981b7facbd7b24b7c4bd6c4150ba2c4bfe4b7e3",
           "part": "C",
           "alt_text": "Reference and Leiden–Astra maps of 45,970 cells in the B006 duodenum. Astra matched 28,990 reference labels (63.06%), close to the median across 64 regions (63.08%)."
         }
@@ -101,7 +101,7 @@
       "caption": "Figure 4. Leiden–Astra reference agreement across HuBMAP donors and external cohorts. (A) CODEX workflow from cell-level feature extraction through Leiden clustering, cluster annotation by Astra, and cell-type mapping. The HuBMAP runs used means for all 47 markers. The OpenAI logo is a trademark of OpenAI. (B) Agreement for Leiden–Astra and six supervised classifiers across eight HuBMAP donors and 23 external cohorts. Astra assigned one label per Leiden cluster at maximum reasoning using marker representations and the label list specified in each request. HuBMAP scores use reference labels mapped to the 25-label vocabulary and 300 Leiden clusters per donor, with equal region weights within each donor (2,103,663 evaluated HuBMAP cells across 64 regions). The supervised comparison for B004 uses four labeled B005 training regions. For the seven additional donors, the classifiers trained on four labeled B004 regions. The seven-donor averages exclude B004. The external block covers 961,353 evaluated cells and uses the cohort-specific protocols in Table S8. Mean Astra agreement across equally weighted external cohorts was 70.67%. For Barrett’s esophagus and tonsil, classifiers used the released marker values and the other specimen as the labeled reference. We scored all cells. Classifiers could predict the nine shared labels and Astra could predict all 12 labels in Barrett’s esophagus and all 10 in tonsil. A sensitivity analysis restricted all methods to the nine shared labels (Table S8). The cluster-majority upper bound gives the highest reference agreement with one reference label per Leiden cluster under the benchmark’s scoring weights. Within each row, the scores and bound use the same cells, reference labels and scoring weights. (C) The maps show the same 45,970 cells in a duodenal region from B006. Predictions come from the 300 Leiden clusters used for B006 in panel B. The maps use common centroid coordinates and colors for the 25-label vocabulary. Astra matched the reference for 28,990 cells (63.06%). Of the two regions equally close to the median reference agreement across 64 regions (63.08%), we selected the one with lower agreement. The scale bar shows native image pixels.",
       "complete_image": {
         "path": "figures/current_manuscript/Figure_4_Complete.png",
-        "sha256": "f38e7e08ed73d3099f75b0334689b529c8d5cd8bac2b7480f5d59b6ee566a3f0"
+        "sha256": "23573588c1804d37e3b7d0ba051ab3a04750001602a2d00f7c032260a5bcc083"
       },
       "benchmark_scores": "figures/current_manuscript/Figure_4_benchmark_scores.csv",
       "renderer": "figures/current_manuscript/render_print_figures.py"
@@ -115,7 +115,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S1.png",
-          "sha256": "4aa5bb71c111245af157aa19dab8f2f7fb5acae35ff3d21823506b723b6ca6c2",
+          "sha256": "cfabf1d491c956ba9bd31fb55af917c9f124840f5f61cbe94f0264cb31e80b6b",
           "part": null
         }
       ],
@@ -133,7 +133,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S2.png",
-          "sha256": "bb803c14576e37830961ae79564921a7eafbfe2974b135b6823d3bc46595a29b",
+          "sha256": "97e3cf1a32365a2e7645c7a6cfac69cf4f11e80a13e7d6d7b4cfce0a16e2aa7f",
           "part": null,
           "alt_text": "Reference agreement for Leiden–Astra among cells retained at four vote cutoffs in each of two B004 fields. At the strictest cutoff, agreement reaches 71.78% in transverse colon and 78.93% in mid-jejunum."
         }
@@ -158,7 +158,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S3.png",
-          "sha256": "b1e015841084e01edca0775e6bfd5c25345d8e8d8e050435f3455c13971f60e9",
+          "sha256": "2c4a238a0cab6db01ccfa509728f6f9fcd1a995e7fddcd25f63c07f63a91eedd",
           "part": null
         }
       ],
@@ -176,7 +176,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S4.png",
-          "sha256": "f8127ab955ceac46115b62e949cc74747ed566de4e1a79b152fe4d912eb204d5",
+          "sha256": "1adb0159f1321e653a7494c002ad79553a55fe230ddc73e0001dc4d4cdff8f8c",
           "part": null
         }
       ],
@@ -194,17 +194,17 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_A.png",
-          "sha256": "4e90c5ab78b93cf252a563fe24a1cd50f0e2d67e516e95b17a1930a55acefc78",
+          "sha256": "e17e57d50bee26bace81ad01702ac4cdd9166ecf624e95a0b3eb1dd3e196b225",
           "part": "A"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_B.png",
-          "sha256": "fb49fa3df152e2d0380ca326cf46637cd1b40faba068422513dc6646325b60c1",
+          "sha256": "af3fe9f875196cfe6218bc8d87bb0d81d3b6e5acc8c9dcb5c10af53233c1c82a",
           "part": "B"
         },
         {
           "path": "figures/current_manuscript/PNG/Figure_S5_part_C.png",
-          "sha256": "50c7893e0602876322ee09c9e42a0e7298ce067f75bd71b4bbb2b529abe2e7e7",
+          "sha256": "c2bebfd5bec7e1f7674239800746323ad64119e96846df0ef986cb7df2343ab5",
           "part": "C"
         }
       ],
@@ -223,7 +223,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S6.png",
-          "sha256": "03998c20243cf4a5643fa5963eb666fed032a181d6581113824e2d786a7f611e",
+          "sha256": "05fa6d9e918c41e05edfc05a749d1d3e15212d6feb45ba3efd8bcded27245ffe",
           "part": null
         }
       ],
@@ -237,7 +237,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S7.png",
-          "sha256": "2f584995f7a6ec408d5c8374e589b3accbfdbd75c25339b39b598f3a8223586e",
+          "sha256": "95ba6ea4c399e16a78d926f607be62446f2a39393173fc262a91008abb029c87",
           "part": null
         }
       ],
@@ -285,7 +285,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S9.png",
-          "sha256": "06a0949ad8c88e264ccbb7ba8754e4a47180336b120901e61740b2e6e1babb3d",
+          "sha256": "783015278c0ccd0406318a292a8742907c271cb1746e2047480e85c32e1007d1",
           "part": null
         }
       ],
@@ -307,7 +307,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S10.png",
-          "sha256": "11be7a856a414f69f626da3aa059b4ec99db46fe355b77f915a1b8798b9ad9a9",
+          "sha256": "aa3f4fb8d1467ae7f29b28ba97957b520520be7506a5aa29fb860be7de5d0e82",
           "part": null
         }
       ],
@@ -325,7 +325,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S11.png",
-          "sha256": "60ead26f1f12a8294599df3dd3ea4a3d20d75e0f64119787a64b1464b46d36c8",
+          "sha256": "6a1313d3f0492b429f0b1e01a90d0b7b6a66d477efed11a78699513ea63c7c98",
           "part": null,
           "alt_text": "The equal-donor mean and eight donor plots show reference agreement across cluster counts for B004, B005, B006, B008, B009, B010, B011, and B012. Two lower plots show macro-F1 and rare-label recall."
         }
@@ -345,7 +345,7 @@
       "images": [
         {
           "path": "figures/current_manuscript/PNG/Figure_S12.png",
-          "sha256": "dc73634591006d0f91bbfe455e22d17351ef1df6c853be702130c3cceab26f07",
+          "sha256": "8a9dbfa66e874fd29714f221500f95d2a1453c62f890da17e44045d20f3958c8",
           "part": null,
           "alt_text": "Reference agreement for three annotation runs across eight HuBMAP donors. The plotted markers identify the three runs, and the adjacent columns give each donor’s percentage scores."
         }
