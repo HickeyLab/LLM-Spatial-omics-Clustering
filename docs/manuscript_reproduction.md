@@ -2,7 +2,7 @@
 
 See the [25-label replay](hubmap25.md) for the current HuBMAP results. Earlier replays retain their original vocabularies.
 
-The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_display_crosswalk.json) and [table index](supplementary_table_numbering.md) define the current manuscript figures and tables. The [B004 primary annotation bank](../data/frozen/annotation47_results_20261111/manifest.json) and [primary clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) preserve the November results and inputs. Figure S6A uses the [47-channel reference-profile manifest](../data/frozen/reference47_profiles_20261110/manifest.json), covering all 27 non-Noise reference types and all 47 stored channels. The scoring replays below run offline after dependency installation. They use saved model outputs and frozen clustering assignments. Optional recalibration fits use the frozen development data. Use the [environment guide](environments.md) to select the right dependency file.
+The [figure map](figure_map.md), [display crosswalk](../configs/manuscript_display_crosswalk.json) and [table index](supplementary_table_numbering.md) define the current manuscript figures and tables. The [B004 primary annotation bank](../data/frozen/annotation47_results_20261111/manifest.json) and [primary clustering manifest](../data/frozen/clustering47_primary_20261108/manifest.json) preserve the November results and inputs. Figure S6A displays [25 reference cell types across 47 markers](hubmap25/profiles.csv) for 209,587 B004 cells. The [earlier reference-profile manifest](../data/frozen/reference47_profiles_20261110/manifest.json) preserves the 27 non-Noise categories before mapping. The scoring replays below run offline after dependency installation. They use saved model outputs and frozen clustering assignments. Optional recalibration fits use the frozen development data. Use the [environment guide](environments.md) to select the right dependency file.
 
 ## Current scoring replay
 
@@ -81,7 +81,7 @@ This maintenance command updates the native artwork and notebook previews. The s
 
 Figures 1, S3, S4 and S5 use the compensation and matching inputs pinned to [Duke record 565](../configs/duke_record_565_manifest.json). The native renderer reproduces the earlier exports with identifiers `1 S1 S2 S3A S3B S3C`. The current Figure S5B and S5C show Leiden results. [Figure S5 source data and renderer](../figures/current_manuscript/figure_s5_source_data.md)
 
-The Figure S6A profiles can be regenerated from the checksum-matched reference H5AD using `scripts/revision/prepare_reference47_profiles.py`. Its arguments specify the H5AD, exact reference-cell keys, protocol and a fresh output directory. The source uses the stored values for the 45 H5AD X channels and the CD123/CDX2 observation channels. The frozen profile CSV is sufficient for ordinary figure replay.
+The current Figure S6A uses the [25-label profiles](hubmap25/profiles.csv) in the [marker order documented in the figure map](figure_map.md). The earlier 27-category profiles can be regenerated from the checksum-matched reference H5AD using `scripts/revision/prepare_reference47_profiles.py`. Its arguments specify the H5AD, exact reference-cell keys, protocol and a fresh output directory. The source uses the stored values for the 45 H5AD X channels and the CD123/CDX2 observation channels. The frozen profile CSV is sufficient for ordinary figure replay.
 
 ## Archived entry points
 
