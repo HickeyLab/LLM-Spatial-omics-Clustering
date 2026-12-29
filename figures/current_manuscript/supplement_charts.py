@@ -253,28 +253,32 @@ def s12(output):
         table.loc["Mean"],
         pd.read_csv(H / "summary.csv").set_index("arm").loc[arm, "agreement"],
     )
-    colors = [blue, orange, slate]
+    colors = ["#26597b", "#b4643a", "#687485"]
+    radii = [2.45, 2.22, 2.8]
     pos = lambda x: 45 + (x - 60) * 29
     cols = [341, 391, 441]
-    chart.text(20, 11, "Donor")
-    chart.text(175.5, 11, "Reference agreement (%)")
+    chart.text(19, 10, "Donor")
+    chart.text(175.5, 10, "Reference agreement (%)")
     for j, x in enumerate(cols):
-        chart.mark(x - 13, 11, colors[j], [2.65, 2.4, 3.15][j], "os^"[j])
-        chart.text(x + 4.5, 11, "Run " + str(j + 1))
-    for i in range(0, 9, 2):
-        chart.rect(1, 20 + 23 * i, 466, 23, band)
+        chart.mark(x - 11, 10, colors[j], radii[j], "os^"[j], lw=0.4)
+        chart.text(x + 3.7, 10, "Run " + str(j + 1))
+    for i in range(0, 8, 2):
+        chart.rect(1, 20 + 23 * i, 466, 23, "#f5f7f9")
+    chart.rect(1, 204, 466, 23, "#edf1f6")
+    chart.line(1, 204, 467, 204, "#91a2b4", 0.48)
+    chart.line(1, 20, 467, 20, "#91a2b4", 0.39)
     for k in range(60, 70):
         x = pos(k)
-        chart.line(x, 20, x, 227, "#d3dcdf", 0.35)
-        chart.text(x, 236, k)
-    chart.line(45, 227, 306, 227)
-    chart.line(1, 204, 467, 204, "#94a4ae", 0.55)
+        chart.line(x, 20, x, 204, "#e0e6ec", 0.32)
+        chart.line(x, 227, x, 230, "#8395a6", 0.38)
+        chart.text(x, 238, k)
+    chart.line(45, 227, 306, 227, "#8395a6", 0.4)
     for i, (donor, vs) in enumerate(table.iterrows()):
         y = 31.5 + i * 23
-        chart.text(20, y, donor)
+        chart.text(19, y, donor)
         for j, v in enumerate(vs):
             chart.mark(
-                pos(v), y + (j - 1) * 5.5, colors[j], [2.65, 2.4, 3.15][j], "os^"[j]
+                pos(v), y + (j - 1) * 5.5, colors[j], radii[j], "os^"[j], lw=0.4
             )
             chart.text(cols[j], y, f"{v:.2f}")
     chart.save(output / f"Figure_{chart.name}.png")
