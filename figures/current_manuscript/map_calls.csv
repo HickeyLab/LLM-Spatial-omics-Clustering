@@ -1,0 +1,301 @@
+cluster_id,Helium,Opus,Astra,DeepSeek
+0::0,TA,CD57+ Enterocyte,MUC1+ Enterocyte,CD57+ Enterocyte
+0::1,Enterocyte,Enterocyte,Enterocyte,Enterocyte
+0::2,ITLN+ Epithelial,ITLN+ Epithelial,ITLN+ Epithelial,ITLN+ Epithelial
+0::3,TA,Cycling TA,TA,Cycling TA
+0::4,TA,TA,Enterocyte,TA
+0::5,TA,TA,TA,TA
+0::6,Enterocyte,Enterocyte,Enterocyte,ITLN+ Epithelial
+10::0,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+10::1,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+10::2,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+10::3,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+10::4,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+10::5,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+10::6,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+11::0,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+11::1,Plasma,Plasma,Plasma,Stroma
+11::2,Plasma,Stroma,Stroma,DC
+11::3,Plasma,Plasma,Plasma,Stroma
+11::4,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+11::5,Plasma,Plasma,Plasma,Plasma
+11::6,M2 Macrophage,Stroma,Stroma,Stroma
+12::0,Endothelial,Endothelial,Endothelial,Endothelial
+12::1,Endothelial,Endothelial,Endothelial,Smooth muscle
+12::2,Endothelial,Endothelial,Endothelial,Endothelial
+12::3,Endothelial,Endothelial,Endothelial,Endothelial
+12::4,Endothelial,Endothelial,Endothelial,Endothelial
+12::5,Endothelial,Endothelial,Endothelial,Endothelial
+12::6,Endothelial,Endothelial,Endothelial,Endothelial
+13::0,Goblet,Neuroendocrine,Goblet,Neuroendocrine
+13::1,Goblet,Goblet,Goblet,Goblet
+13::2,Goblet,Goblet,Goblet,Goblet
+13::3,Goblet,Goblet,Goblet,Cycling TA
+13::4,Goblet,Goblet,Goblet,MUC1+ Enterocyte
+13::5,Goblet,Goblet,Goblet,Goblet
+13::6,Goblet,Goblet,Goblet,CD66+ Enterocyte
+14::0,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+14::1,B,B,B,B
+14::2,CD4+ T cell,Plasma,CD4+ T cell,CD4+ T cell
+14::3,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+14::4,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+14::5,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+14::6,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+15::0,Nerve,PDPN+ Stromal,Nerve,PDPN+ Stromal
+15::1,Nerve,Nerve,Nerve,Nerve
+15::2,Nerve,Nerve,Nerve,Nerve
+15::3,Nerve,Stroma,Nerve,Nerve
+15::4,Nerve,Plasma,Nerve,Plasma
+15::5,Nerve,Nerve,Nerve,Nerve
+15::6,Nerve,Nerve,Nerve,Nerve
+16::0,M1 Macrophage,M1 Macrophage,M1 Macrophage,M1 Macrophage
+16::1,M1 Macrophage,DC,M1 Macrophage,M1 Macrophage
+16::2,M1 Macrophage,DC,M1 Macrophage,M2 Macrophage
+16::3,M1 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+16::4,M1 Macrophage,M1 Macrophage,M1 Macrophage,M2 Macrophage
+16::5,M1 Macrophage,M1 Macrophage,M1 Macrophage,M2 Macrophage
+16::6,M1 Macrophage,M1 Macrophage,M1 Macrophage,M1 Macrophage
+17::0,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+17::1,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+17::2,B,B,B,B
+17::3,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+17::4,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+17::5,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+17::6,CD4+ T cell,CD4+ T cell,CD4+ T cell,CD4+ T cell
+18::0,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+18::1,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+18::2,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+18::3,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+18::4,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+18::5,CD8+ T,NK,CD8+ T,CD8+ T
+18::6,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+19::1,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+19::3,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+19::4,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+19::5,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+19::6,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+19::coarsened_012,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+1::0,TA,TA,CD66+ Enterocyte,CD57+ Enterocyte
+1::1,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+1::2,CD66+ Enterocyte,Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+1::3,CD66+ Enterocyte,CD57+ Enterocyte,CD66+ Enterocyte,CD57+ Enterocyte
+1::4,Goblet,MUC1+ Enterocyte,CD66+ Enterocyte,MUC1+ Enterocyte
+1::5,ITLN+ Epithelial,ITLN+ Epithelial,CD66+ Enterocyte,ITLN+ Epithelial
+1::6,Enterocyte,Enterocyte,CD66+ Enterocyte,TA
+20::0,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+20::1,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+20::2,M2 Macrophage,M1 Macrophage,M2 Macrophage,M2 Macrophage
+20::3,DC,DC,DC,DC
+20::4,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+20::5,M2 Macrophage,M1 Macrophage,M2 Macrophage,M2 Macrophage
+20::6,M2 Macrophage,M1 Macrophage,M2 Macrophage,M2 Macrophage
+21::0,Nerve,Nerve,Nerve,Nerve
+21::1,Nerve,Nerve,Nerve,Nerve
+21::2,Nerve,Nerve,Nerve,Nerve
+21::3,Nerve,Nerve,Nerve,Nerve
+21::4,Nerve,Nerve,Nerve,Nerve
+21::5,Nerve,Neuroendocrine,Nerve,Nerve
+21::6,Nerve,Nerve,Nerve,Nerve
+22::0,Smooth muscle,Stroma,Stroma,Smooth muscle
+22::1,Smooth muscle,Stroma,Smooth muscle,Smooth muscle
+22::2,Smooth muscle,Stroma,Stroma,Smooth muscle
+22::5,Smooth muscle,Stroma,Stroma,Smooth muscle
+22::coarsened_015,Smooth muscle,Stroma,Smooth muscle,Smooth muscle
+23::2,PDPN+ Stromal,Stroma,Stroma,Stroma
+23::3,PDPN+ Stromal,Stroma,Stroma,Stroma
+23::4,Enterocyte,Stroma,Enterocyte,Enterocyte
+23::5,Enterocyte,Stroma,Enterocyte,Enterocyte
+23::coarsened_016,PDPN+ Stromal,Stroma,Stroma,Stroma
+24::0,Plasma,Plasma,Plasma,Plasma
+24::1,Plasma,Plasma,Plasma,Plasma
+24::2,Plasma,Plasma,Plasma,Plasma
+24::3,Plasma,Plasma,Plasma,Plasma
+24::4,Plasma,B,Plasma,B
+24::5,Plasma,Plasma,Plasma,Plasma
+24::6,Plasma,B,Plasma,B
+25::0,CD57+ Enterocyte,Enterocyte,CD66+ Enterocyte,CD57+ Enterocyte
+25::1,Goblet,Goblet,CD66+ Enterocyte,Goblet
+25::2,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,Cycling TA
+25::3,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+25::4,Cycling TA,TA,Cycling TA,Cycling TA
+25::5,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,Enterocyte
+25::6,MUC1+ Enterocyte,Enterocyte,CD66+ Enterocyte,MUC1+ Enterocyte
+26::0,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+26::1,M2 Macrophage,M2 Macrophage,Smooth muscle,Smooth muscle
+26::2,Plasma,Smooth muscle,Smooth muscle,Smooth muscle
+26::3,Smooth muscle,CD8+ T,Smooth muscle,Smooth muscle
+26::4,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+26::5,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+26::6,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+27::0,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal
+27::1,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal
+27::2,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,Endothelial
+27::3,PDPN+ Stromal,Endothelial,PDPN+ Stromal,Endothelial
+27::4,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal
+27::5,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal
+27::6,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal
+28::2,CD66+ Enterocyte,Stroma,Stroma,CD66+ Enterocyte
+28::3,CD66+ Enterocyte,Stroma,Stroma,CD66+ Enterocyte
+28::5,Stroma,Stroma,Stroma,Endothelial
+28::coarsened_011,Stroma,Stroma,MUC1+ Enterocyte,MUC1+ Enterocyte
+29::0,ICC,ICC,ICC,ICC
+29::1,ICC,ICC,ICC,ICC
+29::2,ICC,ICC,ICC,ICC
+29::3,ICC,ICC,ICC,ICC
+29::4,ICC,ICC,ICC,ICC
+29::5,ICC,ICC,ICC,ICC
+29::6,ICC,ICC,ICC,ICC
+2::0,Plasma,Plasma,Plasma,Plasma
+2::1,Plasma,CD4+ T cell,Plasma,Plasma
+2::2,Plasma,NK,Plasma,Plasma
+2::3,Plasma,Plasma,Plasma,Plasma
+2::4,Plasma,Plasma,Plasma,Plasma
+2::5,Plasma,M2 Macrophage,Plasma,M2 Macrophage
+2::6,Plasma,Plasma,Plasma,Plasma
+30::0,TA,TA,Cycling TA,Cycling TA
+30::1,TA,Enterocyte,Cycling TA,ITLN+ Epithelial
+30::2,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+30::3,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+30::4,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+30::5,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+30::6,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+31::0,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+31::1,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+31::4,CD66+ Enterocyte,Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+31::5,CD66+ Enterocyte,Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+31::coarsened_014,Enterocyte,Enterocyte,CD66+ Enterocyte,ITLN+ Epithelial
+32::coarsened_013,Enterocyte,Enterocyte,CD66+ Enterocyte,ITLN+ Epithelial
+32::coarsened_019,Enterocyte,Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+33::0,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+33::1,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+33::2,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+33::3,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+33::4,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+33::5,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+33::6,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+34::0,NK,NK,NK,Paneth
+34::1,NK,ICC,NK,Paneth
+34::2,NK,NK,NK,Paneth
+34::3,NK,CD8+ T,NK,Paneth
+34::4,NK,ICC,NK,Paneth
+34::5,NK,Nerve,NK,Paneth
+34::6,NK,NK,NK,Paneth
+35::0,Enterocyte,Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+35::1,Enterocyte,Enterocyte,Enterocyte,MUC1+ Enterocyte
+35::2,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+35::3,Enterocyte,Enterocyte,Enterocyte,TA
+35::4,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+35::5,Enterocyte,NK,CD8+ T,NK
+36::0,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+36::1,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+36::2,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+36::3,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+36::4,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+36::5,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+37::0,Smooth muscle,Stroma,Smooth muscle,Smooth muscle
+37::1,Smooth muscle,Stroma,Smooth muscle,Smooth muscle
+37::2,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+37::3,Smooth muscle,Stroma,Smooth muscle,Smooth muscle
+37::4,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+37::5,Smooth muscle,Stroma,Smooth muscle,Smooth muscle
+38::0,DC,DC,DC,DC
+38::1,M2 Macrophage,M1 Macrophage,DC,M2 Macrophage
+38::2,M2 Macrophage,M2 Macrophage,DC,M2 Macrophage
+38::3,DC,DC,DC,M1 Macrophage
+38::4,DC,DC,DC,DC
+38::5,DC,DC,DC,DC
+39::0,B,B,B,B
+39::1,B,B,B,B
+39::2,Plasma,B,B,Plasma
+39::3,B,B,B,B
+39::4,Plasma,B,B,Plasma
+39::5,B,B,B,B
+3::0,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+3::1,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+3::2,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+3::3,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+3::4,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+3::5,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+3::6,CD8+ T,CD8+ T,CD8+ T,CD8+ T
+40::coarsened_003,Enterocyte,Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+40::coarsened_005,Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+40::coarsened_007,Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+41::1,Enterocyte,Enterocyte,MUC1+ Enterocyte,Enterocyte
+41::2,Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+41::3,Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+41::5,Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte,MUC1+ Enterocyte
+41::coarsened_008,MUC1+ Enterocyte,MUC1+ Enterocyte,Stroma,MUC1+ Enterocyte
+42::0,Stroma,Stroma,Stroma,ICC
+42::2,Neuroendocrine,Neuroendocrine,Stroma,Neuroendocrine
+42::4,Neuroendocrine,Neuroendocrine,Stroma,Neuroendocrine
+42::5,Smooth muscle,NK,Stroma,NK
+42::coarsened_006,Smooth muscle,Stroma,Stroma,NK
+43::0,Neuroendocrine,Neuroendocrine,Neuroendocrine,Neuroendocrine
+43::1,Neuroendocrine,Neuroendocrine,Neuroendocrine,Neuroendocrine
+43::2,CD8+ T,CD57+ Enterocyte,CD8+ T,Neuroendocrine
+43::3,Neuroendocrine,Neuroendocrine,Neuroendocrine,Neuroendocrine
+43::4,Neuroendocrine,Neuroendocrine,Neuroendocrine,Neuroendocrine
+43::5,Neuroendocrine,Neuroendocrine,Neuroendocrine,Neuroendocrine
+44::0,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+44::1,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+44::4,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+44::coarsened_018,M2 Macrophage,M2 Macrophage,M2 Macrophage,M2 Macrophage
+45::0,Paneth,Paneth,Paneth,Paneth
+45::1,Paneth,Paneth,Paneth,Paneth
+45::2,Paneth,Paneth,Paneth,Paneth
+45::3,Paneth,Paneth,Paneth,Paneth
+46::0,NK,Plasma,NK,Plasma
+46::1,NK,NK,M1 Macrophage,CD4+ T cell
+46::2,NK,CD8+ T,CD8+ T,B
+46::3,NK,NK,NK,Paneth
+47::0,Enterocyte,Enterocyte,Enterocyte,Enterocyte
+47::1,Enterocyte,Enterocyte,Enterocyte,Neuroendocrine
+48::0,Goblet,Goblet,Goblet,Goblet
+48::1,Goblet,Goblet,Goblet,Goblet
+49::0,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+49::1,Smooth muscle,Nerve,Smooth muscle,Smooth muscle
+4::0,ITLN+ Epithelial,Enterocyte,TA,ITLN+ Epithelial
+4::1,Cycling TA,Cycling TA,Cycling TA,Cycling TA
+4::2,ITLN+ Epithelial,ITLN+ Epithelial,ITLN+ Epithelial,Cycling TA
+4::3,ITLN+ Epithelial,TA,TA,Cycling TA
+4::4,ITLN+ Epithelial,ITLN+ Epithelial,ITLN+ Epithelial,Cycling TA
+4::5,Enterocyte,Enterocyte,Enterocyte,CD66+ Enterocyte
+4::6,ITLN+ Epithelial,TA,ITLN+ Epithelial,ITLN+ Epithelial
+50::0,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+51::0,Cycling TA,NK,Cycling TA,M1 Macrophage
+52::0,Neutrophil,Neutrophil,Neutrophil,Neutrophil
+53::0,Neuroendocrine,CD8+ T,Neuroendocrine,Neuroendocrine
+54::0,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+5::0,Enterocyte,Enterocyte,Enterocyte,Enterocyte
+5::1,CD57+ Enterocyte,TA,CD57+ Enterocyte,TA
+5::2,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte
+5::3,CD66+ Enterocyte,CD66+ Enterocyte,CD66+ Enterocyte,CD57+ Enterocyte
+5::4,Enterocyte,Enterocyte,Enterocyte,CD66+ Enterocyte
+5::5,CD8+ T,Enterocyte,Enterocyte,CD8+ T
+5::6,Enterocyte,Enterocyte,Enterocyte,Enterocyte
+6::0,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+6::1,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+6::2,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+6::3,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+6::4,Goblet,Stroma,Nerve,NK
+6::5,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+6::6,Smooth muscle,Smooth muscle,Smooth muscle,Smooth muscle
+7::0,Endothelial,Endothelial,Endothelial,Endothelial
+7::1,Endothelial,Endothelial,Endothelial,Endothelial
+7::2,Endothelial,Endothelial,Endothelial,Endothelial
+7::3,Endothelial,M2 Macrophage,Endothelial,M2 Macrophage
+7::4,Endothelial,Endothelial,Endothelial,Endothelial
+7::5,Endothelial,Endothelial,Endothelial,Endothelial
+7::6,Endothelial,Endothelial,Endothelial,Endothelial
+8::1,Smooth muscle,Stroma,Stroma,NK
+8::4,Nerve,Nerve,Nerve,Nerve
+8::6,Smooth muscle,Stroma,Stroma,NK
+8::coarsened_017,Smooth muscle,Stroma,Stroma,NK
+8::coarsened_020,Smooth muscle,Stroma,Stroma,NK
+9::0,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal,PDPN+ Stromal
+9::1,Stroma,Stroma,Stroma,MUC1+ Enterocyte
+9::2,Stroma,Stroma,Stroma,MUC1+ Enterocyte
+9::3,MUC1+ Enterocyte,Stroma,Stroma,MUC1+ Enterocyte
+9::4,Endothelial,Stroma,Endothelial,Endothelial
+9::5,Stroma,Stroma,Stroma,Stroma
+9::6,Stroma,Stroma,Stroma,Stroma

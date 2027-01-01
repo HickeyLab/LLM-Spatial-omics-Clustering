@@ -1,4 +1,4 @@
-"""Generate tables for Figures 3, S2, S7 and S8 from the B004 annotation replay."""
+"""Generate historical tables for Figures 3, S2, S7 and S8 from the B004 annotation replay."""
 
 import argparse
 import csv

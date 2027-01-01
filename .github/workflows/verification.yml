@@ -54,6 +54,12 @@ jobs:
             data/frozen/reviewer47_response_evidence_20261111
             data/frozen/reviewer47_deepseek_completion_20261115
             data/frozen/astra_prompt_controls_results_20261115
+            data/frozen/donor47_results_20261114/scientific_inputs
+            data/frozen/reviewer47_offline_20261110/calibration_current_bank
+            docs/hubmap25/b004
+            docs/tables/current_manuscript
+            figures/current_manuscript
+            tests
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
@@ -61,3 +67,5 @@ jobs:
         run: python -m pip install -r requirements-reviewer47.txt
       - name: Replay from saved responses
         run: python -B scripts/replay_completed_reviewer47.py --output "$RUNNER_TEMP/b004"
+      - name: Verify direct 25-label and historical results
+        run: python -B -m unittest discover -s tests -p 'test_b004*.py'

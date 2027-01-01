@@ -1,0 +1,17 @@
+model,method,arm,cells,agreement_pct,macro_f1,clustering_method
+Astra,flowsom,all_means_fractions,63862,39.39129000767525,0.28958959102252946,FlowSOM
+Astra,leiden,all_means_fractions,63862,61.112395035179205,0.4879866416798889,Leiden
+Astra,pixie_tiff,all_means_fractions,63862,51.07853925046659,0.3174695045014275,PIXIE
+Astra,spatialsort,all_means_fractions,63862,41.997652525424016,0.24049031081510114,SpatialSort
+DeepSeek,flowsom,all_means_fractions,63862,38.88889183637298,0.3038396722097779,FlowSOM
+DeepSeek,leiden,all_means_fractions,63862,51.31521593464917,0.3882997366873195,Leiden
+DeepSeek,pixie_tiff,all_means_fractions,63862,43.922427426064324,0.27158951967865264,PIXIE
+DeepSeek,spatialsort,all_means_fractions,63862,39.56738233545277,0.23239533481397195,SpatialSort
+Helium,flowsom,all_means_fractions,63862,37.725754683650464,0.27794217561937645,FlowSOM
+Helium,leiden,all_means_fractions,63862,62.94825907834924,0.46514677939640436,Leiden
+Helium,pixie_tiff,all_means_fractions,63862,49.431966860060925,0.31055309765926786,PIXIE
+Helium,spatialsort,all_means_fractions,63862,42.26384885223005,0.23742504432537187,SpatialSort
+Opus,flowsom,all_means_fractions,63862,48.202843103850086,0.31924061611487264,FlowSOM
+Opus,leiden,all_means_fractions,63862,55.43068126575184,0.4357225990486263,Leiden
+Opus,pixie_tiff,all_means_fractions,63862,48.970405589530216,0.3037238471446991,PIXIE
+Opus,spatialsort,all_means_fractions,63862,38.70745876568012,0.2389657058818866,SpatialSort

@@ -1,4 +1,4 @@
-"""Build B004 manuscript tables from saved scores for each label set."""
+"""Build historical B004 tables from saved scores for each label set."""
 from pathlib import Path
 import csv,itertools,argparse
 import pandas as pd
@@ -20,7 +20,8 @@ def tables(folder,out,n):
     out.mkdir(parents=True,exist_ok=True)
     for q in (3,5,6,7):
         file=f'Table_S{q}.csv'
-        header,*rows=list(csv.reader((base/file).open()))
+        source = base if q == 7 else ROOT/'docs/hubmap25/b004/historical_display'
+        header,*rows=list(csv.reader((source/file).open()))
         result=[header]
         for r in rows:
             method=METHODS[r[0].split('–')[0]]

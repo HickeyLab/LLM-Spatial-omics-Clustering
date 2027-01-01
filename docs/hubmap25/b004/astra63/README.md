@@ -1,4 +1,6 @@
-# B004 GPT-6.3 Astra annotation
+# Historical B004 GPT-6.3 Astra annotation
+
+These 28-choice runs predate the [direct 25-label benchmark](../direct25). All figure and table references below describe the earlier display.
 
 On 23 December 2026, GPT-6.3 Astra annotated 1,128 clusters twice, once with means for all 47 markers and once with those means and positive fractions. Leiden, FlowSOM, SpatialSort and PIXIE contributed 300, 299, 229 and 300 clusters. The other three models retained their earlier predictions.
 

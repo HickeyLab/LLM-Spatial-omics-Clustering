@@ -3,7 +3,6 @@
 import csv
 import gzip
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
@@ -12,42 +11,33 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "data/frozen/annotation47_results_20261111"
 FIELD = "8da8f27977d946b8c912d42c8827b55c"
-FAMILIES = ["google", "anthropic", "openai", "deepseek"]
 UM_PER_PIXEL = 0.37744
 
 
 def maps(art, cells, scores):
-    sys.path.insert(0, str(ROOT / "scripts"))
-    from b004_astra63 import assignments
-
     vocab = json.loads((ROOT / "docs/hubmap25/labels.json").read_text())
     crosswalk = vocab["crosswalk"]
-    astra = assignments()["leiden", "all_means_fractions"]
+
     with gzip.open(SOURCE / "reference_cells.csv.gz", "rt") as stream:
         points = [r for r in csv.DictReader(stream)
                   if r["File_ID"] == FIELD and r["truth_label"] != "Noise"]
     assert len(points) == len({r["ID"] for r in points}) == 33262
     assert all(r["split"] == "test" for r in points)
-    with (SOURCE / "cluster_predictions.csv").open() as stream:
-        calls = [r for r in csv.DictReader(stream)
-                 if r["method"] == "leiden" and r["arm"] == "all_means_fractions"]
+    with Path(__file__).with_name("map_calls.csv").open() as stream:
+        calls = list(csv.DictReader(stream))
     reference = [crosswalk[r["truth_label"]] for r in points]
     panels = [reference]
-    for family, model in zip(FAMILIES, ["Argon", "Opus", "Astra", "DeepSeek"], strict=True):
-        labels = {r["cluster_id"]: crosswalk[r["pred_label"]] for r in calls
-                  if r["model_family"] == family}
-        if family == "openai":
-            assert labels.keys() == astra.keys()
-            labels = {key: crosswalk[vocab["original"][value]] for key, value in astra.items()}
+    for model in ["Helium","Opus","Astra","DeepSeek"]:
+        labels = {r["cluster_id"]: r[model] for r in calls}
         assert len(labels) == 300
         predicted = [labels[r["leiden"]] for r in points]
         # Check each plotted subset against the independently scored field.
         row, = [r for r in scores if r["field"] == FIELD and r["method"] == "leiden"
                 and r["model"] == model]
         correct = sum(a == b for a, b in zip(reference, predicted))
-        retained = len(points) - predicted.count(None)
-        assert retained == int(row["retained_cells"])
-        assert abs(correct * 100 / retained - float(row["retained"])) < 1e-9
+        assert set(predicted) <= set(vocab["choices"])
+        assert len(points) == int(row["cells"])
+        assert abs(correct * 100 / len(points) - float(row["agreement_pct"])) < 1e-9
         panels.append(predicted)
 
     # Sample the same categorical key used for all five maps.

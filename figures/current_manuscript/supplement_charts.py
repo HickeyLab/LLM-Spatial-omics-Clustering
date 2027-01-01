@@ -365,9 +365,9 @@ def s2(output):
     d = pd.read_csv(F / "figure_s2_coverage.csv")
     x = 40
     wd = 358
-    Y = chart.frame(x, 23, wd, 157, 60, 81, range(60, 81, 5))
-    X = lambda v: 40 + v * wd / 55
-    for t in range(0, 51, 10):
+    Y = chart.frame(x, 23, wd, 157, 55, 81, range(55, 81, 5))
+    X = lambda v: 40 + (v + 1.3) * wd / 62
+    for t in range(0, 61, 10):
         chart.text(X(t), 188, t)
     chart.text(9, 101, "Reference agreement (%)", rot=True)
     chart.text(x + wd / 2, 203, "Evaluated cells excluded (%)")
@@ -382,7 +382,7 @@ def s2(output):
             chart.line(x, y, u, v, cl, 1.2)
         for x, y, v in z:
             chart.mark(x, y, cl, 2.55, kind)
-            chart.text(x, y - 8, v, col=cl)
+            chart.text(x, y + (8 if kind=="s" and v in (1,2) else -8), v, col=cl)
     chart.save(output / f"Figure_{chart.name}.png")
 
 
@@ -547,7 +547,7 @@ def s1(path, counts=F / "figure_s1_confusion_counts.csv"):
     d = read_counts(counts)
     for j, (t, title, mx, ticks) in enumerate(
         [
-            (d, "Cell count", d.to_numpy().max(), range(0, 6001, 1000)),
+            (d, "Cell count", 6000, range(0, 6001, 1000)),
             (
                 100 * d.div(d.sum(axis=1), axis=0),
                 "Row fraction (%)",
@@ -572,7 +572,7 @@ def s1(path, counts=F / "figure_s1_confusion_counts.csv"):
         )
         chart.heat(x, 33, wd, 149, t, 0, mx, None, colormaps["Reds"], gap=0)
         for i, s in enumerate(t.columns):
-            chart.text(x + wd / 26 * (i + 0.5), 186, s, "r", rot=True)
+            chart.text(x + wd / len(t.columns) * (i + 0.5), 186, s, "r", rot=True)
         chart.text(x + wd / 2, 244, "Predicted label")
     for i, s in enumerate(d.index):
         chart.text(68, 33 + 149 / 25 * (i + 0.5), s, "r")

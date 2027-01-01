@@ -1,4 +1,4 @@
-"""Keep all current B004 comparisons tied to the same DeepSeek calls."""
+"""Keep all historical B004 comparisons tied to the same DeepSeek calls."""
 
 import csv
 import gzip
@@ -11,7 +11,7 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-FIG = ROOT / 'figures/current_manuscript'
+FIG = ROOT / 'docs/hubmap25/b004/historical_display'
 DATA = ROOT / 'docs/hubmap25'
 BANK = ROOT / 'data/frozen/annotation47_results_20261111'
 ARM = 'all_means_fractions'
@@ -44,7 +44,7 @@ class OriginalPredictionsTests(unittest.TestCase):
         self.assertEqual(len(cells), 63862)
         main = [r for r in read(FIG / 'figure_3_retained_scores.csv') if r['model'] == 'DeepSeek']
         self.assertEqual(len(main), 4)
-        table = read(ROOT / 'docs/tables/current_manuscript/Table_S3.csv')
+        table = read(FIG / 'Table_S3.csv')
         sensitivity = read(FIG / 'figure_s7_agreement_components.csv')
         marker = read(FIG / 'figure_s8_retained_scores.csv')
         for row in main:

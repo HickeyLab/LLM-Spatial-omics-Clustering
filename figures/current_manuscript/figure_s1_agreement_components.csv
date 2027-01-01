@@ -2,7 +2,7 @@ cluster,cells,majority,majority_cells,prediction,matches
 0::0,8,MUC1+ Enterocyte,5,CD57+ Enterocyte,0
 0::1,345,Enterocyte,337,Enterocyte,337
 0::2,77,Enterocyte,39,ITLN+ Epithelial,4
-0::3,309,Enterocyte,267,TA,0
+0::3,309,Enterocyte,267,Cycling TA,7
 0::4,743,Enterocyte,353,TA,101
 0::5,9,Enterocyte,7,TA,1
 0::6,1478,Enterocyte,880,Enterocyte,880
@@ -13,13 +13,13 @@ cluster,cells,majority,majority_cells,prediction,matches
 10::4,148,M2 Macrophage,142,M2 Macrophage,142
 10::5,92,M2 Macrophage,84,M2 Macrophage,84
 10::6,1435,M2 Macrophage,1107,M2 Macrophage,1107
-11::0,102,M2 Macrophage,59,Noise,0
+11::0,102,M2 Macrophage,59,M2 Macrophage,59
 11::1,625,Stroma,451,Plasma,109
-11::2,715,Stroma,493,Noise,0
+11::2,715,Stroma,493,Stroma,493
 11::3,647,Stroma,410,Plasma,156
 11::4,123,Stroma,79,CD4+ T cell,14
 11::5,203,Stroma,138,Plasma,9
-11::6,1362,Stroma,806,Noise,0
+11::6,1362,Stroma,806,Stroma,806
 12::0,292,Endothelial,255,Endothelial,255
 12::1,35,Endothelial,23,Endothelial,23
 12::2,99,Stroma,69,Endothelial,27
@@ -27,7 +27,7 @@ cluster,cells,majority,majority_cells,prediction,matches
 12::4,147,Endothelial,132,Endothelial,132
 12::5,107,Endothelial,89,Endothelial,89
 12::6,764,Endothelial,649,Endothelial,649
-13::0,22,Goblet,16,MUC1+ Enterocyte,2
+13::0,22,Goblet,16,Neuroendocrine,3
 13::1,109,Goblet,98,Goblet,98
 13::2,66,Goblet,55,Goblet,55
 13::3,305,Goblet,287,Goblet,287
@@ -36,16 +36,16 @@ cluster,cells,majority,majority_cells,prediction,matches
 13::6,1072,Goblet,956,Goblet,956
 14::0,83,CD8+ T,50,CD4+ T cell,5
 14::1,6,CD4+ T cell,3,B,1
-14::2,182,Plasma,100,CD4+ T cell,64
+14::2,182,Plasma,100,Plasma,100
 14::3,91,CD4+ T cell,70,CD4+ T cell,70
 14::4,179,CD4+ T cell,96,CD4+ T cell,96
 14::5,11,CD4+ T cell,7,CD4+ T cell,7
 14::6,557,CD4+ T cell,344,CD4+ T cell,344
-15::0,427,Nerve,266,Stroma,78
+15::0,427,Nerve,266,PDPN+ Stromal,29
 15::1,164,Nerve,163,Nerve,163
 15::2,171,Nerve,125,Nerve,125
-15::3,108,Nerve,57,Nerve,57
-15::4,89,Nerve,55,Nerve,55
+15::3,108,Nerve,57,Stroma,13
+15::4,89,Nerve,55,Plasma,34
 15::5,92,Nerve,92,Nerve,92
 15::6,685,Nerve,583,Nerve,583
 16::0,105,M2 Macrophage,36,M1 Macrophage,5
@@ -54,7 +54,7 @@ cluster,cells,majority,majority_cells,prediction,matches
 16::3,136,CD4+ T cell,72,M2 Macrophage,39
 16::4,169,M2 Macrophage,120,M1 Macrophage,32
 16::5,161,M2 Macrophage,79,M1 Macrophage,68
-16::6,338,CD4+ T cell,91,DC,42
+16::6,338,CD4+ T cell,91,M1 Macrophage,30
 17::0,155,Plasma,85,CD8+ T,68
 17::1,165,CD4+ T cell,137,CD4+ T cell,137
 17::2,1,CD4+ T cell,1,B,0
@@ -67,7 +67,7 @@ cluster,cells,majority,majority_cells,prediction,matches
 18::2,304,CD8+ T,295,CD8+ T,295
 18::3,153,CD8+ T,89,CD8+ T,89
 18::4,92,CD8+ T,67,CD8+ T,67
-18::5,192,CD8+ T,134,CD8+ T,134
+18::5,192,CD8+ T,134,NK,0
 18::6,279,CD8+ T,146,CD8+ T,146
 19::1,1,Smooth muscle,1,Smooth muscle,1
 19::3,92,Smooth muscle,88,Smooth muscle,88
@@ -75,9 +75,9 @@ cluster,cells,majority,majority_cells,prediction,matches
 19::5,312,Smooth muscle,304,Smooth muscle,304
 19::6,614,Smooth muscle,579,Smooth muscle,579
 19::coarsened_012,13,Smooth muscle,13,Smooth muscle,13
-1::0,5,Enterocyte,4,CD57+ Enterocyte,0
+1::0,5,Enterocyte,4,TA,0
 1::1,650,CD66+ Enterocyte,499,CD66+ Enterocyte,499
-1::2,906,CD66+ Enterocyte,591,CD66+ Enterocyte,591
+1::2,906,CD66+ Enterocyte,591,Enterocyte,290
 1::3,14,CD66+ Enterocyte,11,CD57+ Enterocyte,0
 1::4,42,CD66+ Enterocyte,34,MUC1+ Enterocyte,0
 1::5,297,CD66+ Enterocyte,108,ITLN+ Epithelial,16
@@ -86,7 +86,7 @@ cluster,cells,majority,majority_cells,prediction,matches
 20::1,21,Stroma,14,M2 Macrophage,6
 20::2,120,Stroma,42,M1 Macrophage,31
 20::3,195,DC,145,DC,145
-20::4,49,M2 Macrophage,36,CD4+ T cell,1
+20::4,49,M2 Macrophage,36,M2 Macrophage,36
 20::5,75,M2 Macrophage,37,M1 Macrophage,1
 20::6,235,M2 Macrophage,91,M1 Macrophage,35
 21::0,32,Nerve,17,Nerve,17
@@ -96,13 +96,13 @@ cluster,cells,majority,majority_cells,prediction,matches
 21::4,62,Nerve,46,Nerve,46
 21::5,40,Nerve,30,Neuroendocrine,0
 21::6,541,Nerve,404,Nerve,404
-22::0,56,Smooth muscle,30,Noise,0
-22::2,8,Stroma,7,Noise,0
-22::coarsened_015,9,Smooth muscle,9,Noise,0
+22::0,56,Smooth muscle,30,Stroma,21
+22::2,8,Stroma,7,Stroma,7
+22::coarsened_015,9,Smooth muscle,9,Stroma,0
 23::2,147,Stroma,125,Stroma,125
 23::3,179,Stroma,92,Stroma,92
-23::4,361,Enterocyte,273,Enterocyte,273
-23::5,1364,Enterocyte,721,Enterocyte,721
+23::4,361,Enterocyte,273,Stroma,55
+23::5,1364,Enterocyte,721,Stroma,462
 23::coarsened_016,129,Stroma,69,Stroma,69
 24::0,35,Plasma,35,Plasma,35
 24::1,123,Plasma,123,Plasma,123
@@ -119,22 +119,22 @@ cluster,cells,majority,majority_cells,prediction,matches
 25::5,158,CD66+ Enterocyte,96,CD66+ Enterocyte,96
 25::6,311,CD66+ Enterocyte,159,Enterocyte,11
 26::0,38,Smooth muscle,36,Smooth muscle,36
-26::1,5,Smooth muscle,4,Smooth muscle,4
+26::1,5,Smooth muscle,4,M2 Macrophage,1
 26::2,24,Plasma,17,Smooth muscle,7
-26::3,85,Smooth muscle,80,Smooth muscle,80
+26::3,85,Smooth muscle,80,CD8+ T,2
 26::4,43,Smooth muscle,41,Smooth muscle,41
 26::5,181,Smooth muscle,140,Smooth muscle,140
 26::6,477,Smooth muscle,408,Smooth muscle,408
 27::0,86,Stroma,31,PDPN+ Stromal,25
 27::1,211,PDPN+ Stromal,125,PDPN+ Stromal,125
-27::2,45,PDPN+ Stromal,45,Endothelial,0
-27::3,53,PDPN+ Stromal,27,PDPN+ Stromal,27
+27::2,45,PDPN+ Stromal,45,PDPN+ Stromal,45
+27::3,53,PDPN+ Stromal,27,Endothelial,0
 27::4,68,Stroma,65,PDPN+ Stromal,1
 27::5,61,PDPN+ Stromal,42,PDPN+ Stromal,42
 27::6,259,PDPN+ Stromal,202,PDPN+ Stromal,202
-28::2,70,Stroma,65,Noise,0
-28::3,82,Stroma,79,Noise,0
-28::5,421,Stroma,322,Noise,0
+28::2,70,Stroma,65,Stroma,65
+28::3,82,Stroma,79,Stroma,79
+28::5,421,Stroma,322,Stroma,322
 29::0,16,Stroma,10,ICC,6
 29::1,103,ICC,50,ICC,50
 29::2,63,Stroma,21,ICC,19
@@ -143,55 +143,55 @@ cluster,cells,majority,majority_cells,prediction,matches
 29::5,96,Nerve,55,ICC,23
 29::6,367,ICC,100,ICC,100
 2::0,78,Plasma,51,Plasma,51
-2::1,716,Plasma,656,Plasma,656
-2::2,701,Plasma,652,Plasma,652
+2::1,716,Plasma,656,CD4+ T cell,6
+2::2,701,Plasma,652,NK,0
 2::3,319,Plasma,316,Plasma,316
 2::4,243,Plasma,231,Plasma,231
-2::5,195,Plasma,146,Plasma,146
+2::5,195,Plasma,146,M2 Macrophage,46
 2::6,738,Plasma,621,Plasma,621
-30::0,1,TA,1,ITLN+ Epithelial,0
-30::1,10,Cycling TA,6,TA,2
+30::0,1,TA,1,TA,1
+30::1,10,Cycling TA,6,Enterocyte,1
 30::2,9,Cycling TA,8,Cycling TA,8
-30::3,185,Cycling TA,149,Goblet,16
+30::3,185,Cycling TA,149,Cycling TA,149
 30::4,86,Cycling TA,85,Cycling TA,85
 30::5,158,Cycling TA,137,Cycling TA,137
-30::6,207,Cycling TA,90,CD57+ Enterocyte,0
+30::6,207,Cycling TA,90,Cycling TA,90
 31::0,52,CD66+ Enterocyte,51,CD66+ Enterocyte,51
 31::1,1,Enterocyte,1,CD66+ Enterocyte,0
 31::4,89,Stroma,60,Enterocyte,14
-31::5,542,CD66+ Enterocyte,222,Noise,0
+31::5,542,CD66+ Enterocyte,222,Enterocyte,166
 31::coarsened_014,139,Enterocyte,138,Enterocyte,138
-32::coarsened_013,218,Stroma,188,Noise,0
-32::coarsened_019,33,Stroma,19,Noise,0
+32::coarsened_013,218,Stroma,188,Enterocyte,20
+32::coarsened_019,33,Stroma,19,Enterocyte,5
 33::0,43,M2 Macrophage,24,Neutrophil,9
-33::1,72,Neutrophil,37,Endothelial,17
+33::1,72,Neutrophil,37,Neutrophil,37
 33::2,77,Neutrophil,40,Neutrophil,40
 33::3,31,Stroma,25,Neutrophil,1
-33::4,248,CD66+ Enterocyte,120,Endothelial,42
+33::4,248,CD66+ Enterocyte,120,Neutrophil,6
 33::5,59,Neutrophil,33,Neutrophil,33
 33::6,381,Neutrophil,246,Neutrophil,246
-34::0,1,Paneth,1,Paneth,1
+34::0,1,Paneth,1,NK,0
 34::1,25,B,7,ICC,0
-34::2,1,Endothelial,1,Stroma,0
-34::3,48,CD4+ T cell,22,NK,0
-34::4,84,B,66,Neuroendocrine,0
+34::2,1,Endothelial,1,NK,0
+34::3,48,CD4+ T cell,22,CD8+ T,14
+34::4,84,B,66,ICC,1
 34::5,27,B,11,Nerve,10
-34::6,377,B,173,PDPN+ Stromal,4
+34::6,377,B,173,NK,23
 36::0,1,Stroma,1,MUC1+ Enterocyte,0
 36::1,122,MUC1+ Enterocyte,115,MUC1+ Enterocyte,115
 36::2,88,TA,88,MUC1+ Enterocyte,0
 36::4,119,MUC1+ Enterocyte,92,MUC1+ Enterocyte,92
 36::5,412,MUC1+ Enterocyte,333,MUC1+ Enterocyte,333
-37::0,166,Stroma,154,Smooth muscle,10
-37::1,240,Smooth muscle,223,Smooth muscle,223
+37::0,166,Stroma,154,Stroma,154
+37::1,240,Smooth muscle,223,Stroma,17
 37::2,116,Smooth muscle,93,Smooth muscle,93
-37::3,152,Smooth muscle,109,Smooth muscle,109
+37::3,152,Smooth muscle,109,Stroma,24
 37::4,191,Smooth muscle,145,Smooth muscle,145
-37::5,827,Smooth muscle,490,Smooth muscle,490
+37::5,827,Smooth muscle,490,Stroma,309
 38::0,55,DC,53,DC,53
-38::1,60,DC,51,DC,51
+38::1,60,DC,51,M1 Macrophage,4
 38::2,29,DC,27,M2 Macrophage,0
-38::3,56,M1 Macrophage,28,M1 Macrophage,28
+38::3,56,M1 Macrophage,28,DC,26
 38::4,180,DC,123,DC,123
 38::5,266,DC,201,DC,201
 39::1,1,Plasma,1,B,0
@@ -205,15 +205,15 @@ cluster,cells,majority,majority_cells,prediction,matches
 3::4,126,CD8+ T,65,CD8+ T,65
 3::5,110,CD8+ T,99,CD8+ T,99
 3::6,1630,CD8+ T,989,CD8+ T,989
-41::1,88,Stroma,70,Noise,0
-41::3,1,Stroma,1,Noise,0
+41::1,88,Stroma,70,Enterocyte,14
+41::3,1,Stroma,1,MUC1+ Enterocyte,0
 41::5,93,Stroma,92,MUC1+ Enterocyte,0
 41::coarsened_008,59,Stroma,59,MUC1+ Enterocyte,0
 42::0,21,Stroma,18,Stroma,18
-42::2,3,Stroma,2,Noise,0
-42::4,1,Smooth muscle,1,NK,0
-42::5,1,Stroma,1,CD4+ T cell,0
-42::coarsened_006,3,Smooth muscle,3,Noise,0
+42::2,3,Stroma,2,Neuroendocrine,0
+42::4,1,Smooth muscle,1,Neuroendocrine,0
+42::5,1,Stroma,1,NK,0
+42::coarsened_006,3,Smooth muscle,3,Stroma,0
 43::0,66,Neuroendocrine,54,Neuroendocrine,54
 43::1,44,Neuroendocrine,44,Neuroendocrine,44
 43::2,8,CD57+ Enterocyte,5,CD57+ Enterocyte,5
@@ -228,11 +228,11 @@ cluster,cells,majority,majority_cells,prediction,matches
 45::2,59,Paneth,35,Paneth,35
 45::3,111,Paneth,101,Paneth,101
 46::0,9,Stroma,3,Plasma,2
-46::1,1,Cycling TA,1,DC,0
-46::2,8,B,7,Noise,0
-46::3,87,B,38,Noise,0
+46::1,1,Cycling TA,1,NK,0
+46::2,8,B,7,CD8+ T,0
+46::3,87,B,38,NK,1
 47::0,11,Enterocyte,5,Enterocyte,5
-47::1,412,Enterocyte,252,Noise,0
+47::1,412,Enterocyte,252,Enterocyte,252
 48::0,4,Smooth muscle,4,Goblet,0
 48::1,9,Stroma,5,Goblet,2
 49::0,7,Smooth muscle,7,Smooth muscle,7
@@ -240,24 +240,24 @@ cluster,cells,majority,majority_cells,prediction,matches
 4::1,7,TA,2,Cycling TA,0
 4::2,104,TA,63,ITLN+ Epithelial,1
 4::3,183,TA,98,TA,98
-4::4,16,Goblet,6,TA,3
+4::4,16,Goblet,6,ITLN+ Epithelial,5
 4::5,657,Enterocyte,532,Enterocyte,532
-4::6,1499,Enterocyte,573,ITLN+ Epithelial,251
-51::0,35,Cycling TA,30,Neutrophil,0
-53::0,33,Enterocyte,20,CD66+ Enterocyte,0
-5::0,122,Enterocyte,121,TA,0
-5::1,4,Enterocyte,3,CD66+ Enterocyte,0
+4::6,1499,Enterocyte,573,TA,280
+51::0,35,Cycling TA,30,NK,0
+53::0,33,Enterocyte,20,CD8+ T,6
+5::0,122,Enterocyte,121,Enterocyte,121
+5::1,4,Enterocyte,3,TA,0
 5::2,181,CD66+ Enterocyte,110,CD66+ Enterocyte,110
-5::3,4,CD66+ Enterocyte,4,Enterocyte,0
-5::4,537,Enterocyte,445,CD8+ T,7
+5::3,4,CD66+ Enterocyte,4,CD66+ Enterocyte,4
+5::4,537,Enterocyte,445,Enterocyte,445
 5::5,337,Enterocyte,269,Enterocyte,269
 5::6,1217,Enterocyte,997,Enterocyte,997
 6::0,194,Smooth muscle,187,Smooth muscle,187
 6::1,220,Smooth muscle,220,Smooth muscle,220
 6::2,313,Smooth muscle,313,Smooth muscle,313
 6::3,326,Smooth muscle,325,Smooth muscle,325
-6::4,58,Smooth muscle,57,Smooth muscle,57
-6::5,384,Smooth muscle,375,Stroma,0
+6::4,58,Smooth muscle,57,Stroma,0
+6::5,384,Smooth muscle,375,Smooth muscle,375
 6::6,1372,Smooth muscle,1321,Smooth muscle,1321
 7::0,355,Endothelial,351,Endothelial,351
 7::1,215,Endothelial,153,Endothelial,153
@@ -266,14 +266,14 @@ cluster,cells,majority,majority_cells,prediction,matches
 7::4,211,Endothelial,210,Endothelial,210
 7::5,309,Endothelial,301,Endothelial,301
 7::6,836,Endothelial,776,Endothelial,776
-8::1,10,Smooth muscle,10,Smooth muscle,10
+8::1,10,Smooth muscle,10,Stroma,0
 8::4,653,Nerve,325,Nerve,325
-8::6,1925,Smooth muscle,1770,Noise,0
-8::coarsened_017,381,Smooth muscle,352,Noise,0
-8::coarsened_020,1297,Smooth muscle,1293,Smooth muscle,1293
+8::6,1925,Smooth muscle,1770,Stroma,114
+8::coarsened_017,381,Smooth muscle,352,Stroma,26
+8::coarsened_020,1297,Smooth muscle,1293,Stroma,2
 9::0,82,Stroma,57,PDPN+ Stromal,22
-9::1,96,Stroma,76,MUC1+ Enterocyte,15
-9::2,4,Stroma,4,Noise,0
+9::1,96,Stroma,76,Stroma,76
+9::2,4,Stroma,4,Stroma,4
 9::4,186,Stroma,138,Stroma,138
 9::5,108,Stroma,100,Stroma,100
 9::6,1122,Stroma,876,Stroma,876
