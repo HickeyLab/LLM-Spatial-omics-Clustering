@@ -1,11 +1,11 @@
-"""Check the primary B004 denominator and the secondary exclusion of Noise."""
+"""Check the historical B004 denominator and the secondary exclusion of Noise."""
 import csv
 import json
 from pathlib import Path
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-FIG = ROOT / 'figures/current_manuscript'
+FIG = ROOT / 'docs/hubmap25/b004/historical_display'
 
 
 def rows(path):
@@ -29,7 +29,7 @@ class NoiseScoringTests(unittest.TestCase):
                          ('leiden', 'Astra', '56560'))
         self.assertAlmostEqual(float(best['retained']), 69.26, places=2)
         self.assertAlmostEqual(float(best['retained_macro_f1']), 0.5131, places=4)
-        table = rows(ROOT / 'docs/tables/current_manuscript/Table_S3.csv')
+        table = rows(FIG / 'Table_S3.csv')
         self.assertEqual(list(table[0].values())[-3:], ['69.53', '69.26', '-0.27'])
         self.assertEqual(sum(float(list(r.values())[-1]) > 0 for r in table), 9)
         opus = next(r for r in scores if r['model'] == 'Opus' and r['method'] == 'leiden')
@@ -94,7 +94,7 @@ class Astra63Tests(unittest.TestCase):
             self.assertEqual(sum(kept.values()), int(score['retained_cells']))
             self.assertAlmostEqual(mean(100 * correct[f] / kept[f] for f in kept), float(score['retained']))
         baseline = groups['leiden', 'all_means_fractions']
-        table = rows(ROOT / 'docs/tables/current_manuscript/Table_S5.csv')
+        table = rows(FIG / 'Table_S5.csv')
         controls = [r for r in table if r['Clustering method–LLM'] == 'Leiden–Astra']
         self.assertEqual(len(controls), 2)
         for row, arm, expected in zip(controls, ('method_named', 'neighborhood'), (10, 18)):

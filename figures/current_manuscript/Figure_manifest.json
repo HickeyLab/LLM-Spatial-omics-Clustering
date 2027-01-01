@@ -1,6 +1,6 @@
 {
   "schema": "cell_masks.separate_figures_current.v2",
-  "created_utc": "2026-12-24T12:40:32.040154+00:00",
+  "created_utc": "2027-01-01T00:43:35.850878+00:00",
   "figure_count": 16,
   "png_count": 19,
   "numbering": "1–4 and S1–S12",
@@ -41,8 +41,8 @@
       "current_figure": "3",
       "part": null,
       "filename": "PNG/Figure_3.png",
-      "sha256": "78581fef991f2829f5dd34eab29cd160804a4e9aa013ff0ed2756feea56aca91",
-      "bytes": 3341675,
+      "sha256": "4e5a522a787aeaf7027904cd2561a578049baba334ab61305924346a876e70e2",
+      "bytes": 3260162,
       "dimensions_px": [
         3960,
         3684
@@ -89,8 +89,8 @@
       "current_figure": "S1",
       "part": null,
       "filename": "PNG/Figure_S1.png",
-      "sha256": "cfabf1d491c956ba9bd31fb55af917c9f124840f5f61cbe94f0264cb31e80b6b",
-      "bytes": 349858,
+      "sha256": "101c8e478dadfcdde154ab8c8595ab9d70b9e03ce108fe83bdc7a0b316a85925",
+      "bytes": 346691,
       "dimensions_px": [
         3960,
         2376
@@ -105,8 +105,8 @@
       "current_figure": "S2",
       "part": null,
       "filename": "PNG/Figure_S2.png",
-      "sha256": "97e3cf1a32365a2e7645c7a6cfac69cf4f11e80a13e7d6d7b4cfce0a16e2aa7f",
-      "bytes": 146141,
+      "sha256": "9d255e965af420e310e3af7a56b179b4ec10fbbdcef2546ae5fe44457c578514",
+      "bytes": 149129,
       "dimensions_px": [
         3960,
         2162
@@ -217,8 +217,8 @@
       "current_figure": "S7",
       "part": null,
       "filename": "PNG/Figure_S7.png",
-      "sha256": "95ba6ea4c399e16a78d926f607be62446f2a39393173fc262a91008abb029c87",
-      "bytes": 342178,
+      "sha256": "c2957b6a2cd992637127b9534d934a0fd35d09fec2e381d1ec2b402d18ad10aa",
+      "bytes": 330865,
       "dimensions_px": [
         3960,
         2880
@@ -233,8 +233,8 @@
       "current_figure": "S8",
       "part": null,
       "filename": "PNG/Figure_S8.png",
-      "sha256": "21de664a33b89fe2e6b6d773b887e552b5cfeefea4acdb00b36068f13b83f3b2",
-      "bytes": 775915,
+      "sha256": "4f66ea97b448da91a4869448bb09bf1745a033ab0fdaeb9aaf6cd756fe2278f1",
+      "bytes": 379008,
       "dimensions_px": [
         3960,
         2388
@@ -310,7 +310,7 @@
       "manuscript_width_pt": 468.54
     }
   ],
-  "captions_sha256": "bf1605d418fb79ce6db0485f16b1e852395b581501880b04dffc4f9e7eff0993",
+  "captions_sha256": "1419562959dec6b0d6e53534650ee33ddf4c9d36c800d0d4cb111a3b686b069b",
   "assembled_figures": {
     "4": {
       "filename": "Figure_4_Complete.png",

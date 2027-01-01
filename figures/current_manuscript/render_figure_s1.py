@@ -13,10 +13,10 @@ def read_counts(path):
     if (
         set(counts.index) != LABELS
         or not counts.index.is_unique
-        or list(counts.columns) != [*counts.index, "Noise"]
+        or list(counts.columns) != list(counts.index)
     ):
         raise ValueError(
-            "Expected all 25 reference labels and an extra prediction column for Noise"
+            "Expected all 25 reference labels with the same prediction labels"
         )
     values = counts.to_numpy(float)
     if (

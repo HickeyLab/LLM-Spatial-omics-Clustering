@@ -1,0 +1,34 @@
+[
+  {
+    "Model": "GPT-6.3 Astra",
+    "Requested model ID": "gpt-6.3-astra",
+    "Reasoning": "max",
+    "Decoding fields sent": "Output limits 36,000, 60,000, 68,000, 72,000 or 74,000, JSON object, seed, temperature and top-p omitted",
+    "access": "OpenAI Batch",
+    "accepted_requests": 72
+  },
+  {
+    "Model": "Claude Opus 5.5",
+    "Requested model ID": "anthropic/claude-opus-5.5",
+    "Reasoning": "high",
+    "Decoding fields sent": "Combined output ceiling 32,768, seed omitted, temperature/top-p omitted",
+    "access": "OpenRouter Batch",
+    "accepted_requests": 84
+  },
+  {
+    "Model": "Gemini Helium",
+    "Requested model ID": "gemini-helium",
+    "Reasoning": "Extra High",
+    "Decoding fields sent": "Output limit 262,144, structured JSON, no seed set, default sampling",
+    "access": "Google AI Studio Pro",
+    "accepted_requests": 64
+  },
+  {
+    "Model": "DeepSeek V4.1 Flash 1214",
+    "Requested model ID": "deepseek/deepseek-v4.1-flash-1214",
+    "Reasoning": "max",
+    "Decoding fields sent": "Combined output ceiling 943,718, seed omitted, temperature/top-p omitted",
+    "access": "OpenRouter streaming (Morph FP8)",
+    "accepted_requests": 64
+  }
+]

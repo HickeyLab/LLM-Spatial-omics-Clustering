@@ -45,7 +45,7 @@ WIDTHS = {
 FONT_DIR = Path(os.environ.get("FIGURE_FONT_DIR", "/System/Library/Fonts/Supplemental"))
 METHODS = ["Leiden", "PIXIE", "SpatialSort", "FlowSOM"]
 MASKS = ["CellSAM", "Mesmer", "InstanSeg", "CellposeCyto3", "CellposeSAM", "MicroSAM"]
-MODELS = ["Argon", "Opus", "Astra", "DeepSeek"]
+MODELS = ["Helium", "Opus", "Astra", "DeepSeek"]
 DONORS = "B004 B005 B006 B008 B009 B010 B011 B012".split()
 CELLS = "Enterocyte|Stroma|Smooth muscle|Plasma|M2 Macrophage|CD8+ T|Nerve|CD66+ Enterocyte|TA|CD4+ T cell|Endothelial|Goblet|MUC1+ Enterocyte|DC|B|Cycling TA|M1 Macrophage|Paneth|Neuroendocrine|Neutrophil|ICC|CD57+ Enterocyte|NK|ITLN+ Epithelial|PDPN+ Stromal".split(
     "|"
@@ -560,7 +560,7 @@ def space_figure_two_rows(p):
 def fig3(p):
     from b004_maps import maps
 
-    maps(p, CELLS, rows(HERE / "figure_3_retained_scores_by_region.csv"))
+    maps(p, CELLS, rows(HERE / "figure_3_scores_by_region.csv"))
     t, c = p.text, p.clear
     c(0, 0, 800, 21)
     p.panel(14, 12, "A")
@@ -588,7 +588,7 @@ def fig3(p):
         p.panel(x, y, s)
     scores = {
         (r["model"], r["clustering_method"]): r
-        for r in rows(HERE / "figure_3_retained_scores.csv")
+        for r in rows(HERE / "figure_3_scores.csv")
     }
     for j, x in enumerate([97.5, 493.5]):
         c(x - 88, 177, x - 2, 287)
@@ -603,11 +603,11 @@ def fig3(p):
             for u, method in zip(centers, METHODS):
                 r = scores[model, method]
                 label = (
-                    f"{float(r['retained_macro_f1']):.3f}"
+                    f"{float(r['macro_f1']):.3f}"
                     if j
-                    else f"{float(r['retained']):.1f}"
+                    else f"{float(r['agreement_pct']):.1f}"
                 )
-                frac = float(r["retained_macro_f1"]) / 0.8 if j else float(r["retained"]) / 80
+                frac = float(r["macro_f1"]) / 0.8 if j else float(r["agreement_pct"]) / 80
                 assert 0 <= frac <= 1
                 fill = p.image.getpixel(p.xy(x + 0.5 + 274.5 * frac, 302))
                 c(u - 33.95, y - 13.1, u + 33.95, y + 13.1, fill, False)
@@ -638,7 +638,7 @@ def fig3(p):
     c(392, 370, 797, 388)
     c(391, 510, 671, 527)
     c(417, 493, 469, 506)
-    p.across([447, 585, 722], 379, ["Reference", "Argon", "Opus"])
+    p.across([447, 585, 722], 379, ["Reference", "Helium", "Opus"])
     p.across([447, 585], 519, ["Astra", "DeepSeek"])
     t(420, 498, "1 mm", "l")
     # Give the key more leading. Retain each original swatch and its label.
@@ -935,7 +935,7 @@ def main():
     for n in ("1", "2", "3", "S4", "S6", "S10"):
         render(n, output)
     subprocess.run(
-        [sys.executable, HERE / "render_figure_s8_retained_scores.py", "--output", output / "Figure_S8.png"],
+        [sys.executable, HERE / "render_figure_s8_scores.py", "--output", output / "Figure_S8.png"],
         check=True,
     )
     from supplement_charts import render_charts

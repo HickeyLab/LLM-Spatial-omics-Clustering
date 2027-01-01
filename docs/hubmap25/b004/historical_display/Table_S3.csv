@@ -1,0 +1,17 @@
+Clustering method,Model,Means for all 47 markers (%),Means and positive fractions for all 47 markers (%),Paired change (percentage points)
+Leiden,GPT-6.3 Astra,69.53,69.26,-0.27
+FlowSOM,GPT-6.3 Astra,49.49,51.28,+1.80
+SpatialSort,GPT-6.3 Astra,41.43,43.51,+2.08
+PIXIE,GPT-6.3 Astra,52.38,51.44,-0.94
+Leiden,Claude Opus 5.5,56.90,62.47,+5.56
+FlowSOM,Claude Opus 5.5,49.61,48.28,-1.33
+SpatialSort,Claude Opus 5.5,41.27,41.41,+0.14
+PIXIE,Claude Opus 5.5,46.70,57.53,+10.83
+Leiden,Gemini 4 Argon,58.22,57.09,-1.13
+FlowSOM,Gemini 4 Argon,51.56,55.14,+3.58
+SpatialSort,Gemini 4 Argon,39.34,39.69,+0.35
+PIXIE,Gemini 4 Argon,49.53,54.95,+5.41
+Leiden,DeepSeek V4.1 Flash 1017,63.68,55.31,-8.37
+FlowSOM,DeepSeek V4.1 Flash 1017,42.40,50.70,+8.30
+SpatialSort,DeepSeek V4.1 Flash 1017,26.88,23.92,-2.96
+PIXIE,DeepSeek V4.1 Flash 1017,42.66,38.15,-4.51
