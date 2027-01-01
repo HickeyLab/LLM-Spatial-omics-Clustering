@@ -44,23 +44,28 @@ def read_scores(path):
 
 def draw(scores, output):
     scores = read_scores(scores)
-    fig = canvas(2388, "S8")
-    metric, title, limit = "agreement_pct", "Reference agreement (%)", 80
-    x = 0.165
-    width = 0.806
-    fig.text(x + width / 2, 0.988, title, weight="normal", ha="center", va="top")
-    tables = scores.pivot(index=["model", "method"], columns="arm", values=metric)
-    for row, (model, name) in enumerate(MODELS.items()):
-        y = 0.114 + row * 0.200
-        panel(fig, 0.007, y - 0.002, "ABCD"[row])
-        fig.text(0.154, 1 - y + 0.003, name, ha="right", va="bottom", weight="normal")
-        ax = axes(fig, x, y, width, 0.166)
+    # Coordinates use the same 3960-pixel print canvas as the other figures.
+    width, height = 3960, 1320
+    fig = canvas(height, "S8")
+    limit = 80
+    tables = scores.pivot(index=["model", "method"], columns="arm", values="agreement_pct")
+    for index, model in enumerate(MODELS):
+        row, col = divmod(index, 2)
+        x, y = 335 + col * 1980, 221 + row * 536
+        # The two panels in each column share the marker headings.
+        heading = y - (100 if row else 198)
+        panel(fig, x / width, heading / height, "ABCD"[index])
+        fig.text(
+            (x + 795) / width, 1 - (heading + 34) / height,
+            model, ha="center", va="center",
+        )
+        ax = axes(fig, x / width, y / height, 1590 / width, 370 / height)
         values = tables.loc[model].loc[list(METHODS), list(ARMS)].to_numpy()
         image = ax.imshow(values, aspect="auto", vmin=0, vmax=limit, cmap=PALETTE)
         ax.set_xticks(range(4), list(ARMS.values()) if row == 0 else [""] * 4)
         ax.xaxis.tick_top()
         ax.set_yticks(range(4), list(METHODS.values()))
-        ax.tick_params(length=0, pad=2)
+        ax.tick_params(length=0, pad=3)
         ax.set_xticks(np.arange(5) - 0.5, minor=True)
         ax.set_yticks(np.arange(5) - 0.5, minor=True)
         ax.tick_params(which="minor", length=0)
@@ -68,10 +73,13 @@ def draw(scores, output):
         ax.set_frame_on(False)
         for (i, j), value in np.ndenumerate(values):
             ax.text(j, i, f"{value:.1f}", ha="center", va="center")
-    bar = axes(fig, x, 0.91, width, 0.015)
+    bar = axes(fig, 0.385, (height - 147) / height, 0.432, 36 / height)
     fig.colorbar(
         image, cax=bar, orientation="horizontal", ticks=np.arange(0, limit + 1, 20)
     ).outline.set_visible(False)
+    fig.text(
+        1100 / width, 115 / height, "Reference agreement (%)", ha="center", va="center"
+    )
     save(fig, output)
 
 
